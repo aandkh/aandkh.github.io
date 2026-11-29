@@ -1036,6 +1036,7 @@
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/11/29/kirkwood-fire-department-hosts-13th-annual-toys-tots-toy-drive-toy-picture-with-santa/",
         "https://www.firstalert4.com/2026/11/28/crews-scene-water-main-break-manchester/",
         "https://www.firstalert4.com/2026/11/28/local-small-businesses-impacted-by-power-outages-after-winter-storm/",
         "https://www.firstalert4.com/2026/11/26/power-outage-prompts-boil-water-advisory-some-wildwood-residents/",
@@ -1054,14 +1055,13 @@
         "https://www.firstalert4.com/2026/11/20/st-louis-county-animal-shelter-asking-families-foster-dogs-over-thanksgiving/",
         "https://www.firstalert4.com/2026/11/20/man-sentenced-assault-ferguson-officer-during-2024-protest/",
         "https://www.firstalert4.com/2026/11/20/2-hospitalized-after-car-hits-building-overturns-jennings/",
-        "https://www.firstalert4.com/2026/11/20/sale-vacant-kirkwood-ball-fields-approved-by-city-council-private-group-plans-sports-food-complex/",
-        "https://www.firstalert4.com/2026/11/20/man-shot-near-his-4-year-old-grandson-outside-florissant-gas-station-police-say/"
+        "https://www.firstalert4.com/2026/11/20/sale-vacant-kirkwood-ball-fields-approved-by-city-council-private-group-plans-sports-food-complex/"
       ],
-      "contentChangedAt": "2026-11-28T11:59:29.290076+00:00",
-      "etag": "W/\"11f0e-TEOY7hkMdHpzCdzCKfDZHVFD6Ns\"",
-      "lastModified": "Sat, 28 Nov 2026 11:59:33 GMT",
-      "latestPublishedAt": "2026-11-28T03:46:40+00:00",
-      "oldestPublishedAt": "2026-11-20T02:32:53+00:00",
+      "contentChangedAt": "2026-11-29T12:05:54.018947+00:00",
+      "etag": "W/\"11c55-oEUtGM2/jkjdDnyeGopVx2WFhpg\"",
+      "lastModified": "Sun, 29 Nov 2026 12:05:57 GMT",
+      "latestPublishedAt": "2026-11-29T04:23:23+00:00",
+      "oldestPublishedAt": "2026-11-20T03:56:42+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
