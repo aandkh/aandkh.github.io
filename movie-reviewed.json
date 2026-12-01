@@ -1,240 +1,6 @@
 {
-  "checkedAt": "2026-11-15T18:40:28.463206+00:00",
+  "checkedAt": "2026-12-01T14:06:34.308Z",
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-16:19:00",
-        "title": "A Tale of Autumn",
-        "movieTitle": "A Tale of Autumn",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-16T19:00:00-06:00",
-        "expiresAt": "2026-11-16T19:00:00-06:00",
-        "runtimeMinutes": 112,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/a-tale-of-autumn/",
-        "sourceUrl": "https://hipointetheatre.org/movies/a-tale-of-autumn/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-17:19:00",
-        "title": "A Streetcar Named Desire (35MM)",
-        "movieTitle": "A Streetcar Named Desire (35MM)",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-17T19:00:00-06:00",
-        "expiresAt": "2026-11-17T19:00:00-06:00",
-        "runtimeMinutes": 125,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/a-streetcar-named-desire-35mm/",
-        "sourceUrl": "https://hipointetheatre.org/movies/a-streetcar-named-desire-35mm/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-19:13:00",
-        "title": "The Apartment (35MM)",
-        "movieTitle": "The Apartment (35MM)",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-19T13:00:00-06:00",
-        "expiresAt": "2026-11-19T13:00:00-06:00",
-        "runtimeMinutes": 125,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/the-apartment/",
-        "sourceUrl": "https://hipointetheatre.org/movies/the-apartment/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-19:19:00",
-        "title": "The Apartment (35MM)",
-        "movieTitle": "The Apartment (35MM)",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-19T19:00:00-06:00",
-        "expiresAt": "2026-11-19T19:00:00-06:00",
-        "runtimeMinutes": 125,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/the-apartment/",
-        "sourceUrl": "https://hipointetheatre.org/movies/the-apartment/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-22:12:30",
-        "title": "East of Eden",
-        "movieTitle": "East of Eden",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-22T12:30:00-06:00",
-        "expiresAt": "2026-11-22T12:30:00-06:00",
-        "runtimeMinutes": 115,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/coming-soon/",
-        "sourceUrl": "https://hipointetheatre.org/coming-soon/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-24:19:00",
-        "title": "The Band Wagon (35MM)",
-        "movieTitle": "The Band Wagon (35MM)",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-24T19:00:00-06:00",
-        "expiresAt": "2026-11-24T19:00:00-06:00",
-        "runtimeMinutes": 112,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/coming-soon/",
-        "sourceUrl": "https://hipointetheatre.org/coming-soon/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-25:17:00",
-        "title": "Planes, Trains and Automobiles",
-        "movieTitle": "Planes, Trains and Automobiles",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-25T17:00:00-06:00",
-        "expiresAt": "2026-11-25T17:00:00-06:00",
-        "runtimeMinutes": 93,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/planes-trains-and-automobiles/",
-        "sourceUrl": "https://hipointetheatre.org/movies/planes-trains-and-automobiles/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-25:19:00",
-        "title": "Planes, Trains and Automobiles",
-        "movieTitle": "Planes, Trains and Automobiles",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-25T19:00:00-06:00",
-        "expiresAt": "2026-11-25T19:00:00-06:00",
-        "runtimeMinutes": 93,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/planes-trains-and-automobiles/",
-        "sourceUrl": "https://hipointetheatre.org/movies/planes-trains-and-automobiles/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-29:12:30",
-        "title": "The Sound of Music",
-        "movieTitle": "The Sound of Music",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-29T12:30:00-06:00",
-        "expiresAt": "2026-11-29T12:30:00-06:00",
-        "runtimeMinutes": 174,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/coming-soon/",
-        "sourceUrl": "https://hipointetheatre.org/coming-soon/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -257,9 +23,35 @@
         "sourceUrl": "https://arkadincinema.com/event/ingenious-twisted-hilarious-lemonade-blessing-2025-w-writer-director-chris-merola-in-person/",
         "source": "Arkadin Cinema official calendar",
         "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
         "refreshGroup": "reviewed:arkadin",
         "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-16:19:00",
+        "title": "A Tale of Autumn",
+        "movieTitle": "A Tale of Autumn",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-16T19:00:00-06:00",
+        "expiresAt": "2026-11-16T19:00:00-06:00",
+        "runtimeMinutes": 112,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/a-tale-of-autumn/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-tale-of-autumn/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
+        "refreshGroup": "reviewed:hipointe"
       }
     },
     {
@@ -284,9 +76,35 @@
         "sourceUrl": "https://arkadincinema.com/event/la-haine-1995-free-screening-presented-by-mica-project/",
         "source": "Arkadin Cinema official calendar",
         "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
         "refreshGroup": "reviewed:arkadin",
         "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-17:19:00",
+        "title": "A Streetcar Named Desire (35MM)",
+        "movieTitle": "A Streetcar Named Desire (35MM)",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-17T19:00:00-06:00",
+        "expiresAt": "2026-11-17T19:00:00-06:00",
+        "runtimeMinutes": 125,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/a-streetcar-named-desire-35mm/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-streetcar-named-desire-35mm/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
+        "refreshGroup": "reviewed:hipointe"
       }
     },
     {
@@ -311,9 +129,113 @@
         "sourceUrl": "https://arkadincinema.com/event/hellboy-2004-presented-by-the-fantasy-shop/",
         "source": "Arkadin Cinema official calendar",
         "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
         "refreshGroup": "reviewed:arkadin",
         "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-19:13:00",
+        "title": "The Apartment (35MM)",
+        "movieTitle": "The Apartment (35MM)",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-19T13:00:00-06:00",
+        "expiresAt": "2026-11-19T13:00:00-06:00",
+        "runtimeMinutes": 125,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/the-apartment/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-apartment/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-19:19:00",
+        "title": "The Apartment (35MM)",
+        "movieTitle": "The Apartment (35MM)",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-19T19:00:00-06:00",
+        "expiresAt": "2026-11-19T19:00:00-06:00",
+        "runtimeMinutes": 125,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/the-apartment/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-apartment/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-20:16:00",
+        "title": "Fatherland",
+        "movieTitle": "Fatherland",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-20T16:00:00-06:00",
+        "expiresAt": "2026-11-20T16:00:00-06:00",
+        "runtimeMinutes": 82,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/fatherland/",
+        "sourceUrl": "https://hipointetheatre.org/purchase/662801/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-20:18:15",
+        "title": "Fatherland",
+        "movieTitle": "Fatherland",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-20T18:15:00-06:00",
+        "expiresAt": "2026-11-20T18:15:00-06:00",
+        "runtimeMinutes": 82,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/fatherland/",
+        "sourceUrl": "https://hipointetheatre.org/purchase/662740/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
+        "refreshGroup": "reviewed:hipointe"
       }
     },
     {
@@ -338,9 +260,35 @@
         "sourceUrl": "https://arkadincinema.com/events/list/",
         "source": "Arkadin Cinema official calendar",
         "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
         "refreshGroup": "reviewed:arkadin",
         "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-20:20:00",
+        "title": "Raise the Red Lantern (4K Restoration)",
+        "movieTitle": "Raise the Red Lantern (4K Restoration)",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-20T20:00:00-06:00",
+        "expiresAt": "2026-11-20T20:00:00-06:00",
+        "runtimeMinutes": 125,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/raise-the-red-lantern-4k-restoration/",
+        "sourceUrl": "https://hipointetheatre.org/purchase/675486/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
+        "refreshGroup": "reviewed:hipointe"
       }
     },
     {
@@ -365,9 +313,61 @@
         "sourceUrl": "https://arkadincinema.com/events/list/",
         "source": "Arkadin Cinema official calendar",
         "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
         "refreshGroup": "reviewed:arkadin",
         "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-21:13:00",
+        "title": "Raise the Red Lantern (4K Restoration)",
+        "movieTitle": "Raise the Red Lantern (4K Restoration)",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-21T13:00:00-06:00",
+        "expiresAt": "2026-11-21T13:00:00-06:00",
+        "runtimeMinutes": 125,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/raise-the-red-lantern-4k-restoration/",
+        "sourceUrl": "https://hipointetheatre.org/purchase/662780/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-21:16:00",
+        "title": "Fatherland",
+        "movieTitle": "Fatherland",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-21T16:00:00-06:00",
+        "expiresAt": "2026-11-21T16:00:00-06:00",
+        "runtimeMinutes": 82,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/fatherland/",
+        "sourceUrl": "https://hipointetheatre.org/purchase/673992/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
+        "refreshGroup": "reviewed:hipointe"
       }
     },
     {
@@ -392,9 +392,35 @@
         "sourceUrl": "https://arkadincinema.com/events/list/",
         "source": "Arkadin Cinema official calendar",
         "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
         "refreshGroup": "reviewed:arkadin",
         "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-22:12:30",
+        "title": "East of Eden",
+        "movieTitle": "East of Eden",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-22T12:30:00-06:00",
+        "expiresAt": "2026-11-22T12:30:00-06:00",
+        "runtimeMinutes": 115,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/coming-soon/",
+        "sourceUrl": "https://hipointetheatre.org/coming-soon/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
+        "refreshGroup": "reviewed:hipointe"
       }
     },
     {
@@ -419,9 +445,35 @@
         "sourceUrl": "https://arkadincinema.com/events/list/",
         "source": "Arkadin Cinema official calendar",
         "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
         "refreshGroup": "reviewed:arkadin",
         "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-22:15:00",
+        "title": "Fatherland",
+        "movieTitle": "Fatherland",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-22T15:00:00-06:00",
+        "expiresAt": "2026-11-22T15:00:00-06:00",
+        "runtimeMinutes": 82,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/fatherland/",
+        "sourceUrl": "https://hipointetheatre.org/purchase/662803/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
+        "refreshGroup": "reviewed:hipointe"
       }
     },
     {
@@ -446,196 +498,7 @@
         "sourceUrl": "https://arkadincinema.com/events/list/",
         "source": "Arkadin Cinema official calendar",
         "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
-        "refreshGroup": "reviewed:arkadin",
-        "coordinateSource": "US Census address geocoder"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.26891256316,
-          38.579829477721
-        ]
-      },
-      "properties": {
-        "id": "screening:arkadin:2026-11-27:19:00",
-        "layer": "movies",
-        "title": "The X-Files",
-        "movieTitle": "The X-Files",
-        "venue": "Arkadin Cinema & Bar",
-        "address": "5228 Gravois Ave, St. Louis, MO 63116",
-        "start": "2026-11-27T19:00:00-06:00",
-        "expiresAt": "2026-11-27T19:00:00-06:00",
-        "url": "https://arkadincinema.com/events/list/page/2/",
-        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
-        "source": "Arkadin Cinema official calendar",
-        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
-        "refreshGroup": "reviewed:arkadin",
-        "coordinateSource": "US Census address geocoder"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.26891256316,
-          38.579829477721
-        ]
-      },
-      "properties": {
-        "id": "screening:arkadin:2026-11-28:16:00",
-        "layer": "movies",
-        "title": "Brick",
-        "movieTitle": "Brick",
-        "venue": "Arkadin Cinema & Bar",
-        "address": "5228 Gravois Ave, St. Louis, MO 63116",
-        "start": "2026-11-28T16:00:00-06:00",
-        "expiresAt": "2026-11-28T16:00:00-06:00",
-        "url": "https://arkadincinema.com/events/list/page/2/",
-        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
-        "source": "Arkadin Cinema official calendar",
-        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
-        "refreshGroup": "reviewed:arkadin",
-        "coordinateSource": "US Census address geocoder"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.26891256316,
-          38.579829477721
-        ]
-      },
-      "properties": {
-        "id": "screening:arkadin:2026-11-28:19:00",
-        "layer": "movies",
-        "title": "The Silence of the Lambs",
-        "movieTitle": "The Silence of the Lambs",
-        "venue": "Arkadin Cinema & Bar",
-        "address": "5228 Gravois Ave, St. Louis, MO 63116",
-        "start": "2026-11-28T19:00:00-06:00",
-        "expiresAt": "2026-11-28T19:00:00-06:00",
-        "url": "https://arkadincinema.com/events/list/page/2/",
-        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
-        "source": "Arkadin Cinema official calendar",
-        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
-        "refreshGroup": "reviewed:arkadin",
-        "coordinateSource": "US Census address geocoder"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.26891256316,
-          38.579829477721
-        ]
-      },
-      "properties": {
-        "id": "screening:arkadin:2026-11-29:15:00",
-        "layer": "movies",
-        "title": "Woman on the Run",
-        "movieTitle": "Woman on the Run",
-        "venue": "Arkadin Cinema & Bar",
-        "address": "5228 Gravois Ave, St. Louis, MO 63116",
-        "start": "2026-11-29T15:00:00-06:00",
-        "expiresAt": "2026-11-29T15:00:00-06:00",
-        "url": "https://arkadincinema.com/events/list/page/2/",
-        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
-        "source": "Arkadin Cinema official calendar",
-        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
-        "refreshGroup": "reviewed:arkadin",
-        "coordinateSource": "US Census address geocoder"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.26891256316,
-          38.579829477721
-        ]
-      },
-      "properties": {
-        "id": "screening:arkadin:2026-11-29:17:00",
-        "layer": "movies",
-        "title": "The Long Goodbye",
-        "movieTitle": "The Long Goodbye",
-        "venue": "Arkadin Cinema & Bar",
-        "address": "5228 Gravois Ave, St. Louis, MO 63116",
-        "start": "2026-11-29T17:00:00-06:00",
-        "expiresAt": "2026-11-29T17:00:00-06:00",
-        "url": "https://arkadincinema.com/events/list/page/2/",
-        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
-        "source": "Arkadin Cinema official calendar",
-        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
-        "refreshGroup": "reviewed:arkadin",
-        "coordinateSource": "US Census address geocoder"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.26891256316,
-          38.579829477721
-        ]
-      },
-      "properties": {
-        "id": "screening:arkadin:2026-12-02:19:00",
-        "layer": "movies",
-        "title": "Fantasia",
-        "movieTitle": "Fantasia",
-        "venue": "Arkadin Cinema & Bar",
-        "address": "5228 Gravois Ave, St. Louis, MO 63116",
-        "start": "2026-12-02T19:00:00-06:00",
-        "expiresAt": "2026-12-02T19:00:00-06:00",
-        "url": "https://arkadincinema.com/events/list/page/2/",
-        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
-        "source": "Arkadin Cinema official calendar",
-        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
-        "refreshGroup": "reviewed:arkadin",
-        "coordinateSource": "US Census address geocoder"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.26891256316,
-          38.579829477721
-        ]
-      },
-      "properties": {
-        "id": "screening:arkadin:2026-12-03:19:00",
-        "layer": "movies",
-        "title": "The Lovely Bones",
-        "movieTitle": "The Lovely Bones",
-        "venue": "Arkadin Cinema & Bar",
-        "address": "5228 Gravois Ave, St. Louis, MO 63116",
-        "start": "2026-12-03T19:00:00-06:00",
-        "expiresAt": "2026-12-03T19:00:00-06:00",
-        "url": "https://arkadincinema.com/events/list/page/2/",
-        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
-        "source": "Arkadin Cinema official calendar",
-        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
         "refreshGroup": "reviewed:arkadin",
         "coordinateSource": "US Census address geocoder"
       }
@@ -650,96 +513,18 @@
         ]
       },
       "properties": {
-        "id": "screening:hipointe:2026-11-20:16:00",
-        "title": "Fatherland",
-        "movieTitle": "Fatherland",
+        "id": "screening:hipointe:2026-11-22:17:00",
+        "title": "Raise the Red Lantern (4K Restoration)",
+        "movieTitle": "Raise the Red Lantern (4K Restoration)",
         "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-20T16:00:00-06:00",
-        "expiresAt": "2026-11-20T16:00:00-06:00",
-        "runtimeMinutes": 82,
+        "start": "2026-11-22T17:00:00-06:00",
+        "expiresAt": "2026-11-22T17:00:00-06:00",
+        "runtimeMinutes": 125,
         "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/fatherland/",
-        "sourceUrl": "https://hipointetheatre.org/purchase/662801/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-20:18:15",
-        "title": "Fatherland",
-        "movieTitle": "Fatherland",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-20T18:15:00-06:00",
-        "expiresAt": "2026-11-20T18:15:00-06:00",
-        "runtimeMinutes": 82,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/fatherland/",
-        "sourceUrl": "https://hipointetheatre.org/purchase/662740/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-21:16:00",
-        "title": "Fatherland",
-        "movieTitle": "Fatherland",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-21T16:00:00-06:00",
-        "expiresAt": "2026-11-21T16:00:00-06:00",
-        "runtimeMinutes": 82,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/fatherland/",
-        "sourceUrl": "https://hipointetheatre.org/purchase/673992/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-22:15:00",
-        "title": "Fatherland",
-        "movieTitle": "Fatherland",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-22T15:00:00-06:00",
-        "expiresAt": "2026-11-22T15:00:00-06:00",
-        "runtimeMinutes": 82,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/fatherland/",
-        "sourceUrl": "https://hipointetheatre.org/purchase/662803/",
-        "source": "Hi-Pointe Theatre · official calendar",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/raise-the-red-lantern-4k-restoration/",
+        "sourceUrl": "https://hipointetheatre.org/purchase/662782/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
         "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
         "refreshGroup": "reviewed:hipointe"
       }
@@ -762,10 +547,10 @@
         "expiresAt": "2026-11-22T19:30:00-06:00",
         "runtimeMinutes": 82,
         "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
         "url": "https://hipointetheatre.org/movies/fatherland/",
         "sourceUrl": "https://hipointetheatre.org/purchase/662804/",
-        "source": "Hi-Pointe Theatre · official calendar",
+        "source": "Hi-Pointe Theatre Â· official calendar",
         "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
         "refreshGroup": "reviewed:hipointe"
       }
@@ -788,10 +573,10 @@
         "expiresAt": "2026-11-23T16:30:00-06:00",
         "runtimeMinutes": 82,
         "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
         "url": "https://hipointetheatre.org/movies/fatherland/",
         "sourceUrl": "https://hipointetheatre.org/purchase/662784/",
-        "source": "Hi-Pointe Theatre · official calendar",
+        "source": "Hi-Pointe Theatre Â· official calendar",
         "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
         "refreshGroup": "reviewed:hipointe"
       }
@@ -814,140 +599,10 @@
         "expiresAt": "2026-11-23T18:30:00-06:00",
         "runtimeMinutes": 82,
         "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
         "url": "https://hipointetheatre.org/movies/fatherland/",
         "sourceUrl": "https://hipointetheatre.org/purchase/675479/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-24:17:00",
-        "title": "Fatherland",
-        "movieTitle": "Fatherland",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-24T17:00:00-06:00",
-        "expiresAt": "2026-11-24T17:00:00-06:00",
-        "runtimeMinutes": 82,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/fatherland/",
-        "sourceUrl": "https://hipointetheatre.org/purchase/662787/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-20:20:00",
-        "title": "Raise the Red Lantern (4K Restoration)",
-        "movieTitle": "Raise the Red Lantern (4K Restoration)",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-20T20:00:00-06:00",
-        "expiresAt": "2026-11-20T20:00:00-06:00",
-        "runtimeMinutes": 125,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/raise-the-red-lantern-4k-restoration/",
-        "sourceUrl": "https://hipointetheatre.org/purchase/675486/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-21:13:00",
-        "title": "Raise the Red Lantern (4K Restoration)",
-        "movieTitle": "Raise the Red Lantern (4K Restoration)",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-21T13:00:00-06:00",
-        "expiresAt": "2026-11-21T13:00:00-06:00",
-        "runtimeMinutes": 125,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/raise-the-red-lantern-4k-restoration/",
-        "sourceUrl": "https://hipointetheatre.org/purchase/662780/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-22:17:00",
-        "title": "Raise the Red Lantern (4K Restoration)",
-        "movieTitle": "Raise the Red Lantern (4K Restoration)",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-22T17:00:00-06:00",
-        "expiresAt": "2026-11-22T17:00:00-06:00",
-        "runtimeMinutes": 125,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/raise-the-red-lantern-4k-restoration/",
-        "sourceUrl": "https://hipointetheatre.org/purchase/662782/",
-        "source": "Hi-Pointe Theatre · official calendar",
-        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
-        "refreshGroup": "reviewed:hipointe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.305033,
-          38.6326416
-        ]
-      },
-      "properties": {
-        "id": "screening:hipointe:2026-11-23:20:15",
-        "title": "Raise the Red Lantern (4K Restoration)",
-        "movieTitle": "Raise the Red Lantern (4K Restoration)",
-        "venue": "Hi-Pointe Theatre",
-        "start": "2026-11-23T20:15:00-06:00",
-        "expiresAt": "2026-11-23T20:15:00-06:00",
-        "runtimeMinutes": 125,
-        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
-        "description": "Hi-Pointe Theatre · Official screening. Confirm availability on the theater page.",
-        "url": "https://hipointetheatre.org/movies/raise-the-red-lantern-4k-restoration/",
-        "sourceUrl": "https://hipointetheatre.org/purchase/675550/",
-        "source": "Hi-Pointe Theatre · official calendar",
+        "source": "Hi-Pointe Theatre Â· official calendar",
         "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
         "refreshGroup": "reviewed:hipointe"
       }
@@ -974,9 +629,1571 @@
         "sourceUrl": "https://arkadincinema.com/event/bong-joon-hos-modern-monster-movie-classic-the-host-2006-20th-anniversary-re-release-2/",
         "source": "Arkadin Cinema official calendar",
         "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
-        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
         "refreshGroup": "reviewed:arkadin",
         "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-23:20:15",
+        "title": "Raise the Red Lantern (4K Restoration)",
+        "movieTitle": "Raise the Red Lantern (4K Restoration)",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-23T20:15:00-06:00",
+        "expiresAt": "2026-11-23T20:15:00-06:00",
+        "runtimeMinutes": 125,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/raise-the-red-lantern-4k-restoration/",
+        "sourceUrl": "https://hipointetheatre.org/purchase/675550/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-24:17:00",
+        "title": "Fatherland",
+        "movieTitle": "Fatherland",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-24T17:00:00-06:00",
+        "expiresAt": "2026-11-24T17:00:00-06:00",
+        "runtimeMinutes": 82,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/fatherland/",
+        "sourceUrl": "https://hipointetheatre.org/purchase/662787/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-17T12:11:06.863920+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-24:19:00",
+        "title": "The Band Wagon (35MM)",
+        "movieTitle": "The Band Wagon (35MM)",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-24T19:00:00-06:00",
+        "expiresAt": "2026-11-24T19:00:00-06:00",
+        "runtimeMinutes": 112,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/coming-soon/",
+        "sourceUrl": "https://hipointetheatre.org/coming-soon/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-25:17:00",
+        "title": "Planes, Trains and Automobiles",
+        "movieTitle": "Planes, Trains and Automobiles",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-25T17:00:00-06:00",
+        "expiresAt": "2026-11-25T17:00:00-06:00",
+        "runtimeMinutes": 93,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/planes-trains-and-automobiles/",
+        "sourceUrl": "https://hipointetheatre.org/movies/planes-trains-and-automobiles/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-25:19:00",
+        "title": "Planes, Trains and Automobiles",
+        "movieTitle": "Planes, Trains and Automobiles",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-25T19:00:00-06:00",
+        "expiresAt": "2026-11-25T19:00:00-06:00",
+        "runtimeMinutes": 93,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/movies/planes-trains-and-automobiles/",
+        "sourceUrl": "https://hipointetheatre.org/movies/planes-trains-and-automobiles/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-11-27:19:00",
+        "layer": "movies",
+        "title": "The X-Files",
+        "movieTitle": "The X-Files",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "start": "2026-11-27T19:00:00-06:00",
+        "expiresAt": "2026-11-27T19:00:00-06:00",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-11-28:16:00",
+        "layer": "movies",
+        "title": "Brick",
+        "movieTitle": "Brick",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "start": "2026-11-28T16:00:00-06:00",
+        "expiresAt": "2026-11-28T16:00:00-06:00",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-11-28:19:00",
+        "layer": "movies",
+        "title": "The Silence of the Lambs",
+        "movieTitle": "The Silence of the Lambs",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "start": "2026-11-28T19:00:00-06:00",
+        "expiresAt": "2026-11-28T19:00:00-06:00",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-11-29:12:30",
+        "title": "The Sound of Music",
+        "movieTitle": "The Sound of Music",
+        "venue": "Hi-Pointe Theatre",
+        "start": "2026-11-29T12:30:00-06:00",
+        "expiresAt": "2026-11-29T12:30:00-06:00",
+        "runtimeMinutes": 174,
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre Â· Official screening. Confirm availability on the theater page.",
+        "url": "https://hipointetheatre.org/coming-soon/",
+        "sourceUrl": "https://hipointetheatre.org/coming-soon/",
+        "source": "Hi-Pointe Theatre Â· official calendar",
+        "sourceCheckedAt": "2026-11-15T17:00:16.810970+00:00",
+        "refreshGroup": "reviewed:hipointe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-11-29:15:00",
+        "layer": "movies",
+        "title": "Woman on the Run",
+        "movieTitle": "Woman on the Run",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "start": "2026-11-29T15:00:00-06:00",
+        "expiresAt": "2026-11-29T15:00:00-06:00",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-11-29:17:00",
+        "layer": "movies",
+        "title": "The Long Goodbye",
+        "movieTitle": "The Long Goodbye",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "start": "2026-11-29T17:00:00-06:00",
+        "expiresAt": "2026-11-29T17:00:00-06:00",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-11-15T18:40:28.463206+00:00",
+        "description": "Arkadin Cinema & Bar Â· Scheduled film screening",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-01:16:30",
+        "layer": "movies",
+        "title": "Paper Tiger",
+        "movieTitle": "Paper Tiger",
+        "start": "2026-12-01T16:30:00-06:00",
+        "expiresAt": "2026-12-01T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/paper-tiger/",
+        "sourceUrl": "https://hipointetheatre.org/movies/paper-tiger/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 115,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-01:19:00",
+        "layer": "movies",
+        "title": "On the Waterfront (35MM)",
+        "movieTitle": "On the Waterfront (35MM)",
+        "start": "2026-12-01T19:00:00-06:00",
+        "expiresAt": "2026-12-01T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening · Main Auditorium",
+        "url": "https://hipointetheatre.org/purchase/582042/",
+        "sourceUrl": "https://hipointetheatre.org/movies/on-the-waterfront-35mm/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 108,
+        "screenFormat": "35mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-02:16:30",
+        "layer": "movies",
+        "title": "Bitter Christmas",
+        "movieTitle": "Bitter Christmas",
+        "start": "2026-12-02T16:30:00-06:00",
+        "expiresAt": "2026-12-02T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 111,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-02:19:00",
+        "layer": "movies",
+        "title": "Paper Tiger",
+        "movieTitle": "Paper Tiger",
+        "start": "2026-12-02T19:00:00-06:00",
+        "expiresAt": "2026-12-02T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/paper-tiger/",
+        "sourceUrl": "https://hipointetheatre.org/movies/paper-tiger/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 115,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-02:19:00",
+        "layer": "movies",
+        "title": "Fantasia",
+        "movieTitle": "Fantasia",
+        "start": "2026-12-02T19:00:00-06:00",
+        "expiresAt": "2026-12-02T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/disneys-fantasia-1940-presented-by-strange-brew/",
+        "sourceUrl": "https://arkadincinema.com/event/disneys-fantasia-1940-presented-by-strange-brew/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-03:13:00",
+        "layer": "movies",
+        "title": "Paper Tiger",
+        "movieTitle": "Paper Tiger",
+        "start": "2026-12-03T13:00:00-06:00",
+        "expiresAt": "2026-12-03T13:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/paper-tiger/",
+        "sourceUrl": "https://hipointetheatre.org/movies/paper-tiger/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 115,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-03:15:30",
+        "layer": "movies",
+        "title": "Bitter Christmas",
+        "movieTitle": "Bitter Christmas",
+        "start": "2026-12-03T15:30:00-06:00",
+        "expiresAt": "2026-12-03T15:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 111,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-03:19:00",
+        "layer": "movies",
+        "title": "Kings of the Beach",
+        "movieTitle": "Kings of the Beach",
+        "start": "2026-12-03T19:00:00-06:00",
+        "expiresAt": "2026-12-03T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/kings-of-the-beach/",
+        "sourceUrl": "https://hipointetheatre.org/movies/kings-of-the-beach/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 91,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-03:19:00",
+        "layer": "movies",
+        "title": "The Lovely Bones",
+        "movieTitle": "The Lovely Bones",
+        "start": "2026-12-03T19:00:00-06:00",
+        "expiresAt": "2026-12-03T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/peter-jacksons-the-lovely-bones-2009-presented-by-dark-dream-cinema/",
+        "sourceUrl": "https://arkadincinema.com/event/peter-jacksons-the-lovely-bones-2009-presented-by-dark-dream-cinema/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-04:16:30",
+        "layer": "movies",
+        "title": "Mouse",
+        "movieTitle": "Mouse",
+        "start": "2026-12-04T16:30:00-06:00",
+        "expiresAt": "2026-12-04T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/mouse/",
+        "sourceUrl": "https://hipointetheatre.org/movies/mouse/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 120,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-04:19:00",
+        "layer": "movies",
+        "title": "Little Women (Craft Night)",
+        "movieTitle": "Little Women (Craft Night)",
+        "start": "2026-12-04T19:00:00-06:00",
+        "expiresAt": "2026-12-04T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/little-women-craft-night/",
+        "sourceUrl": "https://hipointetheatre.org/movies/little-women-craft-night/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 135,
+        "screenFormat": "4K DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-04:19:00",
+        "layer": "movies",
+        "title": "Hundreds of Beavers",
+        "movieTitle": "Hundreds of Beavers",
+        "start": "2026-12-04T19:00:00-06:00",
+        "expiresAt": "2026-12-04T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/hundreds-of-beavers-2022-w-winter-weather-slapstick-pre-show/",
+        "sourceUrl": "https://arkadincinema.com/event/hundreds-of-beavers-2022-w-winter-weather-slapstick-pre-show/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-04:21:15",
+        "layer": "movies",
+        "title": "Hundreds of Beavers",
+        "movieTitle": "Hundreds of Beavers",
+        "start": "2026-12-04T21:15:00-06:00",
+        "expiresAt": "2026-12-04T21:15:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/hundreds-of-beavers-2022/",
+        "sourceUrl": "https://arkadincinema.com/event/hundreds-of-beavers-2022/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-05:12:00",
+        "layer": "movies",
+        "title": "A Christmas Story",
+        "movieTitle": "A Christmas Story",
+        "start": "2026-12-05T12:00:00-06:00",
+        "expiresAt": "2026-12-05T12:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/a-christmas-story/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-christmas-story/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 93,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-05:14:00",
+        "layer": "movies",
+        "title": "Mouse",
+        "movieTitle": "Mouse",
+        "start": "2026-12-05T14:00:00-06:00",
+        "expiresAt": "2026-12-05T14:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/mouse/",
+        "sourceUrl": "https://hipointetheatre.org/movies/mouse/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 120,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-05:16:30",
+        "layer": "movies",
+        "title": "Bitter Christmas",
+        "movieTitle": "Bitter Christmas",
+        "start": "2026-12-05T16:30:00-06:00",
+        "expiresAt": "2026-12-05T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 111,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-05:18:00",
+        "layer": "movies",
+        "title": "Orfeo",
+        "movieTitle": "Orfeo",
+        "start": "2026-12-05T18:00:00-06:00",
+        "expiresAt": "2026-12-05T18:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/stunning-stop-motion-live-action-hybrid-orfeo-2025/",
+        "sourceUrl": "https://arkadincinema.com/event/stunning-stop-motion-live-action-hybrid-orfeo-2025/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-05:19:00",
+        "layer": "movies",
+        "title": "White Christmas",
+        "movieTitle": "White Christmas",
+        "start": "2026-12-05T19:00:00-06:00",
+        "expiresAt": "2026-12-05T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/white-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/white-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 120,
+        "screenFormat": "4K DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-05:20:00",
+        "layer": "movies",
+        "title": "Hundreds of Beavers",
+        "movieTitle": "Hundreds of Beavers",
+        "start": "2026-12-05T20:00:00-06:00",
+        "expiresAt": "2026-12-05T20:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/hundreds-of-beavers-2022-w-swag-giveaway/",
+        "sourceUrl": "https://arkadincinema.com/event/hundreds-of-beavers-2022-w-swag-giveaway/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-05:21:30",
+        "layer": "movies",
+        "title": "Die Hard",
+        "movieTitle": "Die Hard",
+        "start": "2026-12-05T21:30:00-06:00",
+        "expiresAt": "2026-12-05T21:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/die-hard/",
+        "sourceUrl": "https://hipointetheatre.org/movies/die-hard/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 132
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-06:12:30",
+        "layer": "movies",
+        "title": "Little Women",
+        "movieTitle": "Little Women",
+        "start": "2026-12-06T12:30:00-06:00",
+        "expiresAt": "2026-12-06T12:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/little-women/",
+        "sourceUrl": "https://hipointetheatre.org/movies/little-women/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-06:15:00",
+        "layer": "movies",
+        "title": "Emmet Otter's Jug-Band Christmas",
+        "movieTitle": "Emmet Otter's Jug-Band Christmas",
+        "start": "2026-12-06T15:00:00-06:00",
+        "expiresAt": "2026-12-06T15:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/emmet-otters-jug-band-christmas-1977-bonus-muppets-christmas-special-w-john-denver-the-muppets-pre-show-2-pm/",
+        "sourceUrl": "https://arkadincinema.com/event/emmet-otters-jug-band-christmas-1977-bonus-muppets-christmas-special-w-john-denver-the-muppets-pre-show-2-pm/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-06:15:30",
+        "layer": "movies",
+        "title": "Mouse",
+        "movieTitle": "Mouse",
+        "start": "2026-12-06T15:30:00-06:00",
+        "expiresAt": "2026-12-06T15:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/mouse/",
+        "sourceUrl": "https://hipointetheatre.org/movies/mouse/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 120,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-06:17:00",
+        "layer": "movies",
+        "title": "The Vigil",
+        "movieTitle": "The Vigil",
+        "start": "2026-12-06T17:00:00-06:00",
+        "expiresAt": "2026-12-06T17:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/horror-for-hanukkah-supernatural-jewish-folklore-thriller-the-vigil-2019/",
+        "sourceUrl": "https://arkadincinema.com/event/horror-for-hanukkah-supernatural-jewish-folklore-thriller-the-vigil-2019/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-06:18:00",
+        "layer": "movies",
+        "title": "Bitter Christmas",
+        "movieTitle": "Bitter Christmas",
+        "start": "2026-12-06T18:00:00-06:00",
+        "expiresAt": "2026-12-06T18:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 111,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-07:16:00",
+        "layer": "movies",
+        "title": "Mouse",
+        "movieTitle": "Mouse",
+        "start": "2026-12-07T16:00:00-06:00",
+        "expiresAt": "2026-12-07T16:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/mouse/",
+        "sourceUrl": "https://hipointetheatre.org/movies/mouse/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 120,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-07:18:30",
+        "layer": "movies",
+        "title": "Nuisance Bear",
+        "movieTitle": "Nuisance Bear",
+        "start": "2026-12-07T18:30:00-06:00",
+        "expiresAt": "2026-12-07T18:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/nuisance-bear/",
+        "sourceUrl": "https://hipointetheatre.org/movies/nuisance-bear/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 89,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-07:19:00",
+        "layer": "movies",
+        "title": "Bell, Book and Candle",
+        "movieTitle": "Bell, Book and Candle",
+        "start": "2026-12-07T19:00:00-06:00",
+        "expiresAt": "2026-12-07T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/have-yourself-a-witchy-little-christmas-with-bell-book-and-candle-1958-w-pop-up-shop-by-chaos-magick/",
+        "sourceUrl": "https://arkadincinema.com/event/have-yourself-a-witchy-little-christmas-with-bell-book-and-candle-1958-w-pop-up-shop-by-chaos-magick/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-07:20:30",
+        "layer": "movies",
+        "title": "Bitter Christmas",
+        "movieTitle": "Bitter Christmas",
+        "start": "2026-12-07T20:30:00-06:00",
+        "expiresAt": "2026-12-07T20:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 111,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-08:18:00",
+        "layer": "movies",
+        "title": "Mouse",
+        "movieTitle": "Mouse",
+        "start": "2026-12-08T18:00:00-06:00",
+        "expiresAt": "2026-12-08T18:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/mouse/",
+        "sourceUrl": "https://hipointetheatre.org/movies/mouse/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 120,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-08:20:30",
+        "layer": "movies",
+        "title": "Bitter Christmas",
+        "movieTitle": "Bitter Christmas",
+        "start": "2026-12-08T20:30:00-06:00",
+        "expiresAt": "2026-12-08T20:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 111,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-09:18:00",
+        "layer": "movies",
+        "title": "Mouse",
+        "movieTitle": "Mouse",
+        "start": "2026-12-09T18:00:00-06:00",
+        "expiresAt": "2026-12-09T18:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/mouse/",
+        "sourceUrl": "https://hipointetheatre.org/movies/mouse/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 120,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-09:19:00",
+        "layer": "movies",
+        "title": "Chicago",
+        "movieTitle": "Chicago",
+        "start": "2026-12-09T19:00:00-06:00",
+        "expiresAt": "2026-12-09T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/cecil-b-demilles-chicago-1927-presented-by-silents-please-stl-w-chicago-musical-songs-pre-show/",
+        "sourceUrl": "https://arkadincinema.com/event/cecil-b-demilles-chicago-1927-presented-by-silents-please-stl-w-chicago-musical-songs-pre-show/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-09:20:30",
+        "layer": "movies",
+        "title": "Bitter Christmas",
+        "movieTitle": "Bitter Christmas",
+        "start": "2026-12-09T20:30:00-06:00",
+        "expiresAt": "2026-12-09T20:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/bitter-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 111,
+        "screenFormat": "DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-10:13:00",
+        "layer": "movies",
+        "title": "One, Two, Three (35MM)",
+        "movieTitle": "One, Two, Three (35MM)",
+        "start": "2026-12-10T13:00:00-06:00",
+        "expiresAt": "2026-12-10T13:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/one-two-three-35mm/",
+        "sourceUrl": "https://hipointetheatre.org/movies/one-two-three-35mm/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 109,
+        "screenFormat": "35mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-11:18:30",
+        "layer": "movies",
+        "title": "Pee-wee's Playhouse Christmas Special",
+        "movieTitle": "Pee-wee's Playhouse Christmas Special",
+        "start": "2026-12-11T18:30:00-06:00",
+        "expiresAt": "2026-12-11T18:30:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/pee-wees-playhouse-christmas-special-1988-w-pee-wee-pre-show-at-530-pm-free/",
+        "sourceUrl": "https://arkadincinema.com/event/pee-wees-playhouse-christmas-special-1988-w-pee-wee-pre-show-at-530-pm-free/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-11:19:00",
+        "layer": "movies",
+        "title": "La Bola Negra (35MM)",
+        "movieTitle": "La Bola Negra (35MM)",
+        "start": "2026-12-11T19:00:00-06:00",
+        "expiresAt": "2026-12-11T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/la-bola-negra/",
+        "sourceUrl": "https://hipointetheatre.org/movies/la-bola-negra/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 155,
+        "screenFormat": "35mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-12:15:00",
+        "layer": "movies",
+        "title": "La Bola Negra (35MM)",
+        "movieTitle": "La Bola Negra (35MM)",
+        "start": "2026-12-12T15:00:00-06:00",
+        "expiresAt": "2026-12-12T15:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/la-bola-negra/",
+        "sourceUrl": "https://hipointetheatre.org/movies/la-bola-negra/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 155,
+        "screenFormat": "35mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-12:18:00",
+        "layer": "movies",
+        "title": "Game",
+        "movieTitle": "Game",
+        "start": "2026-12-12T18:00:00-06:00",
+        "expiresAt": "2026-12-12T18:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/game-2025-a-psychedelic-deliverance-w-sleaford-mods-videos-pre-show/",
+        "sourceUrl": "https://arkadincinema.com/event/game-2025-a-psychedelic-deliverance-w-sleaford-mods-videos-pre-show/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-12:20:00",
+        "layer": "movies",
+        "title": "Terrifier 3",
+        "movieTitle": "Terrifier 3",
+        "start": "2026-12-12T20:00:00-06:00",
+        "expiresAt": "2026-12-12T20:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/terrifier-3-2024/",
+        "sourceUrl": "https://arkadincinema.com/event/terrifier-3-2024/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-13:12:30",
+        "layer": "movies",
+        "title": "One, Two, Three (35MM)",
+        "movieTitle": "One, Two, Three (35MM)",
+        "start": "2026-12-13T12:30:00-06:00",
+        "expiresAt": "2026-12-13T12:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/one-two-three-35mm/",
+        "sourceUrl": "https://hipointetheatre.org/movies/one-two-three-35mm/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 109,
+        "screenFormat": "35mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-13:15:00",
+        "layer": "movies",
+        "title": "White Christmas",
+        "movieTitle": "White Christmas",
+        "start": "2026-12-13T15:00:00-06:00",
+        "expiresAt": "2026-12-13T15:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/white-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/white-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 120,
+        "screenFormat": "4K DCP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-13:17:00",
+        "layer": "movies",
+        "title": "The Long Day Closes",
+        "movieTitle": "The Long Day Closes",
+        "start": "2026-12-13T17:00:00-06:00",
+        "expiresAt": "2026-12-13T17:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/terence-davies-the-long-day-closes-1992-presented-by-lost-in-the-arthouse/",
+        "sourceUrl": "https://arkadincinema.com/event/terence-davies-the-long-day-closes-1992-presented-by-lost-in-the-arthouse/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-13:17:30",
+        "layer": "movies",
+        "title": "La Bola Negra (35MM)",
+        "movieTitle": "La Bola Negra (35MM)",
+        "start": "2026-12-13T17:30:00-06:00",
+        "expiresAt": "2026-12-13T17:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/la-bola-negra/",
+        "sourceUrl": "https://hipointetheatre.org/movies/la-bola-negra/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 155,
+        "screenFormat": "35mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:arkadin:2026-12-13:19:00",
+        "layer": "movies",
+        "title": "End of the Century: The Story of the Ramones",
+        "movieTitle": "End of the Century: The Story of the Ramones",
+        "start": "2026-12-13T19:00:00-06:00",
+        "expiresAt": "2026-12-13T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "address": "5228 Gravois Ave, St. Louis, MO 63116",
+        "description": "Arkadin Cinema & Bar · Scheduled film screening",
+        "url": "https://arkadincinema.com/event/end-of-the-century-the-story-of-the-ramones-2003-4k-restoration/",
+        "sourceUrl": "https://arkadincinema.com/event/end-of-the-century-the-story-of-the-ramones-2003-4k-restoration/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:arkadin",
+        "coordinateSource": "US Census address geocoder"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:hipointe:2026-12-19:14:30",
+        "layer": "movies",
+        "title": "White Christmas",
+        "movieTitle": "White Christmas",
+        "start": "2026-12-19T14:30:00-06:00",
+        "expiresAt": "2026-12-19T14:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "address": "Hi-Pointe Theatre, 1005 McCausland Ave, St. Louis, MO 63117",
+        "description": "Hi-Pointe Theatre · Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/white-christmas/",
+        "sourceUrl": "https://hipointetheatre.org/movies/white-christmas/",
+        "source": "Hi-Pointe Theatre · official calendar",
+        "sourceCheckedAt": "2026-12-01T14:06:34.308Z",
+        "refreshGroup": "reviewed:hipointe",
+        "runtimeMinutes": 120,
+        "screenFormat": "4K DCP"
       }
     }
   ],
