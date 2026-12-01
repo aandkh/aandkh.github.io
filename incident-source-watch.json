@@ -1031,11 +1031,46 @@
       ],
       "title": "Driver hits St. Louis firefighter with car at house fire, police say",
       "url": "https://www.firstalert4.com/2026/11/26/driver-hits-st-louis-firefighter-with-car-house-fire-police-say/"
+    },
+    "https://www.firstalert4.com/2026/11/30/siblings-face-murder-charges-cahokia-heights-shooting-that-killed-father-injured-baby/": {
+      "changedAt": "2026-12-01T12:00:47.655291+00:00",
+      "discoveredAt": "2026-12-01T12:00:47.655291+00:00",
+      "publishedAt": "2026-11-30T19:54:41+00:00",
+      "review": {
+        "checkedAt": "2026-12-01T12:00:47.655291+00:00",
+        "disposition": "outside-region",
+        "note": "Charging follow-up to the November 11 Cahokia Heights shooting in St. Clair County, Illinois, outside the St. Louis City and County incident region.",
+        "revision": "5f30604d1345cb7fe27f482dc2002b74b642eac3c60fda9f2ac92cd97c6a4a60"
+      },
+      "revision": "5f30604d1345cb7fe27f482dc2002b74b642eac3c60fda9f2ac92cd97c6a4a60",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Siblings face murder charges in Cahokia Heights shooting that killed father, injured baby",
+      "url": "https://www.firstalert4.com/2026/11/30/siblings-face-murder-charges-cahokia-heights-shooting-that-killed-father-injured-baby/"
+    },
+    "https://www.firstalert4.com/2026/11/30/university-city-man-sentenced-2025-murder/": {
+      "changedAt": "2026-12-01T12:00:47.655291+00:00",
+      "discoveredAt": "2026-12-01T12:00:47.655291+00:00",
+      "publishedAt": "2026-11-30T19:01:29+00:00",
+      "review": {
+        "checkedAt": "2026-12-01T12:00:47.655291+00:00",
+        "disposition": "mapped-historical",
+        "note": "Mapped the August 23, 2025 fatal shooting in the 3200 block of South Kingshighway using the reported public block, date and explicitly reported death; the November 2026 sentencing date was not used as the incident date.",
+        "revision": "3c1cf3bb527f0923007a77870e6474ecd9030b39686b54d04681b7faa2bda5e6"
+      },
+      "revision": "3c1cf3bb527f0923007a77870e6474ecd9030b39686b54d04681b7faa2bda5e6",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "University City man sentenced for 2025 murder",
+      "url": "https://www.firstalert4.com/2026/11/30/university-city-man-sentenced-2025-murder/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/01/tree-service-owner-says-winter-weather-caused-widespread-damage-st-louis-area/",
         "https://www.firstalert4.com/2026/11/29/kirkwood-fire-department-hosts-13th-annual-toys-tots-toy-drive-toy-picture-with-santa/",
         "https://www.firstalert4.com/2026/11/28/crews-scene-water-main-break-manchester/",
         "https://www.firstalert4.com/2026/11/28/local-small-businesses-impacted-by-power-outages-after-winter-storm/",
@@ -1054,18 +1089,19 @@
         "https://www.firstalert4.com/2026/11/19/victim-hit-by-car-killed-during-road-rage-incident-hazelwood-police-say/",
         "https://www.firstalert4.com/2026/11/20/st-louis-county-animal-shelter-asking-families-foster-dogs-over-thanksgiving/",
         "https://www.firstalert4.com/2026/11/20/man-sentenced-assault-ferguson-officer-during-2024-protest/",
-        "https://www.firstalert4.com/2026/11/20/2-hospitalized-after-car-hits-building-overturns-jennings/",
-        "https://www.firstalert4.com/2026/11/20/sale-vacant-kirkwood-ball-fields-approved-by-city-council-private-group-plans-sports-food-complex/"
+        "https://www.firstalert4.com/2026/11/20/2-hospitalized-after-car-hits-building-overturns-jennings/"
       ],
-      "contentChangedAt": "2026-11-29T12:05:54.018947+00:00",
-      "etag": "W/\"11c55-oEUtGM2/jkjdDnyeGopVx2WFhpg\"",
-      "lastModified": "Sun, 29 Nov 2026 12:05:57 GMT",
-      "latestPublishedAt": "2026-11-29T04:23:23+00:00",
-      "oldestPublishedAt": "2026-11-20T03:56:42+00:00",
+      "contentChangedAt": "2026-12-01T12:00:47.655291+00:00",
+      "etag": "W/\"10f3c-+JObdaljXkiQWN6dBku5RR2TQT0\"",
+      "lastModified": "Tue, 01 Dec 2026 12:00:52 GMT",
+      "latestPublishedAt": "2026-12-01T04:30:26+00:00",
+      "oldestPublishedAt": "2026-11-20T11:25:32+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/11/30/siblings-face-murder-charges-cahokia-heights-shooting-that-killed-father-injured-baby/",
+        "https://www.firstalert4.com/2026/11/30/university-city-man-sentenced-2025-murder/",
         "https://www.firstalert4.com/2026/11/26/driver-hits-st-louis-firefighter-with-car-house-fire-police-say/",
         "https://www.firstalert4.com/2026/11/25/police-searching-person-interest-cahokia-heights-shooting-that-killed-man-injured-baby/",
         "https://www.firstalert4.com/2026/11/25/man-dies-while-st-louis-jail-custody-city-officials-say/",
@@ -1083,15 +1119,13 @@
         "https://www.firstalert4.com/2026/11/20/man-charged-after-cutting-churchs-internet-lines-steal-copper-st-louis-police-say/",
         "https://www.firstalert4.com/2026/11/20/person-police-custody-after-smoke-shop-burglarized/",
         "https://www.firstalert4.com/2026/11/20/driving-instructor-says-emotional-control-is-top-lesson-drivers-light-recent-road-rage-incidents/",
-        "https://www.firstalert4.com/2026/11/20/man-shot-near-his-4-year-old-grandson-outside-florissant-gas-station-police-say/",
-        "https://www.firstalert4.com/2026/11/19/st-louis-bill-would-use-marijuana-tax-money-code-blue-shelter-program/",
-        "https://www.firstalert4.com/2026/11/01/triple-shooting-leaves-1-dead-2-injured-north-county/"
+        "https://www.firstalert4.com/2026/11/20/man-shot-near-his-4-year-old-grandson-outside-florissant-gas-station-police-say/"
       ],
-      "contentChangedAt": "2026-11-27T12:05:08.802830+00:00",
-      "etag": "W/\"e3d6-B31KLxcB4hAVkLxUnSGTiq6ywKQ\"",
-      "lastModified": "Fri, 27 Nov 2026 12:03:41 GMT",
-      "latestPublishedAt": "2026-11-26T18:03:05+00:00",
-      "oldestPublishedAt": "2026-11-19T14:53:19+00:00",
+      "contentChangedAt": "2026-12-01T12:00:47.655291+00:00",
+      "etag": "W/\"ed07-w8rUgEz96H1ttBIRix5hOz5Mnk0\"",
+      "lastModified": "Tue, 01 Dec 2026 11:57:00 GMT",
+      "latestPublishedAt": "2026-11-30T19:54:41+00:00",
+      "oldestPublishedAt": "2026-11-20T02:32:53+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
