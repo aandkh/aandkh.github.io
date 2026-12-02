@@ -1065,11 +1065,141 @@
       ],
       "title": "University City man sentenced for 2025 murder",
       "url": "https://www.firstalert4.com/2026/11/30/university-city-man-sentenced-2025-murder/"
+    },
+    "https://www.firstalert4.com/2026/12/01/documents-man-accused-hitting-person-head-with-hammer-said-he-would-kill-them/": {
+      "changedAt": "2026-12-02T12:01:30.389276+00:00",
+      "discoveredAt": "2026-12-02T12:01:30.389276+00:00",
+      "publishedAt": "2026-12-01T22:30:42+00:00",
+      "review": {
+        "checkedAt": "2026-12-02T12:01:30.389276+00:00",
+        "disposition": "mapped",
+        "note": "Mapped the reported November 29 hammer assault to the approximate public block; preliminary charge language and one reported visible injury were preserved.",
+        "revision": "2c860c56023c77463877b894b8698e9a7a0da57ccfbfc30b5268b8b063e88c32"
+      },
+      "revision": "2c860c56023c77463877b894b8698e9a7a0da57ccfbfc30b5268b8b063e88c32",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "DOCUMENTS: Man accused of hitting person on the head with hammer, said he would kill them",
+      "url": "https://www.firstalert4.com/2026/12/01/documents-man-accused-hitting-person-head-with-hammer-said-he-would-kill-them/"
+    },
+    "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/": {
+      "changedAt": "2026-12-02T12:01:30.389276+00:00",
+      "discoveredAt": "2026-12-02T12:01:30.389276+00:00",
+      "publishedAt": "2026-12-01T23:45:23+00:00",
+      "review": {
+        "checkedAt": "2026-12-02T12:01:30.389276+00:00",
+        "disposition": "corrected-existing",
+        "note": "Matched to the existing official Wellston record and added explicit police-caused fatality evidence; no duplicate incident was created.",
+        "revision": "e2b9de1770e8a63ebe798e627ffc63292236bd8a5e2b89dd7abf9c043f04b77a"
+      },
+      "revision": "e2b9de1770e8a63ebe798e627ffc63292236bd8a5e2b89dd7abf9c043f04b77a",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "Family seeks video after deadly police shooting in Wellston",
+      "url": "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/"
+    },
+    "https://www.firstalert4.com/2026/12/01/man-found-dead-west-end-neighborhood-police-investigating/": {
+      "changedAt": "2026-12-02T12:01:30.389276+00:00",
+      "discoveredAt": "2026-12-02T12:01:30.389276+00:00",
+      "publishedAt": "2026-12-01T21:50:43+00:00",
+      "review": {
+        "checkedAt": "2026-12-02T12:01:30.389276+00:00",
+        "disposition": "mapped-death-investigation",
+        "note": "Mapped the December 1 death investigation to the approximate Etzel Avenue block. Cause and manner remain unknown, so it was not classified as a homicide.",
+        "revision": "21d81a5f435b06d10124bd80ef85caa60069e20742ff246159da28a5d36a441b"
+      },
+      "revision": "21d81a5f435b06d10124bd80ef85caa60069e20742ff246159da28a5d36a441b",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man found dead in West End neighborhood, police investigating",
+      "url": "https://www.firstalert4.com/2026/12/01/man-found-dead-west-end-neighborhood-police-investigating/"
+    },
+    "https://www.firstalert4.com/2026/12/01/really-hurtful-video-shows-man-stealing-north-st-louis-daycare/": {
+      "changedAt": "2026-12-02T12:01:30.389276+00:00",
+      "discoveredAt": "2026-12-02T12:01:30.389276+00:00",
+      "publishedAt": "2026-12-01T23:39:00+00:00",
+      "review": {
+        "checkedAt": "2026-12-02T12:01:30.389276+00:00",
+        "disposition": "insufficient-occurrence",
+        "note": "Reviewed, but the article did not supply defensible exact occurrence dates and a public block for the Thanksgiving-weekend theft series; no guessed map record was added.",
+        "revision": "8ecdc2dc6aa752d38d36bd1d157ad7de14da1ee0950f746f8b189683d95764ac"
+      },
+      "revision": "8ecdc2dc6aa752d38d36bd1d157ad7de14da1ee0950f746f8b189683d95764ac",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "‘Really hurtful’: Video shows man stealing from north St Louis daycare",
+      "url": "https://www.firstalert4.com/2026/12/01/really-hurtful-video-shows-man-stealing-north-st-louis-daycare/"
+    },
+    "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/": {
+      "changedAt": "2026-12-02T12:01:30.389276+00:00",
+      "discoveredAt": "2026-12-02T12:01:30.389276+00:00",
+      "publishedAt": "2026-12-01T21:20:14+00:00",
+      "review": {
+        "checkedAt": "2026-12-02T12:01:30.389276+00:00",
+        "disposition": "mapped-historical",
+        "note": "Added the newly surfaced July 6, 2023 fatal shooting to the permanent archive using the incident date and approximate Kennerly Avenue block, not the sentencing date.",
+        "revision": "74de3b146473e3a40f4ae20c7db67fad3c15a9a7017d0e45720ea3064ca5fd0f"
+      },
+      "revision": "74de3b146473e3a40f4ae20c7db67fad3c15a9a7017d0e45720ea3064ca5fd0f",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "St. Louis County man who plotted to kill mom for insurance payoff sentenced",
+      "url": "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/"
+    },
+    "https://www.firstalert4.com/2026/12/02/more-than-30-vehicles-broken-into-south-st-louis-apartment-complex/": {
+      "changedAt": "2026-12-02T12:01:30.389276+00:00",
+      "discoveredAt": "2026-12-02T12:01:30.389276+00:00",
+      "publishedAt": "2026-12-02T00:54:11+00:00",
+      "review": {
+        "checkedAt": "2026-12-02T12:01:30.389276+00:00",
+        "disposition": "mapped-summary",
+        "note": "Mapped one summary record for the reported 35 vehicle break-ins across November 29-30 at the public apartment-complex area; no individual vehicle or residence was marked.",
+        "revision": "eca22d93fa9c82250d8f5b56bb0600cd1027132a1c7c30e41262648c3b7dce4a"
+      },
+      "revision": "eca22d93fa9c82250d8f5b56bb0600cd1027132a1c7c30e41262648c3b7dce4a",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "More than 30 vehicles broken into at south St. Louis apartment complex",
+      "url": "https://www.firstalert4.com/2026/12/02/more-than-30-vehicles-broken-into-south-st-louis-apartment-complex/"
+    },
+    "https://www.firstalert4.com/2026/12/02/not-guilty-plea-entered-trial-set-man-accused-setting-fatal-fire-cahokia-heights-spa/": {
+      "changedAt": "2026-12-02T12:01:30.389276+00:00",
+      "discoveredAt": "2026-12-02T12:01:30.389276+00:00",
+      "publishedAt": "2026-12-02T00:06:16+00:00",
+      "review": {
+        "checkedAt": "2026-12-02T12:01:30.389276+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed; the fatal fire occurred in Cahokia Heights, Illinois, outside the City-and-County incident map scope.",
+        "revision": "be014b9733b1c2f3879a0718ce9b4aed9e7a9b638167f7a2e4582ba8d6a4f6f2"
+      },
+      "revision": "be014b9733b1c2f3879a0718ce9b4aed9e7a9b638167f7a2e4582ba8d6a4f6f2",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Not guilty plea entered, trial set for man accused of setting fatal fire at Cahokia Heights spa",
+      "url": "https://www.firstalert4.com/2026/12/02/not-guilty-plea-entered-trial-set-man-accused-setting-fatal-fire-cahokia-heights-spa/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/02/fire-spreads-into-attic-2-story-home-clayton/",
+        "https://www.firstalert4.com/2026/12/02/goats-clear-invasive-plants-st-louis-county-park/",
+        "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/",
+        "https://www.firstalert4.com/2026/12/01/st-louis-county-detainees-draw-portraits-help-shelter-dogs-find-homes/",
+        "https://www.firstalert4.com/2026/12/01/documents-man-accused-hitting-person-head-with-hammer-said-he-would-kill-them/",
+        "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/",
+        "https://www.firstalert4.com/2026/12/01/where-get-rid-tree-limbs-debris-following-thanksgivings-winter-storm/",
+        "https://www.firstalert4.com/2026/12/01/i-270-close-north-st-louis-county-this-weekend-bridge-demolition/",
+        "https://www.firstalert4.com/2026/12/01/lemay-fire-protection-district-warns-lithium-ion-battery-dangers-after-recent-fires/",
         "https://www.firstalert4.com/2026/12/01/tree-service-owner-says-winter-weather-caused-widespread-damage-st-louis-area/",
         "https://www.firstalert4.com/2026/11/29/kirkwood-fire-department-hosts-13th-annual-toys-tots-toy-drive-toy-picture-with-santa/",
         "https://www.firstalert4.com/2026/11/28/crews-scene-water-main-break-manchester/",
@@ -1080,26 +1210,24 @@
         "https://www.firstalert4.com/2026/11/26/modot-warns-slick-roads-traffic-signal-outages-across-st-louis-area-thanksgiving-morning/",
         "https://www.firstalert4.com/2026/11/24/4-custody-after-triple-shooting-st-louis-county/",
         "https://www.firstalert4.com/2026/11/24/texas-man-sentenced-15-years-1992-sexual-assault-case-out-st-louis-county/",
-        "https://www.firstalert4.com/2026/11/24/adopted-children-thankful-new-forever-families-before-thanksgiving/",
-        "https://www.firstalert4.com/2026/11/23/police-ask-public-help-after-siblings-killed-teen-critically-injured-outside-concert-venue/",
-        "https://www.firstalert4.com/2026/11/23/documents-man-accused-messaging-an-underage-girl-caught-undercover-operation/",
-        "https://www.firstalert4.com/2026/11/23/children-prepare-hanukkah-brentwood-home-depot-18th-year-row/",
-        "https://www.firstalert4.com/2026/11/22/person-killed-single-car-crash-i-170-north-county/",
-        "https://www.firstalert4.com/2026/11/22/wreath-every-veteran-nonprofit-campaign-helping-honor-those-jefferson-barracks/",
-        "https://www.firstalert4.com/2026/11/19/victim-hit-by-car-killed-during-road-rage-incident-hazelwood-police-say/",
-        "https://www.firstalert4.com/2026/11/20/st-louis-county-animal-shelter-asking-families-foster-dogs-over-thanksgiving/",
-        "https://www.firstalert4.com/2026/11/20/man-sentenced-assault-ferguson-officer-during-2024-protest/",
-        "https://www.firstalert4.com/2026/11/20/2-hospitalized-after-car-hits-building-overturns-jennings/"
+        "https://www.firstalert4.com/2026/11/24/adopted-children-thankful-new-forever-families-before-thanksgiving/"
       ],
-      "contentChangedAt": "2026-12-01T12:00:47.655291+00:00",
-      "etag": "W/\"10f3c-+JObdaljXkiQWN6dBku5RR2TQT0\"",
-      "lastModified": "Tue, 01 Dec 2026 12:00:52 GMT",
-      "latestPublishedAt": "2026-12-01T04:30:26+00:00",
-      "oldestPublishedAt": "2026-11-20T11:25:32+00:00",
+      "contentChangedAt": "2026-12-02T12:01:30.389276+00:00",
+      "etag": "W/\"fd3f-BBxeoQkfznjcTwITIghnexPnx6U\"",
+      "lastModified": "Wed, 02 Dec 2026 12:01:34 GMT",
+      "latestPublishedAt": "2026-12-02T11:45:33+00:00",
+      "oldestPublishedAt": "2026-11-24T19:55:36+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/02/more-than-30-vehicles-broken-into-south-st-louis-apartment-complex/",
+        "https://www.firstalert4.com/2026/12/02/not-guilty-plea-entered-trial-set-man-accused-setting-fatal-fire-cahokia-heights-spa/",
+        "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/",
+        "https://www.firstalert4.com/2026/12/01/really-hurtful-video-shows-man-stealing-north-st-louis-daycare/",
+        "https://www.firstalert4.com/2026/12/01/man-found-dead-west-end-neighborhood-police-investigating/",
+        "https://www.firstalert4.com/2026/12/01/memphis-man-sentenced-12-years-federal-prison-after-admitting-sex-trafficking-child/",
+        "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/",
         "https://www.firstalert4.com/2026/11/30/siblings-face-murder-charges-cahokia-heights-shooting-that-killed-father-injured-baby/",
         "https://www.firstalert4.com/2026/11/30/university-city-man-sentenced-2025-murder/",
         "https://www.firstalert4.com/2026/11/26/driver-hits-st-louis-firefighter-with-car-house-fire-police-say/",
@@ -1112,20 +1240,13 @@
         "https://www.firstalert4.com/2026/11/23/lindenwood-cheerleader-pleads-not-guilty-sexual-assault-charges-involving-student/",
         "https://www.firstalert4.com/2026/11/23/former-st-francois-county-deputy-charged-with-sex-crimes-against-minor/",
         "https://www.firstalert4.com/2026/11/23/14-year-old-girl-critically-injured-st-louis-shooting-police-say/",
-        "https://www.firstalert4.com/2026/11/23/14-year-old-boy-27-year-old-woman-dead-15-year-old-critically-injured-midtown-st-louis-shooting/",
-        "https://www.firstalert4.com/2026/11/21/woman-dies-overnight-after-south-city-shooting/",
-        "https://www.firstalert4.com/2026/11/19/victim-hit-by-car-killed-during-road-rage-incident-hazelwood-police-say/",
-        "https://www.firstalert4.com/2026/11/20/man-sentenced-assault-ferguson-officer-during-2024-protest/",
-        "https://www.firstalert4.com/2026/11/20/man-charged-after-cutting-churchs-internet-lines-steal-copper-st-louis-police-say/",
-        "https://www.firstalert4.com/2026/11/20/person-police-custody-after-smoke-shop-burglarized/",
-        "https://www.firstalert4.com/2026/11/20/driving-instructor-says-emotional-control-is-top-lesson-drivers-light-recent-road-rage-incidents/",
-        "https://www.firstalert4.com/2026/11/20/man-shot-near-his-4-year-old-grandson-outside-florissant-gas-station-police-say/"
+        "https://www.firstalert4.com/2026/11/23/14-year-old-boy-27-year-old-woman-dead-15-year-old-critically-injured-midtown-st-louis-shooting/"
       ],
-      "contentChangedAt": "2026-12-01T12:00:47.655291+00:00",
-      "etag": "W/\"ed07-w8rUgEz96H1ttBIRix5hOz5Mnk0\"",
-      "lastModified": "Tue, 01 Dec 2026 11:57:00 GMT",
-      "latestPublishedAt": "2026-11-30T19:54:41+00:00",
-      "oldestPublishedAt": "2026-11-20T02:32:53+00:00",
+      "contentChangedAt": "2026-12-02T12:01:30.389276+00:00",
+      "etag": "W/\"ecec-M80JPg7achjZRppokHaB9vNM0WU\"",
+      "lastModified": "Wed, 02 Dec 2026 12:01:37 GMT",
+      "latestPublishedAt": "2026-12-02T00:54:11+00:00",
+      "oldestPublishedAt": "2026-11-23T11:24:52+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

@@ -21,6 +21,17 @@
     "source": "US Census Geocoder",
     "sourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1050+North+Lindbergh%2C+Room+215.+St.+Louis%2C+MO+63132&benchmark=Public_AR_Current&format=json"
   },
+  "10701 lambert international blvd. st. louis, mo 63145-0212": {
+    "address": "10701 Lambert International Blvd. St. Louis, MO 63145-0212",
+    "coordinates": [
+      -90.369318048099,
+      38.742396277461
+    ],
+    "locationAccuracy": "Approximate published street address · Census address interpolation",
+    "matchedAddress": "10701 LAMBERT INTERNATIONAL BLVD, SAINT LOUIS, MO, 63145",
+    "source": "US Census Geocoder",
+    "sourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10701+Lambert+International+Blvd.+St.+Louis%2C+MO+63145-0212&benchmark=Public_AR_Current&format=json"
+  },
   "1114 market st st. louis, mo 63101": {
     "address": "1114 Market St St. Louis, MO 63101",
     "coordinates": [

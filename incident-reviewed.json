@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-01T12:00:47.655291+00:00",
+  "reviewedAt": "2026-12-02T12:01:30.389276+00:00",
   "features": [
     {
       "type": "Feature",
@@ -334,6 +334,8 @@
         "id": "incident:county-wellston-sutter",
         "title": "Fatal officer shooting investigation · Wellston",
         "incidentAt": "2026-11-05T13:05:00-06:00",
+        "incidentDate": "2026-11-05",
+        "incidentTimeAccuracy": "encounter start time; shooting occurred later",
         "incidentKind": "shooting",
         "jurisdiction": "county",
         "deaths": 1,
@@ -348,6 +350,15 @@
         "sourceId": "county-releases",
         "incidentTypes": [
           "shooting"
+        ],
+        "fatalityEvidence": [
+          {
+            "category": "police",
+            "deaths": 1,
+            "sourceUrl": "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/",
+            "summary": "First Alert 4 reported that Marcus Thornton died after officers with the multi-jurisdictional response team shot him during the November 5 Wellston encounter.",
+            "checkedAt": "2026-12-02T12:01:30.389276+00:00"
+          }
         ]
       }
     },
@@ -2582,14 +2593,136 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-90.269, 38.552]
+      },
+      "properties": {
+        "id": "incident:city-greenway-trail-vehicle-break-ins-20261129",
+        "title": "35 vehicle break-ins · Greenway Trail Apartments",
+        "incidentAt": "2026-11-29",
+        "incidentDate": "2026-11-29",
+        "incidentTimeAccuracy": "two-night series beginning November 29",
+        "incidentKind": "vehicle break-in",
+        "incidentTypes": ["vehicle break-in"],
+        "jurisdiction": "city",
+        "address": "Greenway Trail Apartments area, Carondelet, St. Louis, MO",
+        "sourceId": "city-reviewed-news",
+        "source": "First Alert 4 · SLMPD reporting",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/02/more-than-30-vehicles-broken-into-south-st-louis-apartment-complex/",
+        "url": "https://www.firstalert4.com/2026/12/02/more-than-30-vehicles-broken-into-south-st-louis-apartment-complex/",
+        "sourceCheckedAt": "2026-12-02T12:01:30.389276+00:00",
+        "description": "St. Louis police reported 22 vehicle break-ins at the apartment complex Sunday night, November 29, and 13 more Monday night, November 30. The marker summarizes the reported two-night series and identifies the public apartment-complex area, not any individual vehicle or residence.",
+        "locationAccuracy": "Reported apartment-complex public area, rounded to about 100 m; not an individual vehicle or residence.",
+        "locationSourceUrl": "https://www.greenwaytrailapts.com/",
+        "color": "#c52f73"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-90.314, 38.815]
+      },
+      "properties": {
+        "id": "incident:county-canterbury-hammer-assault-20261129",
+        "title": "Hammer assault · Canterbury Drive",
+        "incidentAt": "2026-11-29T04:45:00-06:00",
+        "incidentDate": "2026-11-29",
+        "incidentTimeAccuracy": "approximate",
+        "incidentKind": "assault",
+        "incidentTypes": ["assault"],
+        "jurisdiction": "county",
+        "address": "2000 block of Canterbury Drive, St. Louis County, MO",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 · St. Louis County police and court records",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/01/documents-man-accused-hitting-person-head-with-hammer-said-he-would-kill-them/",
+        "url": "https://www.firstalert4.com/2026/12/01/documents-man-accused-hitting-person-head-with-hammer-said-he-would-kill-them/",
+        "sourceCheckedAt": "2026-12-02T12:01:30.389276+00:00",
+        "description": "County police and court records reported that a person was struck in the head with a hammer in the 2000 block of Canterbury Drive around 4:45 a.m. November 29 and had a visible injury. A suspect was charged with first-degree assault. Preliminary accusation; not a finding of guilt.",
+        "locationAccuracy": "Approximate reported public block, rounded to about 100 m; not an exact residence or assault position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2000+block+Canterbury+Drive%2C+St+Louis+County%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=3",
+        "color": "#c52f73",
+        "injuries": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-90.287, 38.664]
+      },
+      "properties": {
+        "id": "incident:city-etzel-death-investigation-20261201",
+        "title": "Death investigation · Etzel Avenue",
+        "incidentAt": "2026-12-01T14:20:00-06:00",
+        "incidentDate": "2026-12-01",
+        "incidentTimeAccuracy": "approximate discovery time",
+        "incidentKind": "death investigation",
+        "incidentTypes": ["death investigation"],
+        "jurisdiction": "city",
+        "address": "5800 block of Etzel Avenue, St. Louis, MO",
+        "sourceId": "city-reviewed-news",
+        "source": "First Alert 4 · SLMPD reporting",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/01/man-found-dead-west-end-neighborhood-police-investigating/",
+        "url": "https://www.firstalert4.com/2026/12/01/man-found-dead-west-end-neighborhood-police-investigating/",
+        "sourceCheckedAt": "2026-12-02T12:01:30.389276+00:00",
+        "description": "Police reported that a man was found dead in the 5800 block of Etzel Avenue around 2:20 p.m. December 1. Homicide detectives were called to investigate, but police had not reported a cause or manner of death. This record does not classify the death as a homicide.",
+        "locationAccuracy": "Approximate reported public block, rounded to about 100 m; not an exact body or private-property position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5800+block+Etzel+Avenue%2C+St+Louis%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=3",
+        "color": "#c52f73",
+        "deaths": 1,
+        "severity": "fatal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-90.243, 38.663]
+      },
+      "properties": {
+        "id": "incident:city-kennerly-worthem-murder-20230706",
+        "title": "Fatal shooting · Kennerly Avenue",
+        "incidentAt": "2023-07-06",
+        "incidentDate": "2023-07-06",
+        "incidentTimeAccuracy": "date-only",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting"],
+        "jurisdiction": "city",
+        "address": "4400 block of Kennerly Avenue, St. Louis, MO",
+        "sourceId": "city-reviewed-news",
+        "source": "First Alert 4 · federal prosecutors reporting",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/",
+        "url": "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/",
+        "sourceCheckedAt": "2026-12-02T12:01:30.389276+00:00",
+        "description": "Federal prosecutors reported that a woman was shot multiple times and her body was left in an alley in the 4400 block of Kennerly Avenue on July 6, 2023. A defendant was sentenced in December 2026 after pleading guilty in the murder-for-hire case.",
+        "locationAccuracy": "Approximate reported public block, rounded to about 100 m; not an exact body position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4400+block+Kennerly+Avenue%2C+St+Louis%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=3",
+        "color": "#c52f73",
+        "deaths": 1,
+        "severity": "fatal",
+        "fatalityEvidence": [
+          {
+            "category": "other-homicide",
+            "deaths": 1,
+            "sourceUrl": "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/",
+            "summary": "First Alert 4, citing federal prosecutors, reported that the victim was shot multiple times and killed in the July 6, 2023 murder-for-hire case.",
+            "checkedAt": "2026-12-02T12:01:30.389276+00:00"
+          }
+        ]
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-11-26T12:01:37.803341+00:00",
+    "county-reviewed-news": "2026-12-02T12:01:30.389276+00:00",
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-11-25T12:12:55.272474+00:00",
-    "city-reviewed-news": "2026-12-01T12:00:47.655291+00:00"
+    "city-reviewed-news": "2026-12-02T12:01:30.389276+00:00"
   },
   "sourceReviewDetails": {
     "county-chesterfield-bulletins": {

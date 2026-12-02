@@ -94,16 +94,24 @@ def water_features(raw, now):
 
 def city_features(raw, now):
     # Select the current-service-outages table, never the historical maintenance table.
-    tables = re.findall(r'<table\b[^>]*>.*?</table>', raw, re.S|re.I)
-    table = next((t for t in tables if 'Taken Out of Service' in t and 'Est. Time Restored' in t), None)
-    if table is None:
-        raise ValueError('City current outage table missing; manual review required')
     updated_match = re.search(r'Last Updated\s*<strong[^>]*>(.*?)</strong>',raw,re.S|re.I)
     if not updated_match:
         raise ValueError('City update timestamp missing')
     updated = dt.datetime.strptime(text(updated_match[1]),'%I:%M %p, %B %d, %Y').replace(tzinfo=CENTRAL)
     if now-updated > dt.timedelta(hours=6):
         raise ValueError('City source table is more than six hours old')
+    tables = re.findall(r'<table\b[^>]*>.*?</table>', raw, re.S|re.I)
+    table = next((t for t in tables if 'Taken Out of Service' in t and 'Est. Time Restored' in t), None)
+    if table is None:
+        empty = re.search(
+            r'<p\b[^>]*class=["\'][^"\']*\boutage-table-empty\b[^"\']*["\'][^>]*>'
+            r'\s*No active water main outages at this time\.?\s*</p>',
+            raw,
+            re.S|re.I,
+        )
+        if empty:
+            return []
+        raise ValueError('City current outage table missing; manual review required')
     results=[]
     for row in re.findall(r'<tr\b[^>]*>.*?</tr>',table,re.S|re.I):
         cells = re.findall(r'<td\b[^>]*>(.*?)</td>',row,re.S|re.I)

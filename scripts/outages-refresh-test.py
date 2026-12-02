@@ -35,6 +35,20 @@ def main():
     assert 'time not provided' in props['description']
     assert 'Estimated restoration not provided' in props['description']
     assert '1970' not in props['description']
+    empty = (
+        f'Last Updated <strong>{updated.strftime("%I:%M %p, %B %d, %Y")}</strong>'
+        '<p class="outage-table-empty">No active water main outages at this time.</p>'
+    )
+    assert MODULE.city_features(empty, now) == []
+    try:
+        MODULE.city_features(
+            f'Last Updated <strong>{updated.strftime("%I:%M %p, %B %d, %Y")}</strong>',
+            now,
+        )
+    except ValueError as error:
+        assert 'table missing' in str(error)
+    else:
+        raise AssertionError('Missing table and official empty marker must fail closed')
     print('City water outage parser regression checks passed')
 
 

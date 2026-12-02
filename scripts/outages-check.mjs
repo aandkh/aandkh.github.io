@@ -16,7 +16,8 @@ const streams=terrainStreams();assert(streams.raster);assert.equal(streams.tileU
 const mock={tileLayer:(url,options)=>({url,options})};assert.equal(createStreamsLayer(mock,.6).options.maxNativeZoom,17);
 const data=JSON.parse(await fs.readFile(new URL('../outages-expanded.json',import.meta.url)));assert(data.features.length>0);const ids=new Set();let city=0,county=0;
 for(const f of data.features){assert(!ids.has(f.properties.id));ids.add(f.properties.id);assert.match(f.properties.url,/^https:\/\//);assert(Number.isFinite(Date.parse(f.properties.expiresAt)));assert(f.properties.sourceCheckedAt);if(f.properties.source==='City of St. Louis Water Division')city++;if(f.properties.source==='Missouri American Water')county++;}
-assert(city>0);assert(county>0);
+const cityCheck=data.sourceChecks?.find(source=>source.id==='city-water');
+assert.equal(cityCheck?.ok,true,'City source must be successfully checked even when it explicitly reports zero active outages');assert(county>0);
 // First paint must not await ArcGIS; background calls share the in-flight pair
 // and merge into the latest electricity response without relabeling water.
 const actualNow=Date.now(),savedCity={type:'Feature',geometry:null,properties:{id:'city-water:fixture',utility:'water',title:'Water · test street',source:'City of St. Louis Water Division',sourceCheckedAt:new Date(actualNow).toISOString(),expiresAt:new Date(actualNow+3600000).toISOString()}};
@@ -34,4 +35,4 @@ try{
  const originalDocument=globalThis.document;globalThis.document={createElement:tag=>({tag,ownerDocument:globalThis.document,children:[],textContent:'',append(...children){this.children.push(...children);}}),createTextNode:text=>({textContent:text,children:[]})};
  try{const host=globalThis.document.createElement('div');appendUtilityStatus(host,fresh);const text=node=>[node.textContent,...node.children.map(text)].join(' ');assert.match(text(host),/4 reported electric customers out/);assert.match(text(host),/2 water service notices/);assert.match(text(host),/MassOutage/);assert.match(text(host),/CC BY 4.0/);const detail=globalThis.document.createElement('div');appendOutageCredit(detail,sourceFixture);assert.match(text(detail),/as of Nov 15, 12:00 PM/);assert.match(text(detail),/Reported utility/);assert.equal(detail.children[0].children[0].href,credited.url);const waterDetail=globalThis.document.createElement('div');appendOutageCredit(waterDetail,{utility:'water'});assert.equal(waterDetail.children.length,0);}finally{globalThis.document=originalDocument;}
 }finally{globalThis.fetch=originalFetch;release();}
-console.log(`PASS: ${data.features.length} sourced water notices, City + County, expiry, polygon provenance, instant snapshot, deduplicated background refresh, offline fallback, utility summary, cached Streams tiles.`);
+console.log(`PASS: ${data.features.length} sourced water notices, verified City source, County notices, expiry, polygon provenance, instant snapshot, deduplicated background refresh, offline fallback, utility summary, cached Streams tiles.`);
