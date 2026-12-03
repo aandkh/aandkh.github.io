@@ -153,6 +153,17 @@
     "source": "US Census Geocoder",
     "sourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5595+Grand+Drive+in+Forest+Park%2C+St.+Louis+St.+Louis%2C+MO+63112&benchmark=Public_AR_Current&format=json"
   },
+  "5700 lindell blvd, st louis, mo 63112": {
+    "address": "5700 Lindell Blvd, St Louis, MO 63112",
+    "coordinates": [
+      -90.294956172932,
+      38.646936483602
+    ],
+    "locationAccuracy": "Approximate published street address · Census address interpolation",
+    "matchedAddress": "5700 LINDELL BLVD, SAINT LOUIS, MO, 63112",
+    "source": "US Census Geocoder",
+    "sourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5700+Lindell+Blvd%2C+St+Louis%2C+MO+63112&benchmark=Public_AR_Current&format=json"
+  },
   "6401 wade avenue st. louis, mo 63139": {
     "address": "6401 Wade Avenue St. Louis, MO 63139",
     "coordinates": [

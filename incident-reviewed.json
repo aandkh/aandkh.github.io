@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-02T12:01:30.389276+00:00",
+  "reviewedAt": "2026-12-03T12:03:08.207402+00:00",
   "features": [
     {
       "type": "Feature",
@@ -2715,6 +2715,44 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-90.224, 38.599]
+      },
+      "properties": {
+        "id": "incident:city-jefferson-arsenal-fatal-shooting-20260518",
+        "title": "Fatal shooting · Jefferson and Arsenal",
+        "incidentAt": "2026-05-18",
+        "incidentDate": "2026-05-18",
+        "incidentTimeAccuracy": "date-only",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting"],
+        "jurisdiction": "city",
+        "address": "South Jefferson Avenue at Arsenal Street, St. Louis, MO",
+        "sourceId": "city-reviewed-news",
+        "source": "First Alert 4 · SLMPD and court records",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/02/man-charged-with-murder-may-shooting-benton-park-neighborhood/",
+        "url": "https://www.firstalert4.com/2026/12/02/man-charged-with-murder-may-shooting-benton-park-neighborhood/",
+        "sourceCheckedAt": "2026-12-03T12:03:08.207402+00:00",
+        "description": "St. Louis police and a probable-cause statement reported that Davonte Biddings was shot near Jefferson Avenue and Arsenal Street on May 18, 2026. He was driven to a gas station, where officers found him injured, and later died. A suspect was charged in December; preliminary accusations are not findings of guilt.",
+        "locationAccuracy": "Approximate reported public intersection, rounded to about 100 m; not an exact shooting position or private residence.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Jefferson+Avenue+and+Arsenal+Street%2C+St+Louis%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=3",
+        "color": "#c52f73",
+        "deaths": 1,
+        "severity": "fatal",
+        "fatalityEvidence": [
+          {
+            "category": "other-homicide",
+            "deaths": 1,
+            "sourceUrl": "https://www.firstalert4.com/2026/12/02/man-charged-with-murder-may-shooting-benton-park-neighborhood/",
+            "summary": "First Alert 4, citing SLMPD and a probable-cause statement, reported that Davonte Biddings was shot May 18 and later died from his injuries.",
+            "checkedAt": "2026-12-03T12:03:08.207402+00:00"
+          }
+        ]
+      }
     }
   ],
   "sourceReviews": {
@@ -2722,7 +2760,7 @@
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-11-25T12:12:55.272474+00:00",
-    "city-reviewed-news": "2026-12-02T12:01:30.389276+00:00"
+    "city-reviewed-news": "2026-12-03T12:03:08.207402+00:00"
   },
   "sourceReviewDetails": {
     "county-chesterfield-bulletins": {
