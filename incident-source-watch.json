@@ -1220,11 +1220,124 @@
       ],
       "title": "Not guilty plea entered, trial set for man accused of setting fatal fire at Cahokia Heights spa",
       "url": "https://www.firstalert4.com/2026/12/02/not-guilty-plea-entered-trial-set-man-accused-setting-fatal-fire-cahokia-heights-spa/"
+    },
+    "https://www.firstalert4.com/2026/12/03/2-potosi-city-employees-charged-theft-water-meters-police-say/": {
+      "changedAt": "2026-12-04T12:02:41.564690+00:00",
+      "discoveredAt": "2026-12-04T12:02:41.564690+00:00",
+      "publishedAt": "2026-12-03T18:58:59+00:00",
+      "review": {
+        "checkedAt": "2026-12-04T12:02:41.564690+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed; the alleged thefts involved the City of Potosi in Washington County, outside the combined St. Louis City and County incident-map scope.",
+        "revision": "eb22bf7d5b13ce8a657bb341b5fd910c4d3ed3ae7c99a5c9d6c7899a7b29988f"
+      },
+      "revision": "eb22bf7d5b13ce8a657bb341b5fd910c4d3ed3ae7c99a5c9d6c7899a7b29988f",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "2 Potosi city employees charged in theft of water meters, police say",
+      "url": "https://www.firstalert4.com/2026/12/03/2-potosi-city-employees-charged-theft-water-meters-police-say/"
+    },
+    "https://www.firstalert4.com/2026/12/03/man-charged-after-shots-fired-car-i-55-collinsville-troopers-say/": {
+      "changedAt": "2026-12-04T12:02:41.564690+00:00",
+      "discoveredAt": "2026-12-04T12:02:41.564690+00:00",
+      "publishedAt": "2026-12-03T15:29:03+00:00",
+      "review": {
+        "checkedAt": "2026-12-04T12:02:41.564690+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed; the reported road-rage shooting occurred on I-55 near Illinois Route 159 in Collinsville, Illinois, outside the City-and-County incident map scope.",
+        "revision": "872ef6c303dc4c572cfa70fe4e673cb483e068045a93577a7f7acf61697edd27"
+      },
+      "revision": "872ef6c303dc4c572cfa70fe4e673cb483e068045a93577a7f7acf61697edd27",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man charged in road rage shooting on I-55 in Collinsville, troopers say",
+      "url": "https://www.firstalert4.com/2026/12/03/man-charged-after-shots-fired-car-i-55-collinsville-troopers-say/"
+    },
+    "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/": {
+      "changedAt": "2026-12-04T12:02:41.564690+00:00",
+      "discoveredAt": "2026-12-04T12:02:41.564690+00:00",
+      "publishedAt": "2026-12-03T22:19:22+00:00",
+      "review": {
+        "checkedAt": "2026-12-04T12:02:41.564690+00:00",
+        "disposition": "insufficient-location",
+        "note": "Reviewed; the article reports an alleged arrangement over a date range but gives no defensible public incident location. No victim location or private address was inferred or mapped.",
+        "revision": "2b39ebeba39f66ff426507b7084917cea70508af960ce16c6472500a3bdc7e1d"
+      },
+      "revision": "2b39ebeba39f66ff426507b7084917cea70508af960ce16c6472500a3bdc7e1d",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "St. Louis County officer faces corruption charge, accused of exchanging police protection for sex",
+      "url": "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/"
+    },
+    "https://www.firstalert4.com/2026/12/04/jefferson-county-sheriff-warns-jury-duty-scam-threatening-residents-with-jail-time/": {
+      "changedAt": "2026-12-04T12:02:41.564690+00:00",
+      "discoveredAt": "2026-12-04T12:02:41.564690+00:00",
+      "publishedAt": "2026-12-04T11:55:01+00:00",
+      "review": {
+        "checkedAt": "2026-12-04T12:02:41.564690+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed; this is a Jefferson County public scam warning rather than a sourced individual incident within St. Louis City or St. Louis County.",
+        "revision": "1b56c119fa535ad272d675a591cffddfd5bb4eb1ea77ee822ce06b62fc2e1184"
+      },
+      "revision": "1b56c119fa535ad272d675a591cffddfd5bb4eb1ea77ee822ce06b62fc2e1184",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Jefferson County sheriff warns of jury duty scam threatening residents with jail time",
+      "url": "https://www.firstalert4.com/2026/12/04/jefferson-county-sheriff-warns-jury-duty-scam-threatening-residents-with-jail-time/"
+    },
+    "https://www.firstalert4.com/2026/12/04/man-arrested-following-standoff-st-john/": {
+      "changedAt": "2026-12-04T12:02:41.564690+00:00",
+      "discoveredAt": "2026-12-04T12:02:41.564690+00:00",
+      "publishedAt": "2026-12-04T01:13:51+00:00",
+      "review": {
+        "checkedAt": "2026-12-04T12:02:41.564690+00:00",
+        "disposition": "insufficient-occurrence",
+        "note": "Reviewed; the report identifies Connor Avenue in St. John but does not state a defensible incident date, and the standoff moved into a private home. Publication time was not substituted for occurrence time and no residence was mapped.",
+        "revision": "0f6941fc16d7319d9ddfc866ca84784b574a8921c7ea99d1a0f0530c9e025610"
+      },
+      "revision": "0f6941fc16d7319d9ddfc866ca84784b574a8921c7ea99d1a0f0530c9e025610",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "Man arrested following standoff in St. John",
+      "url": "https://www.firstalert4.com/2026/12/04/man-arrested-following-standoff-st-john/"
+    },
+    "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/": {
+      "changedAt": "2026-12-04T12:02:41.564690+00:00",
+      "discoveredAt": "2026-12-04T12:02:41.564690+00:00",
+      "publishedAt": "2026-12-04T00:51:18+00:00",
+      "review": {
+        "checkedAt": "2026-12-04T12:02:41.564690+00:00",
+        "disposition": "court-update-only",
+        "note": "Reviewed; this is a trial-scheduling update about an alleged 2025 misuse of public money, without a newly reported incident date or defensible occurrence location for the map.",
+        "revision": "a1078d255446849bb4d33fcfc5608557668d6acadb0928ac7c7dc57a87670d58"
+      },
+      "revision": "a1078d255446849bb4d33fcfc5608557668d6acadb0928ac7c7dc57a87670d58",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "St. Louis County Executive Sam Page to stand trial next month",
+      "url": "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/04/missouri-american-water-seeks-second-rate-increase-two-years/",
+        "https://www.firstalert4.com/2026/12/04/autism-medical-group-opens-therapy-clinic-children-ballwin/",
+        "https://www.firstalert4.com/2026/12/04/crews-scene-fire-with-live-downed-power-lines-fenton/",
+        "https://www.firstalert4.com/2026/12/04/man-arrested-following-standoff-st-john/",
+        "https://www.firstalert4.com/2026/12/04/crestwood-sues-homeowners-over-sidewalk-project/",
+        "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/",
+        "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/",
+        "https://www.firstalert4.com/2026/12/03/arnold-city-council-consider-new-restrictions-thc-kratom-products/",
         "https://www.firstalert4.com/2026/12/02/webster-groves-community-land-trust-cuts-ribbon-first-home/",
         "https://www.firstalert4.com/2026/12/02/lithium-ion-battery-blamed-fire-south-st-louis-county-home/",
         "https://www.firstalert4.com/2026/12/02/fire-spreads-into-attic-2-story-home-clayton/",
@@ -1236,25 +1349,24 @@
         "https://www.firstalert4.com/2026/12/01/where-get-rid-tree-limbs-debris-following-thanksgivings-winter-storm/",
         "https://www.firstalert4.com/2026/12/01/i-270-close-north-st-louis-county-this-weekend-bridge-demolition/",
         "https://www.firstalert4.com/2026/12/01/lemay-fire-protection-district-warns-lithium-ion-battery-dangers-after-recent-fires/",
-        "https://www.firstalert4.com/2026/12/01/tree-service-owner-says-winter-weather-caused-widespread-damage-st-louis-area/",
-        "https://www.firstalert4.com/2026/11/29/kirkwood-fire-department-hosts-13th-annual-toys-tots-toy-drive-toy-picture-with-santa/",
-        "https://www.firstalert4.com/2026/11/28/crews-scene-water-main-break-manchester/",
-        "https://www.firstalert4.com/2026/11/28/local-small-businesses-impacted-by-power-outages-after-winter-storm/",
-        "https://www.firstalert4.com/2026/11/26/power-outage-prompts-boil-water-advisory-some-wildwood-residents/",
-        "https://www.firstalert4.com/2026/11/27/winter-storm-knocks-out-power-disrupts-thanksgiving-plans-across-st-louis-region/",
-        "https://www.firstalert4.com/2026/11/26/winter-storm-prompts-cancellation-annual-turkey-day-football-game/",
-        "https://www.firstalert4.com/2026/11/26/modot-warns-slick-roads-traffic-signal-outages-across-st-louis-area-thanksgiving-morning/",
-        "https://www.firstalert4.com/2026/11/24/4-custody-after-triple-shooting-st-louis-county/"
+        "https://www.firstalert4.com/2026/12/01/tree-service-owner-says-winter-weather-caused-widespread-damage-st-louis-area/"
       ],
-      "contentChangedAt": "2026-12-03T12:03:08.207402+00:00",
-      "etag": "W/\"d3bf-JZ8U53BsfItHDwBIvIvvNvQTWMs\"",
-      "lastModified": "Thu, 03 Dec 2026 12:03:13 GMT",
-      "latestPublishedAt": "2026-12-02T19:21:44+00:00",
-      "oldestPublishedAt": "2026-11-24T22:36:27+00:00",
+      "contentChangedAt": "2026-12-04T12:02:41.564690+00:00",
+      "etag": "W/\"cd7a-8LNWVmwemnnxMN1X+NcJftmusbU\"",
+      "lastModified": "Fri, 04 Dec 2026 12:02:46 GMT",
+      "latestPublishedAt": "2026-12-04T04:10:46+00:00",
+      "oldestPublishedAt": "2026-12-01T04:30:26+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/04/jefferson-county-sheriff-warns-jury-duty-scam-threatening-residents-with-jail-time/",
+        "https://www.firstalert4.com/2026/12/04/scammers-use-ai-images-target-owners-lost-pets/",
+        "https://www.firstalert4.com/2026/12/04/man-arrested-following-standoff-st-john/",
+        "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/",
+        "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/",
+        "https://www.firstalert4.com/2026/12/03/2-potosi-city-employees-charged-theft-water-meters-police-say/",
+        "https://www.firstalert4.com/2026/12/03/man-charged-after-shots-fired-car-i-55-collinsville-troopers-say/",
         "https://www.firstalert4.com/2026/12/02/former-coach-sentenced-30-years-federal-prison-grooming-sexually-abusing-2-girls/",
         "https://www.firstalert4.com/2026/12/01/really-hurtful-video-shows-man-stealing-north-st-louis-daycare/",
         "https://www.firstalert4.com/2026/12/02/man-charged-with-murder-may-shooting-benton-park-neighborhood/",
@@ -1267,20 +1379,13 @@
         "https://www.firstalert4.com/2026/11/30/siblings-face-murder-charges-cahokia-heights-shooting-that-killed-father-injured-baby/",
         "https://www.firstalert4.com/2026/11/30/university-city-man-sentenced-2025-murder/",
         "https://www.firstalert4.com/2026/11/26/driver-hits-st-louis-firefighter-with-car-house-fire-police-say/",
-        "https://www.firstalert4.com/2026/11/25/police-searching-person-interest-cahokia-heights-shooting-that-killed-man-injured-baby/",
-        "https://www.firstalert4.com/2026/11/25/man-dies-while-st-louis-jail-custody-city-officials-say/",
-        "https://www.firstalert4.com/2026/11/25/man-killed-north-st-louis-shooting-one-person-detained-police-say/",
-        "https://www.firstalert4.com/2026/11/24/4-custody-after-triple-shooting-st-louis-county/",
-        "https://www.firstalert4.com/2026/11/24/man-sentenced-20-years-2020-murder-bicyclist-st-louis/",
-        "https://www.firstalert4.com/2026/11/23/police-ask-public-help-after-siblings-killed-teen-critically-injured-outside-concert-venue/",
-        "https://www.firstalert4.com/2026/11/23/lindenwood-cheerleader-pleads-not-guilty-sexual-assault-charges-involving-student/",
-        "https://www.firstalert4.com/2026/11/23/former-st-francois-county-deputy-charged-with-sex-crimes-against-minor/"
+        "https://www.firstalert4.com/2026/11/25/police-searching-person-interest-cahokia-heights-shooting-that-killed-man-injured-baby/"
       ],
-      "contentChangedAt": "2026-12-03T12:03:08.207402+00:00",
-      "etag": "W/\"f274-1h0rnQVELpQyBCzInd/nca8kzJI\"",
-      "lastModified": "Thu, 03 Dec 2026 12:00:50 GMT",
-      "latestPublishedAt": "2026-12-02T20:19:53+00:00",
-      "oldestPublishedAt": "2026-11-23T17:04:16+00:00",
+      "contentChangedAt": "2026-12-04T12:02:41.564690+00:00",
+      "etag": "W/\"ea11-BnR043a3UneDjeNLWl14hYS7SJo\"",
+      "lastModified": "Fri, 04 Dec 2026 11:59:43 GMT",
+      "latestPublishedAt": "2026-12-04T11:55:01+00:00",
+      "oldestPublishedAt": "2026-11-25T21:17:22+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

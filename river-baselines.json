@@ -1,505 +1,505 @@
 {
-  "checkedAt": "2026-12-03T12:01:49.104315+00:00",
-  "expiresAt": "2026-12-06T12:01:49.104315+00:00",
-  "periodStart": "2026-11-03T00:00:00-06:00",
-  "periodEnd": "2026-12-03T00:00:00-06:00",
+  "checkedAt": "2026-12-04T12:01:13.691830+00:00",
+  "expiresAt": "2026-12-07T12:01:13.691830+00:00",
+  "periodStart": "2026-11-04T00:00:00-06:00",
+  "periodEnd": "2026-12-04T00:00:00-06:00",
   "source": "USGS continuous gauge-height measurements",
   "sourceUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous",
   "unit": "ft",
   "note": "Each gauge is compared only with its own recent 30-day baseline. This is not a seasonal normal or a flood-risk classification.",
   "baselines": {
     "05514500": {
-      "meanFt": 5.3482,
+      "meanFt": 5.3618,
       "days": 30,
       "minDailyMeanFt": 5.2116,
       "maxDailyMeanFt": 5.6707,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05514705": {
-      "meanFt": 13.833,
+      "meanFt": 13.8459,
       "days": 30,
-      "minDailyMeanFt": 12.2071,
+      "minDailyMeanFt": 12.2519,
       "maxDailyMeanFt": 15.7234,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05514840": {
-      "meanFt": 1.0018,
+      "meanFt": 1.003,
       "days": 30,
       "minDailyMeanFt": 0.7949,
       "maxDailyMeanFt": 1.8797,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05514860": {
-      "meanFt": 2.1132,
+      "meanFt": 2.1026,
       "days": 30,
       "minDailyMeanFt": 1.2882,
       "maxDailyMeanFt": 5.6292,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05587450": {
-      "meanFt": 16.0322,
+      "meanFt": 16.0275,
       "days": 30,
       "minDailyMeanFt": 15.4119,
       "maxDailyMeanFt": 16.5473,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05587498": {
-      "meanFt": 18.7176,
+      "meanFt": 18.7063,
       "days": 30,
       "minDailyMeanFt": 17.2488,
       "maxDailyMeanFt": 19.6161,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05587900": {
-      "meanFt": 3.4828,
-      "days": 28,
+      "meanFt": 3.4856,
+      "days": 29,
       "minDailyMeanFt": 3.2493,
       "maxDailyMeanFt": 4.2266,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05588000": {
-      "meanFt": 0.5666,
+      "meanFt": 0.5718,
       "days": 30,
       "minDailyMeanFt": 0.3505,
       "maxDailyMeanFt": 1.6066,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05593575": {
-      "meanFt": 5.3518,
+      "meanFt": 5.3595,
       "days": 30,
       "minDailyMeanFt": 4.8416,
       "maxDailyMeanFt": 9.3298,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05593945": {
-      "meanFt": 42.3936,
+      "meanFt": 42.4536,
       "days": 30,
-      "minDailyMeanFt": 41.9541,
+      "minDailyMeanFt": 41.9673,
       "maxDailyMeanFt": 44.2206,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05594000": {
-      "meanFt": 1.3503,
+      "meanFt": 1.3677,
       "days": 30,
       "minDailyMeanFt": 1.1266,
       "maxDailyMeanFt": 2.1442,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05594070": {
-      "meanFt": 2.9256,
+      "meanFt": 2.9384,
       "days": 30,
-      "minDailyMeanFt": 2.473,
+      "minDailyMeanFt": 2.5387,
       "maxDailyMeanFt": 4.7336,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05594100": {
-      "meanFt": 1.2366,
+      "meanFt": 1.3033,
       "days": 30,
       "minDailyMeanFt": 0.6999,
       "maxDailyMeanFt": 3.6131,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05594450": {
-      "meanFt": 4.4438,
+      "meanFt": 4.4808,
       "days": 30,
       "minDailyMeanFt": 3.2896,
       "maxDailyMeanFt": 9.0769,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05594600": {
-      "meanFt": 8.9395,
+      "meanFt": 8.9782,
       "days": 30,
       "minDailyMeanFt": 8.1032,
       "maxDailyMeanFt": 12.7751,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05594800": {
-      "meanFt": 0.7833,
+      "meanFt": 0.8346,
       "days": 30,
       "minDailyMeanFt": 0.059,
       "maxDailyMeanFt": 3.832,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05595000": {
-      "meanFt": 68.6166,
+      "meanFt": 68.6181,
       "days": 30,
       "minDailyMeanFt": 68.4075,
       "maxDailyMeanFt": 68.9924,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05595200": {
-      "meanFt": 27.9609,
+      "meanFt": 28.0092,
       "days": 30,
-      "minDailyMeanFt": 26.9755,
+      "minDailyMeanFt": 27.0525,
       "maxDailyMeanFt": 34.6997,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "05595240": {
-      "meanFt": 68.654,
+      "meanFt": 68.6567,
       "days": 30,
       "minDailyMeanFt": 68.4548,
       "maxDailyMeanFt": 69.0021,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935450": {
-      "meanFt": 4.0146,
+      "meanFt": 3.9445,
       "days": 29,
-      "minDailyMeanFt": 1.4342,
+      "minDailyMeanFt": 1.3059,
       "maxDailyMeanFt": 10.1178,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935550": {
-      "meanFt": 4.8166,
+      "meanFt": 4.7494,
       "days": 30,
-      "minDailyMeanFt": 2.1751,
+      "minDailyMeanFt": 2.0084,
       "maxDailyMeanFt": 10.5951,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935755": {
-      "meanFt": 3.2508,
+      "meanFt": 3.2512,
       "days": 30,
       "minDailyMeanFt": 3.1661,
       "maxDailyMeanFt": 3.8715,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935770": {
-      "meanFt": 6.3765,
+      "meanFt": 6.3746,
       "days": 30,
       "minDailyMeanFt": 6.219,
       "maxDailyMeanFt": 7.5146,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935830": {
-      "meanFt": 1.7436,
+      "meanFt": 1.7464,
       "days": 30,
       "minDailyMeanFt": 1.51,
       "maxDailyMeanFt": 3.2042,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935850": {
-      "meanFt": 6.3484,
+      "meanFt": 6.3308,
       "days": 30,
       "minDailyMeanFt": 6.0962,
       "maxDailyMeanFt": 7.8137,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935890": {
-      "meanFt": 3.4429,
+      "meanFt": 3.419,
       "days": 30,
       "minDailyMeanFt": 2.9401,
       "maxDailyMeanFt": 5.4007,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935955": {
-      "meanFt": 4.0641,
+      "meanFt": 4.0401,
       "days": 30,
       "minDailyMeanFt": 3.7452,
       "maxDailyMeanFt": 5.7224,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935965": {
-      "meanFt": 10.9219,
+      "meanFt": 10.8609,
       "days": 30,
-      "minDailyMeanFt": 8.3171,
+      "minDailyMeanFt": 8.1081,
       "maxDailyMeanFt": 16.6908,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935980": {
-      "meanFt": 2.0393,
+      "meanFt": 2.022,
       "days": 30,
       "minDailyMeanFt": 1.8697,
       "maxDailyMeanFt": 3.0331,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06935997": {
-      "meanFt": 1.2044,
+      "meanFt": 1.2013,
       "days": 30,
       "minDailyMeanFt": 1.1253,
       "maxDailyMeanFt": 1.6252,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06936475": {
-      "meanFt": 1.4678,
+      "meanFt": 1.4519,
       "days": 30,
       "minDailyMeanFt": 1.1686,
       "maxDailyMeanFt": 2.8952,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "06936530": {
-      "meanFt": 1.4558,
+      "meanFt": 1.4506,
       "days": 30,
       "minDailyMeanFt": 1.3699,
       "maxDailyMeanFt": 1.797,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07001910": {
-      "meanFt": 3.1665,
+      "meanFt": 3.1592,
       "days": 30,
       "minDailyMeanFt": 3.0886,
       "maxDailyMeanFt": 3.7092,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07001960": {
-      "meanFt": 3.1806,
+      "meanFt": 3.172,
       "days": 30,
       "minDailyMeanFt": 3.0386,
       "maxDailyMeanFt": 3.9213,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07005000": {
-      "meanFt": 2.4505,
+      "meanFt": 2.4364,
       "days": 30,
       "minDailyMeanFt": 2.2509,
       "maxDailyMeanFt": 3.37,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010000": {
-      "meanFt": 7.0297,
+      "meanFt": 7.0327,
       "days": 30,
-      "minDailyMeanFt": 3.8771,
+      "minDailyMeanFt": 3.9577,
       "maxDailyMeanFt": 12.77,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010022": {
-      "meanFt": 3.6264,
+      "meanFt": 3.6124,
       "days": 30,
       "minDailyMeanFt": 3.4506,
       "maxDailyMeanFt": 4.6886,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010030": {
-      "meanFt": 2.5747,
+      "meanFt": 2.5663,
       "days": 30,
       "minDailyMeanFt": 2.37,
       "maxDailyMeanFt": 3.3392,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010035": {
-      "meanFt": 1.163,
+      "meanFt": 1.1582,
       "days": 30,
       "minDailyMeanFt": 1.0237,
       "maxDailyMeanFt": 1.7798,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010038": {
-      "meanFt": 2.365,
+      "meanFt": 2.3342,
       "days": 30,
       "minDailyMeanFt": 2.1588,
       "maxDailyMeanFt": 3.9035,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010040": {
-      "meanFt": 2.1772,
+      "meanFt": 2.1728,
       "days": 30,
       "minDailyMeanFt": 1.9363,
       "maxDailyMeanFt": 2.952,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010055": {
-      "meanFt": 1.9065,
+      "meanFt": 1.8911,
       "days": 30,
       "minDailyMeanFt": 1.6539,
       "maxDailyMeanFt": 3.1933,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010061": {
-      "meanFt": -0.409,
+      "meanFt": -0.4496,
       "days": 26,
       "minDailyMeanFt": -0.53,
       "maxDailyMeanFt": 0.8752,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010070": {
-      "meanFt": 2.5027,
+      "meanFt": 2.4968,
       "days": 30,
       "minDailyMeanFt": 2.42,
       "maxDailyMeanFt": 2.9491,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010075": {
-      "meanFt": 2.718,
+      "meanFt": 2.6982,
       "days": 30,
       "minDailyMeanFt": 2.3645,
       "maxDailyMeanFt": 4.6742,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010082": {
-      "meanFt": 2.6359,
+      "meanFt": 2.6226,
       "days": 30,
       "minDailyMeanFt": 2.4718,
       "maxDailyMeanFt": 3.4888,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010086": {
-      "meanFt": 1.4745,
+      "meanFt": 1.4436,
       "days": 30,
       "minDailyMeanFt": 0.8466,
       "maxDailyMeanFt": 4.6607,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010088": {
-      "meanFt": 1.8531,
+      "meanFt": 1.825,
       "days": 30,
       "minDailyMeanFt": 1.5115,
       "maxDailyMeanFt": 3.7948,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010090": {
-      "meanFt": 3.106,
+      "meanFt": 3.097,
       "days": 30,
       "minDailyMeanFt": 3.0066,
       "maxDailyMeanFt": 3.6751,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010094": {
-      "meanFt": 4.0438,
+      "meanFt": 4.0368,
       "days": 27,
       "minDailyMeanFt": 3.8995,
       "maxDailyMeanFt": 4.5494,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010097": {
-      "meanFt": 2.8658,
+      "meanFt": 2.8483,
       "days": 30,
       "minDailyMeanFt": 2.4641,
       "maxDailyMeanFt": 4.9164,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010180": {
-      "meanFt": 2.8301,
+      "meanFt": 2.8121,
       "days": 30,
       "minDailyMeanFt": 2.5787,
       "maxDailyMeanFt": 4.507,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07010208": {
-      "meanFt": 2.7967,
+      "meanFt": 2.781,
       "days": 30,
       "minDailyMeanFt": 2.6228,
       "maxDailyMeanFt": 3.5253,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07014500": {
-      "meanFt": 3.1152,
-      "days": 29,
+      "meanFt": 3.1175,
+      "days": 28,
       "minDailyMeanFt": 3.0134,
       "maxDailyMeanFt": 3.5529,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07016500": {
-      "meanFt": 3.2158,
+      "meanFt": 3.2268,
       "days": 30,
       "minDailyMeanFt": 3.1149,
       "maxDailyMeanFt": 3.6189,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07017020": {
-      "meanFt": -1.4534,
+      "meanFt": -1.4277,
       "days": 30,
       "minDailyMeanFt": -1.6482,
       "maxDailyMeanFt": -0.4736,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07018100": {
-      "meanFt": 1.9906,
+      "meanFt": 2.0194,
       "days": 24,
       "minDailyMeanFt": 1.8764,
       "maxDailyMeanFt": 2.7415,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07018500": {
-      "meanFt": 2.1624,
+      "meanFt": 2.1994,
       "days": 30,
       "minDailyMeanFt": 1.8515,
       "maxDailyMeanFt": 3.191,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019000": {
-      "meanFt": 2.8873,
+      "meanFt": 2.9133,
       "days": 30,
       "minDailyMeanFt": 2.6851,
       "maxDailyMeanFt": 3.9145,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019072": {
-      "meanFt": 1.7817,
+      "meanFt": 1.7761,
       "days": 30,
       "minDailyMeanFt": 1.6522,
       "maxDailyMeanFt": 2.5463,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019090": {
-      "meanFt": 4.276,
+      "meanFt": 4.2781,
       "days": 30,
       "minDailyMeanFt": 4.15,
       "maxDailyMeanFt": 4.7886,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019120": {
-      "meanFt": 1.9444,
+      "meanFt": 1.9393,
       "days": 30,
       "minDailyMeanFt": 1.8016,
       "maxDailyMeanFt": 3.2041,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019130": {
-      "meanFt": -2.5739,
+      "meanFt": -2.5423,
       "days": 30,
       "minDailyMeanFt": -2.8905,
       "maxDailyMeanFt": -0.8373,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019150": {
-      "meanFt": 1.821,
+      "meanFt": 1.8142,
       "days": 30,
       "minDailyMeanFt": 1.7452,
       "maxDailyMeanFt": 2.193,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019175": {
-      "meanFt": 3.8284,
+      "meanFt": 3.8226,
       "days": 30,
       "minDailyMeanFt": 3.7353,
       "maxDailyMeanFt": 4.4784,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019185": {
-      "meanFt": 2.4935,
+      "meanFt": 2.4708,
       "days": 30,
       "minDailyMeanFt": 2.2048,
       "maxDailyMeanFt": 4.5132,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019195": {
-      "meanFt": 1.5,
+      "meanFt": 1.4865,
       "days": 30,
       "minDailyMeanFt": 1.36,
       "maxDailyMeanFt": 2.2655,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019210": {
-      "meanFt": 1.5928,
+      "meanFt": 1.6325,
       "days": 25,
       "minDailyMeanFt": 1.1718,
       "maxDailyMeanFt": 3.3968,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019220": {
-      "meanFt": 2.0326,
+      "meanFt": 2.0242,
       "days": 30,
       "minDailyMeanFt": 1.93,
       "maxDailyMeanFt": 2.6861,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019317": {
-      "meanFt": 3.6569,
+      "meanFt": 3.6458,
       "days": 30,
       "minDailyMeanFt": 3.4026,
       "maxDailyMeanFt": 4.6338,
       "method": "Mean of daily means, each built from at least 18 populated UTC hours; equal weight per day. Provisional measurements may be revised."
     },
     "07019500": {
-      "meanFt": 1.6796,
+      "meanFt": 1.6746,
       "days": 30,
       "minDailyMeanFt": 1.5579,
       "maxDailyMeanFt": 1.8653,
