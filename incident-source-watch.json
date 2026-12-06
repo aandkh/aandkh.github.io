@@ -1394,11 +1394,64 @@
       ],
       "title": "St. Louis County Executive Sam Page to stand trial next month",
       "url": "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/"
+    },
+    "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/": {
+      "changedAt": "2026-12-06T12:05:43.100038+00:00",
+      "discoveredAt": "2026-12-06T12:05:43.100038+00:00",
+      "publishedAt": "2026-12-06T11:21:15+00:00",
+      "review": {
+        "checkedAt": "2026-12-06T12:10:39.132883+00:00",
+        "disposition": "mapped",
+        "note": "Verified December 6 call time, reported Emerson Avenue block, one death and three injuries; added stable City incident ID.",
+        "revision": "88459d921d3f28bc8544e90456e07082ec089cb95ddd3bef85d96662aafab118"
+      },
+      "revision": "88459d921d3f28bc8544e90456e07082ec089cb95ddd3bef85d96662aafab118",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "1 dead, 3 injured in overnight shooting in North City",
+      "url": "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/"
+    },
+    "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/": {
+      "changedAt": "2026-12-06T12:05:43.100038+00:00",
+      "discoveredAt": "2026-12-06T12:05:43.100038+00:00",
+      "publishedAt": "2026-12-06T11:34:04+00:00",
+      "review": {
+        "checkedAt": "2026-12-06T12:10:39.064093+00:00",
+        "disposition": "mapped",
+        "note": "Verified December 6 occurrence date, reported Manchester Avenue block, one death and one injury; added stable City incident ID.",
+        "revision": "f3dfc7a6761f1c5ec6d8b2dbb7c8fb7ed17d0aa482734450f0ea41fa6dc19394"
+      },
+      "revision": "f3dfc7a6761f1c5ec6d8b2dbb7c8fb7ed17d0aa482734450f0ea41fa6dc19394",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Homicide detectives investigate overnight shooting that left 1 dead, 1 injured",
+      "url": "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/"
+    },
+    "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/": {
+      "changedAt": "2026-12-06T12:05:43.100038+00:00",
+      "discoveredAt": "2026-12-06T12:05:43.100038+00:00",
+      "publishedAt": "2026-12-06T03:09:15+00:00",
+      "review": {
+        "checkedAt": "2026-12-06T12:10:39.190962+00:00",
+        "disposition": "mapped",
+        "note": "Verified December 5 occurrence time, public South County Center Way block and one life-threatening injury; added stable County incident ID.",
+        "revision": "7ec21e3866aa5e30befefd3e84a87d13392d7148ce8bd83c005837dbb23f201c"
+      },
+      "revision": "7ec21e3866aa5e30befefd3e84a87d13392d7148ce8bd83c005837dbb23f201c",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Man with life-threatening injuries after shooting at South County Center",
+      "url": "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/06/no-child-should-wake-up-christmas-morning-without-toy-mother-carries-daughters-legacy/",
+        "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/",
         "https://www.firstalert4.com/2026/12/05/i-270-shut-down-lilac-bridge-construction/",
         "https://www.firstalert4.com/2026/12/04/ballwin-man-sentenced-55-years-murder-estranged-wife/",
         "https://www.firstalert4.com/2026/12/04/missouri-american-water-seeks-second-rate-increase-two-years/",
@@ -1416,19 +1469,19 @@
         "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/",
         "https://www.firstalert4.com/2026/12/01/st-louis-county-detainees-draw-portraits-help-shelter-dogs-find-homes/",
         "https://www.firstalert4.com/2026/12/01/documents-man-accused-hitting-person-head-with-hammer-said-he-would-kill-them/",
-        "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/",
-        "https://www.firstalert4.com/2026/12/01/where-get-rid-tree-limbs-debris-following-thanksgivings-winter-storm/",
-        "https://www.firstalert4.com/2026/12/01/i-270-close-north-st-louis-county-this-weekend-bridge-demolition/"
+        "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/"
       ],
-      "contentChangedAt": "2026-12-05T12:06:07.757067+00:00",
-      "etag": "W/\"c8df-smJsi8pr2QmbseJuKQ0HPS+FDvc\"",
-      "lastModified": "Sat, 05 Dec 2026 12:06:11 GMT",
-      "latestPublishedAt": "2026-12-05T12:04:56+00:00",
-      "oldestPublishedAt": "2026-12-01T16:29:25+00:00",
+      "contentChangedAt": "2026-12-06T12:05:43.100038+00:00",
+      "etag": "W/\"c52a-qokgRa9rXv2/9hT2dydJQM4Go0o\"",
+      "lastModified": "Sun, 06 Dec 2026 12:05:47 GMT",
+      "latestPublishedAt": "2026-12-06T04:37:38+00:00",
+      "oldestPublishedAt": "2026-12-01T21:20:14+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
+        "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/",
         "https://www.firstalert4.com/2026/12/04/ballwin-man-sentenced-55-years-murder-estranged-wife/",
         "https://www.firstalert4.com/2026/12/04/arrest-made-after-shot-fired-during-road-rage-incident-st-charles/",
         "https://www.firstalert4.com/2026/12/04/man-pleads-guilty-shooting-killing-coworker-2024/",
@@ -1446,15 +1499,13 @@
         "https://www.firstalert4.com/2026/12/02/more-than-30-vehicles-broken-into-south-st-louis-apartment-complex/",
         "https://www.firstalert4.com/2026/12/02/not-guilty-plea-entered-trial-set-man-accused-setting-fatal-fire-cahokia-heights-spa/",
         "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/",
-        "https://www.firstalert4.com/2026/12/01/man-found-dead-west-end-neighborhood-police-investigating/",
-        "https://www.firstalert4.com/2026/12/01/memphis-man-sentenced-12-years-federal-prison-after-admitting-sex-trafficking-child/",
-        "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/"
+        "https://www.firstalert4.com/2026/12/01/man-found-dead-west-end-neighborhood-police-investigating/"
       ],
-      "contentChangedAt": "2026-12-05T12:06:07.757067+00:00",
-      "etag": "W/\"dd83-Rdy31VOHWF6ZpiWT9PGzjmueYVo\"",
-      "lastModified": "Sat, 05 Dec 2026 12:06:02 GMT",
-      "latestPublishedAt": "2026-12-04T22:09:22+00:00",
-      "oldestPublishedAt": "2026-12-01T21:20:14+00:00",
+      "contentChangedAt": "2026-12-06T12:05:43.100038+00:00",
+      "etag": "W/\"d568-/6a6sAF9Y8UyMAhI8BWsRrkkhBM\"",
+      "lastModified": "Sun, 06 Dec 2026 12:00:53 GMT",
+      "latestPublishedAt": "2026-12-06T11:34:04+00:00",
+      "oldestPublishedAt": "2026-12-01T21:50:43+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

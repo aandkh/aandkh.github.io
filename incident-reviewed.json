@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-05T12:06:07.757067+00:00",
+  "reviewedAt": "2026-12-06T12:09:41.257786+00:00",
   "features": [
     {
       "type": "Feature",
@@ -3126,14 +3126,112 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.250, 38.628]},
+      "properties": {
+        "id": "incident:city-manchester-fatal-shooting-20261206",
+        "title": "Fatal shooting · Manchester Avenue",
+        "incidentAt": "2026-12-06",
+        "incidentDate": "2026-12-06",
+        "incidentTimeAccuracy": "date-only; police release did not state the shooting time",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting"],
+        "jurisdiction": "city",
+        "address": "4100 block of Manchester Avenue, St. Louis, MO",
+        "sourceId": "city-reviewed-news",
+        "source": "First Alert 4 · St. Louis police",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
+        "url": "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
+        "sourceCheckedAt": "2026-12-06T12:09:41.257786+00:00",
+        "description": "St. Louis police reported that one man died and a woman was shot in the leg in the 4100 block of Manchester Avenue. Police released the initial information shortly after midnight Sunday but did not state the shooting time.",
+        "locationAccuracy": "Approximate reported public block, rounded to about 100 m; not an exact shooting position.",
+        "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=4100%20Manchester%20Ave%2C%20St.%20Louis%2C%20MO%2063110",
+        "color": "#c52f73",
+        "deaths": 1,
+        "injuries": 1,
+        "severity": "fatal",
+        "fatalityEvidence": [
+          {
+            "category": "other-homicide",
+            "deaths": 1,
+            "sourceUrl": "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
+            "summary": "First Alert 4, citing St. Louis police, reported that one man died in the Manchester Avenue shooting.",
+            "checkedAt": "2026-12-06T12:09:41.257786+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.247, 38.694]},
+      "properties": {
+        "id": "incident:city-emerson-quadruple-shooting-20261206",
+        "title": "Fatal quadruple shooting · Emerson Avenue",
+        "incidentAt": "2026-12-06T03:15:00-06:00",
+        "incidentDate": "2026-12-06",
+        "incidentTimeAccuracy": "reported local call time",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting"],
+        "jurisdiction": "city",
+        "address": "5200 block of Emerson Avenue, St. Louis, MO",
+        "sourceId": "city-reviewed-news",
+        "source": "First Alert 4 · St. Louis police",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/",
+        "url": "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/",
+        "sourceCheckedAt": "2026-12-06T12:09:41.257786+00:00",
+        "description": "St. Louis police reported finding four adults shot in the 5200 block of Emerson Avenue after a call around 3:15 a.m. One man died at the scene; two men and one woman were hospitalized in critical but stable condition.",
+        "locationAccuracy": "Approximate reported public block, rounded to about 100 m; not an exact shooting position.",
+        "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=5200%20Emerson%20Ave%2C%20St.%20Louis%2C%20MO",
+        "color": "#c52f73",
+        "deaths": 1,
+        "injuries": 3,
+        "severity": "fatal",
+        "fatalityEvidence": [
+          {
+            "category": "other-homicide",
+            "deaths": 1,
+            "sourceUrl": "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/",
+            "summary": "First Alert 4, citing St. Louis police, reported that one man died at the Emerson Avenue shooting scene.",
+            "checkedAt": "2026-12-06T12:09:41.257786+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.331, 38.505]},
+      "properties": {
+        "id": "incident:county-south-county-center-shooting-20261205",
+        "title": "Mall-area shooting · South County Center Way",
+        "incidentAt": "2026-12-05T19:00:00-06:00",
+        "incidentDate": "2026-12-05",
+        "incidentTimeAccuracy": "reported approximate local time",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting"],
+        "jurisdiction": "county",
+        "address": "200 block of South County Center Way, St. Louis County, MO",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 · St. Louis County Police",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/",
+        "url": "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/",
+        "sourceCheckedAt": "2026-12-06T12:09:41.257786+00:00",
+        "description": "St. Louis County Police reported that a man was shot in the 200 block of South County Center Way around 7 p.m. Saturday and hospitalized with life-threatening injuries. Police described the incident as isolated and said a person of interest was in custody.",
+        "locationAccuracy": "Approximate reported public commercial block, rounded to about 100 m; not an exact shooting position.",
+        "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=200%20South%20County%20Center%20Way%2C%20St.%20Louis%2C%20MO%2063129",
+        "color": "#c52f73",
+        "injuries": 1,
+        "severity": "critical injury"
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-12-02T12:01:30.389276+00:00",
+    "county-reviewed-news": "2026-12-06T12:09:41.257786+00:00",
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-12-04T12:12:08+00:00",
-    "city-reviewed-news": "2026-12-05T12:06:07.757067+00:00"
+    "city-reviewed-news": "2026-12-06T12:09:41.257786+00:00"
   },
   "sourceReviewDetails": {
     "county-chesterfield-bulletins": {
