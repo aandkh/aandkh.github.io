@@ -3133,19 +3133,19 @@
       "properties": {
         "id": "incident:city-manchester-fatal-shooting-20261206",
         "title": "Fatal shooting · Manchester Avenue",
-        "incidentAt": "2026-12-06",
-        "incidentDate": "2026-12-06",
-        "incidentTimeAccuracy": "date-only; police release did not state the shooting time",
+        "incidentAt": "2026-12-05T23:45:00-06:00",
+        "incidentDate": "2026-12-05",
+        "incidentTimeAccuracy": "reported approximate local response time",
         "incidentKind": "shooting",
         "incidentTypes": ["shooting"],
         "jurisdiction": "city",
         "address": "4100 block of Manchester Avenue, St. Louis, MO",
         "sourceId": "city-reviewed-news",
         "source": "First Alert 4 · St. Louis police",
-        "sourceUrl": "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
-        "url": "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
-        "sourceCheckedAt": "2026-12-06T12:09:41.257786+00:00",
-        "description": "St. Louis police reported that one man died and a woman was shot in the leg in the 4100 block of Manchester Avenue. Police released the initial information shortly after midnight Sunday but did not state the shooting time.",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/",
+        "url": "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/",
+        "sourceCheckedAt": "2026-12-07T12:02:06.621957+00:00",
+        "description": "St. Louis police reported responding shortly after 11:45 p.m. Saturday to the 4100 block of Manchester Avenue, where a man and a woman had been shot. The man died at a hospital; the woman was hospitalized in critical but stable condition.",
         "locationAccuracy": "Approximate reported public block, rounded to about 100 m; not an exact shooting position.",
         "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=4100%20Manchester%20Ave%2C%20St.%20Louis%2C%20MO%2063110",
         "color": "#c52f73",
@@ -3156,9 +3156,9 @@
           {
             "category": "other-homicide",
             "deaths": 1,
-            "sourceUrl": "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
+            "sourceUrl": "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/",
             "summary": "First Alert 4, citing St. Louis police, reported that one man died in the Manchester Avenue shooting.",
-            "checkedAt": "2026-12-06T12:09:41.257786+00:00"
+            "checkedAt": "2026-12-07T12:02:06.621957+00:00"
           }
         ]
       }
@@ -3216,22 +3216,48 @@
         "source": "First Alert 4 · St. Louis County Police",
         "sourceUrl": "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/",
         "url": "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/",
-        "sourceCheckedAt": "2026-12-06T12:09:41.257786+00:00",
-        "description": "St. Louis County Police reported that a man was shot in the 200 block of South County Center Way around 7 p.m. Saturday and hospitalized with life-threatening injuries. Police described the incident as isolated and said a person of interest was in custody.",
+        "sourceCheckedAt": "2026-12-07T12:02:06.621957+00:00",
+        "description": "St. Louis County Police reported that a man was shot in the 200 block of South County Center Way around 7 p.m. Saturday and hospitalized with life-threatening injuries. Police described the incident as isolated and later announced first-degree assault and armed-criminal-action charges against a suspect.",
         "locationAccuracy": "Approximate reported public commercial block, rounded to about 100 m; not an exact shooting position.",
         "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=200%20South%20County%20Center%20Way%2C%20St.%20Louis%2C%20MO%2063129",
         "color": "#c52f73",
         "injuries": 1,
         "severity": "critical injury"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.363, 38.511]},
+      "properties": {
+        "id": "incident:county-i270-tesson-ferry-fatal-pedestrian-crash-20261206",
+        "title": "Fatal pedestrian crash · I-270 at Tesson Ferry Road",
+        "incidentAt": "2026-12-06T21:30:00-06:00",
+        "incidentDate": "2026-12-06",
+        "incidentTimeAccuracy": "reported local crash time",
+        "incidentKind": "crash",
+        "incidentTypes": ["crash"],
+        "jurisdiction": "county",
+        "address": "Southbound I-270 at Tesson Ferry Road, St. Louis County, MO",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 · Missouri State Highway Patrol",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/",
+        "url": "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/",
+        "sourceCheckedAt": "2026-12-07T12:02:06.621957+00:00",
+        "description": "The Missouri State Highway Patrol reported that a pedestrian was struck by a pickup truck on southbound I-270 at Tesson Ferry Road around 9:30 p.m. while checking on people involved in earlier crashes. The pedestrian died at the scene; no injury was reported for the pickup driver.",
+        "locationAccuracy": "Approximate reported public highway interchange, rounded to about 100 m; not an exact collision position.",
+        "locationSourceUrl": "https://roadsign.pictures/sign/826573122625863680/",
+        "color": "#ed5900",
+        "deaths": 1,
+        "severity": "fatal"
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-12-06T12:09:41.257786+00:00",
+    "county-reviewed-news": "2026-12-07T12:02:06.621957+00:00",
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-12-04T12:12:08+00:00",
-    "city-reviewed-news": "2026-12-06T12:09:41.257786+00:00"
+    "city-reviewed-news": "2026-12-07T12:02:06.621957+00:00"
   },
   "sourceReviewDetails": {
     "county-chesterfield-bulletins": {

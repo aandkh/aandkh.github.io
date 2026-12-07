@@ -1396,16 +1396,16 @@
       "url": "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/"
     },
     "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/": {
-      "changedAt": "2026-12-06T12:05:43.100038+00:00",
+      "changedAt": "2026-12-07T11:59:02.113245+00:00",
       "discoveredAt": "2026-12-06T12:05:43.100038+00:00",
       "publishedAt": "2026-12-06T11:21:15+00:00",
       "review": {
-        "checkedAt": "2026-12-06T12:10:39.132883+00:00",
-        "disposition": "mapped",
-        "note": "Verified December 6 call time, reported Emerson Avenue block, one death and three injuries; added stable City incident ID.",
-        "revision": "88459d921d3f28bc8544e90456e07082ec089cb95ddd3bef85d96662aafab118"
+        "checkedAt": "2026-12-07T12:04:16.862388+00:00",
+        "disposition": "already-mapped",
+        "note": "Reviewed current revision; existing stable Emerson Avenue incident already preserves the reported call time, one death and three critical-stable injuries without victim demographics.",
+        "revision": "66010d6097fc93f51a7ef525afbc2f40de0c7de61a33f2d1ec2bbfd0df2efdf7"
       },
-      "revision": "88459d921d3f28bc8544e90456e07082ec089cb95ddd3bef85d96662aafab118",
+      "revision": "66010d6097fc93f51a7ef525afbc2f40de0c7de61a33f2d1ec2bbfd0df2efdf7",
       "sources": [
         "firstalert-crime"
       ],
@@ -1413,43 +1413,95 @@
       "url": "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/"
     },
     "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/": {
-      "changedAt": "2026-12-06T12:05:43.100038+00:00",
+      "changedAt": "2026-12-07T11:59:02.113245+00:00",
       "discoveredAt": "2026-12-06T12:05:43.100038+00:00",
       "publishedAt": "2026-12-06T11:34:04+00:00",
       "review": {
-        "checkedAt": "2026-12-06T12:10:39.064093+00:00",
+        "checkedAt": "2026-12-07T12:04:16.627906+00:00",
         "disposition": "mapped",
-        "note": "Verified December 6 occurrence date, reported Manchester Avenue block, one death and one injury; added stable City incident ID.",
-        "revision": "f3dfc7a6761f1c5ec6d8b2dbb7c8fb7ed17d0aa482734450f0ea41fa6dc19394"
+        "note": "Reviewed corrected article and incorporated Dec. 5 occurrence date, approximate 11:45 p.m. response time and current injury status into the existing stable incident.",
+        "revision": "eb155756a6c9ff6991f355320e26836d03ef1e79edbf174e00f32646d10b2434"
       },
-      "revision": "f3dfc7a6761f1c5ec6d8b2dbb7c8fb7ed17d0aa482734450f0ea41fa6dc19394",
+      "revision": "eb155756a6c9ff6991f355320e26836d03ef1e79edbf174e00f32646d10b2434",
       "sources": [
         "firstalert-crime"
       ],
-      "title": "Homicide detectives investigate overnight shooting that left 1 dead, 1 injured",
+      "title": "‘Unimaginable loss’: Homicide detectives investigate overnight shooting in The Grove that left 1 dead, 1 injured",
       "url": "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/"
     },
     "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/": {
-      "changedAt": "2026-12-06T12:05:43.100038+00:00",
+      "changedAt": "2026-12-07T11:59:02.113245+00:00",
       "discoveredAt": "2026-12-06T12:05:43.100038+00:00",
       "publishedAt": "2026-12-06T03:09:15+00:00",
       "review": {
-        "checkedAt": "2026-12-06T12:10:39.190962+00:00",
+        "checkedAt": "2026-12-07T12:04:17.085954+00:00",
         "disposition": "mapped",
-        "note": "Verified December 5 occurrence time, public South County Center Way block and one life-threatening injury; added stable County incident ID.",
-        "revision": "7ec21e3866aa5e30befefd3e84a87d13392d7148ce8bd83c005837dbb23f201c"
+        "note": "Reviewed current revision; existing stable incident retained, and description updated to reflect the reported charges without naming the suspect.",
+        "revision": "d16ddf1489eb19b7185f0d49ae268a0df34dacc23f0cec18789a33c762996d10"
       },
-      "revision": "7ec21e3866aa5e30befefd3e84a87d13392d7148ce8bd83c005837dbb23f201c",
+      "revision": "d16ddf1489eb19b7185f0d49ae268a0df34dacc23f0cec18789a33c762996d10",
       "sources": [
         "firstalert-county"
       ],
-      "title": "Man with life-threatening injuries after shooting at South County Center",
+      "title": "Man with life-threatening injuries after shooting at South County Center, suspect in custody",
       "url": "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/"
+    },
+    "https://www.firstalert4.com/2026/12/06/vehicle-crash-closes-i-170-southbound-sunday-morning/": {
+      "changedAt": "2026-12-07T11:59:02.113245+00:00",
+      "discoveredAt": "2026-12-07T11:59:02.113245+00:00",
+      "publishedAt": "2026-12-06T17:21:08+00:00",
+      "review": {
+        "checkedAt": "2026-12-07T12:04:16.392432+00:00",
+        "disposition": "not-incident",
+        "note": "Reviewed updated report: road reopened and Missouri State Highway Patrol reported no injuries; traffic-only closure is outside the serious-crash incident archive.",
+        "revision": "46c8e07bcc99d44c7e72b9e0c57e3a5fdf43e9adf4dcdf20c92e9e4a9f819988"
+      },
+      "revision": "46c8e07bcc99d44c7e72b9e0c57e3a5fdf43e9adf4dcdf20c92e9e4a9f819988",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Tractor-trailer crash closes I-170 southbound on Sunday morning",
+      "url": "https://www.firstalert4.com/2026/12/06/vehicle-crash-closes-i-170-southbound-sunday-morning/"
+    },
+    "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/": {
+      "changedAt": "2026-12-07T11:59:02.113245+00:00",
+      "discoveredAt": "2026-12-07T11:59:02.113245+00:00",
+      "publishedAt": "2026-12-07T04:58:02+00:00",
+      "review": {
+        "checkedAt": "2026-12-07T12:04:16.125727+00:00",
+        "disposition": "mapped",
+        "note": "Verified this is the previously mapped Manchester Avenue shooting; incorporated corrected Dec. 5 occurrence date, approximate 11:45 p.m. response time and critical-stable injury status.",
+        "revision": "e73f2631a1dcca61733a0e703ae75957fa442282656b7183812b1c0c746ba532"
+      },
+      "revision": "e73f2631a1dcca61733a0e703ae75957fa442282656b7183812b1c0c746ba532",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Friend remembers security guard killed in shooting at The Grove",
+      "url": "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/"
+    },
+    "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/": {
+      "changedAt": "2026-12-07T11:59:02.113245+00:00",
+      "discoveredAt": "2026-12-07T11:59:02.113245+00:00",
+      "publishedAt": "2026-12-07T11:53:10+00:00",
+      "review": {
+        "checkedAt": "2026-12-07T12:04:15.873943+00:00",
+        "disposition": "mapped",
+        "note": "Verified Dec. 6 occurrence at about 9:30 p.m., public I-270/Tesson Ferry interchange and one pedestrian death; added stable County crash incident.",
+        "revision": "57198976acfd239efd716ca973d5e65b3d1f1b47594f653ac71938eeaecee188"
+      },
+      "revision": "57198976acfd239efd716ca973d5e65b3d1f1b47594f653ac71938eeaecee188",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Teen struck, killed on I-270 while checking on people involved in earlier crashes, patrol says",
+      "url": "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/",
         "https://www.firstalert4.com/2026/12/06/no-child-should-wake-up-christmas-morning-without-toy-mother-carries-daughters-legacy/",
         "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/",
         "https://www.firstalert4.com/2026/12/05/i-270-shut-down-lilac-bridge-construction/",
@@ -1468,18 +1520,19 @@
         "https://www.firstalert4.com/2026/12/02/goats-clear-invasive-plants-st-louis-county-park/",
         "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/",
         "https://www.firstalert4.com/2026/12/01/st-louis-county-detainees-draw-portraits-help-shelter-dogs-find-homes/",
-        "https://www.firstalert4.com/2026/12/01/documents-man-accused-hitting-person-head-with-hammer-said-he-would-kill-them/",
-        "https://www.firstalert4.com/2026/12/01/st-louis-county-man-who-plotted-kill-mom-insurance-payoff-sentenced/"
+        "https://www.firstalert4.com/2026/12/01/documents-man-accused-hitting-person-head-with-hammer-said-he-would-kill-them/"
       ],
-      "contentChangedAt": "2026-12-06T12:05:43.100038+00:00",
-      "etag": "W/\"c52a-qokgRa9rXv2/9hT2dydJQM4Go0o\"",
-      "lastModified": "Sun, 06 Dec 2026 12:05:47 GMT",
-      "latestPublishedAt": "2026-12-06T04:37:38+00:00",
-      "oldestPublishedAt": "2026-12-01T21:20:14+00:00",
+      "contentChangedAt": "2026-12-07T11:59:02.113245+00:00",
+      "etag": "W/\"c43d-8WkLKGS73lSpWOZD1LCnNSdefwA\"",
+      "lastModified": "Mon, 07 Dec 2026 11:59:06 GMT",
+      "latestPublishedAt": "2026-12-07T11:53:10+00:00",
+      "oldestPublishedAt": "2026-12-01T22:30:42+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/",
+        "https://www.firstalert4.com/2026/12/06/vehicle-crash-closes-i-170-southbound-sunday-morning/",
         "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
         "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/",
         "https://www.firstalert4.com/2026/12/04/ballwin-man-sentenced-55-years-murder-estranged-wife/",
@@ -1497,15 +1550,13 @@
         "https://www.firstalert4.com/2026/12/01/really-hurtful-video-shows-man-stealing-north-st-louis-daycare/",
         "https://www.firstalert4.com/2026/12/02/man-charged-with-murder-may-shooting-benton-park-neighborhood/",
         "https://www.firstalert4.com/2026/12/02/more-than-30-vehicles-broken-into-south-st-louis-apartment-complex/",
-        "https://www.firstalert4.com/2026/12/02/not-guilty-plea-entered-trial-set-man-accused-setting-fatal-fire-cahokia-heights-spa/",
-        "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/",
-        "https://www.firstalert4.com/2026/12/01/man-found-dead-west-end-neighborhood-police-investigating/"
+        "https://www.firstalert4.com/2026/12/02/not-guilty-plea-entered-trial-set-man-accused-setting-fatal-fire-cahokia-heights-spa/"
       ],
-      "contentChangedAt": "2026-12-06T12:05:43.100038+00:00",
-      "etag": "W/\"d568-/6a6sAF9Y8UyMAhI8BWsRrkkhBM\"",
-      "lastModified": "Sun, 06 Dec 2026 12:00:53 GMT",
-      "latestPublishedAt": "2026-12-06T11:34:04+00:00",
-      "oldestPublishedAt": "2026-12-01T21:50:43+00:00",
+      "contentChangedAt": "2026-12-07T11:59:02.113245+00:00",
+      "etag": "W/\"e5e9-py79Igzj/iGerrSGYQQXxUD1SWU\"",
+      "lastModified": "Mon, 07 Dec 2026 11:59:06 GMT",
+      "latestPublishedAt": "2026-12-07T04:58:02+00:00",
+      "oldestPublishedAt": "2026-12-02T00:06:16+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
