@@ -1463,44 +1463,133 @@
       "title": "Tractor-trailer crash closes I-170 southbound on Sunday morning",
       "url": "https://www.firstalert4.com/2026/12/06/vehicle-crash-closes-i-170-southbound-sunday-morning/"
     },
-    "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/": {
-      "changedAt": "2026-12-07T11:59:02.113245+00:00",
-      "discoveredAt": "2026-12-07T11:59:02.113245+00:00",
-      "publishedAt": "2026-12-07T04:58:02+00:00",
+    "https://www.firstalert4.com/2026/12/07/boy-14-among-7-arrested-after-stolen-car-crashed-st-louis/": {
+      "changedAt": "2026-12-08T12:03:34.793469+00:00",
+      "discoveredAt": "2026-12-08T12:03:34.793469+00:00",
+      "publishedAt": "2026-12-07T20:03:29+00:00",
       "review": {
-        "checkedAt": "2026-12-07T12:04:16.125727+00:00",
-        "disposition": "mapped",
-        "note": "Verified this is the previously mapped Manchester Avenue shooting; incorporated corrected Dec. 5 occurrence date, approximate 11:45 p.m. response time and critical-stable injury status.",
-        "revision": "e73f2631a1dcca61733a0e703ae75957fa442282656b7183812b1c0c746ba532"
+        "checkedAt": "2026-12-08T12:09:03.686410+00:00",
+        "disposition": "excluded-sensitive",
+        "note": "Juvenile-only arrest report; excluded under the incident privacy rules. The crash report also stated no injuries.",
+        "revision": "06ad1adc91f670cff33085539e910ab98e9daacb6d1848de40f602c431dcec96"
       },
-      "revision": "e73f2631a1dcca61733a0e703ae75957fa442282656b7183812b1c0c746ba532",
+      "revision": "06ad1adc91f670cff33085539e910ab98e9daacb6d1848de40f602c431dcec96",
       "sources": [
         "firstalert-crime"
       ],
-      "title": "Friend remembers security guard killed in shooting at The Grove",
+      "title": "Boy, 14, among 7 arrested after stolen car crashed in St. Louis",
+      "url": "https://www.firstalert4.com/2026/12/07/boy-14-among-7-arrested-after-stolen-car-crashed-st-louis/"
+    },
+    "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/": {
+      "changedAt": "2026-12-08T12:03:34.793469+00:00",
+      "discoveredAt": "2026-12-07T11:59:02.113245+00:00",
+      "publishedAt": "2026-12-07T04:58:02+00:00",
+      "review": {
+        "checkedAt": "2026-12-08T12:09:03.939378+00:00",
+        "disposition": "already-mapped",
+        "note": "Reviewed the follow-up revision; it adds remembrance context but no substantive map fact beyond the existing Manchester Avenue fatal shooting record.",
+        "revision": "da2029a9f47bce2a1dbeb64ae712cbfdd9f407b3dc64fbb708a3e76477d50b90"
+      },
+      "revision": "da2029a9f47bce2a1dbeb64ae712cbfdd9f407b3dc64fbb708a3e76477d50b90",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "‘A good guy’: Friends remember security guard killed in shooting at St. Louis bar",
       "url": "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/"
     },
+    "https://www.firstalert4.com/2026/12/07/judge-releases-homeless-man-accused-bringing-loaded-rifle-st-louis-college/": {
+      "changedAt": "2026-12-08T12:03:34.793469+00:00",
+      "discoveredAt": "2026-12-08T12:03:34.793469+00:00",
+      "publishedAt": "2026-12-07T17:00:18+00:00",
+      "review": {
+        "checkedAt": "2026-12-08T12:09:03.809509+00:00",
+        "disposition": "mapped",
+        "note": "Verified a December 2 loaded-rifle arrest without incident at a public college library; added an approximate public campus marker without sensitive personal details.",
+        "revision": "256b683c7510cc5a67b5e1a8c7b5fe3b509068086b4f90f54fdc628c379c38e4"
+      },
+      "revision": "256b683c7510cc5a67b5e1a8c7b5fe3b509068086b4f90f54fdc628c379c38e4",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Judge releases homeless man accused of bringing loaded rifle to St. Louis college",
+      "url": "https://www.firstalert4.com/2026/12/07/judge-releases-homeless-man-accused-bringing-loaded-rifle-st-louis-college/"
+    },
+    "https://www.firstalert4.com/2026/12/07/man-convicted-role-st-louis-musicians-murder/": {
+      "changedAt": "2026-12-08T12:03:34.793469+00:00",
+      "discoveredAt": "2026-12-08T12:03:34.793469+00:00",
+      "publishedAt": "2026-12-07T21:19:27+00:00",
+      "review": {
+        "checkedAt": "2026-12-08T12:09:03.629739+00:00",
+        "disposition": "mapped",
+        "note": "Verified a February 2, 2024 fatal targeted shooting outside a business in the 4700 block of Dr. Martin Luther King Drive; added a stable historical City incident with one reported death.",
+        "revision": "b25750c65d4004ad75719e5ba00df54cd36b9488d534c40138a5668ae86cc32b"
+      },
+      "revision": "b25750c65d4004ad75719e5ba00df54cd36b9488d534c40138a5668ae86cc32b",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man convicted for role in St. Louis musician’s murder",
+      "url": "https://www.firstalert4.com/2026/12/07/man-convicted-role-st-louis-musicians-murder/"
+    },
+    "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/": {
+      "changedAt": "2026-12-08T12:03:34.793469+00:00",
+      "discoveredAt": "2026-12-08T12:03:34.793469+00:00",
+      "publishedAt": "2026-12-07T18:04:52+00:00",
+      "review": {
+        "checkedAt": "2026-12-08T12:09:03.738151+00:00",
+        "disposition": "excluded-sensitive",
+        "note": "Excluded because Andymap does not publish sex-offender features.",
+        "revision": "96e0f7a4b7ca3738d3ec453dac7a0b823d46827ca4187c194e6517b52887fd5c"
+      },
+      "revision": "96e0f7a4b7ca3738d3ec453dac7a0b823d46827ca4187c194e6517b52887fd5c",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "Registered sex offender charged after being found in Clayton park after hours, police say",
+      "url": "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/"
+    },
     "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/": {
-      "changedAt": "2026-12-07T11:59:02.113245+00:00",
+      "changedAt": "2026-12-08T12:03:34.793469+00:00",
       "discoveredAt": "2026-12-07T11:59:02.113245+00:00",
       "publishedAt": "2026-12-07T11:53:10+00:00",
       "review": {
-        "checkedAt": "2026-12-07T12:04:15.873943+00:00",
-        "disposition": "mapped",
-        "note": "Verified Dec. 6 occurrence at about 9:30 p.m., public I-270/Tesson Ferry interchange and one pedestrian death; added stable County crash incident.",
-        "revision": "57198976acfd239efd716ca973d5e65b3d1f1b47594f653ac71938eeaecee188"
+        "checkedAt": "2026-12-08T12:09:03.859234+00:00",
+        "disposition": "already-mapped",
+        "note": "Reviewed the article revision; the Dec. 6 time, I-270/Tesson Ferry location and one reported death remain represented by the existing stable County crash incident.",
+        "revision": "ae4005aaeeb0f35568c50000eb3a696d79736e4a1eeaf0848998b42ab11b37c8"
       },
-      "revision": "57198976acfd239efd716ca973d5e65b3d1f1b47594f653ac71938eeaecee188",
+      "revision": "ae4005aaeeb0f35568c50000eb3a696d79736e4a1eeaf0848998b42ab11b37c8",
       "sources": [
         "firstalert-county"
       ],
       "title": "Teen struck, killed on I-270 while checking on people involved in earlier crashes, patrol says",
       "url": "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/"
+    },
+    "https://www.firstalert4.com/2026/12/08/hillsboro-woman-says-bullet-hit-her-living-room-window-while-she-was-about-nap/": {
+      "changedAt": "2026-12-08T12:03:34.793469+00:00",
+      "discoveredAt": "2026-12-08T12:03:34.793469+00:00",
+      "publishedAt": "2026-12-08T04:32:55+00:00",
+      "review": {
+        "checkedAt": "2026-12-08T12:09:03.561484+00:00",
+        "disposition": "outside-region",
+        "note": "Verified the reported occurrence was at a private home in Hillsboro, Jefferson County, outside the Andymap City/County regional incident scope.",
+        "revision": "12e8722be0c4efffd2d7a05fe325830bd205b0167d8226f4cee5f5c176493466"
+      },
+      "revision": "12e8722be0c4efffd2d7a05fe325830bd205b0167d8226f4cee5f5c176493466",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Hillsboro woman says bullet hit her living room window while she was about to nap",
+      "url": "https://www.firstalert4.com/2026/12/08/hillsboro-woman-says-bullet-hit-her-living-room-window-while-she-was-about-nap/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/08/vehicle-fire-closes-eastbound-i-270-route-367/",
+        "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/",
+        "https://www.firstalert4.com/2026/12/07/creed-announces-st-louis-concert-with-shinedown-2027/",
         "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/",
         "https://www.firstalert4.com/2026/12/06/no-child-should-wake-up-christmas-morning-without-toy-mother-carries-daughters-legacy/",
         "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/",
@@ -1517,20 +1606,22 @@
         "https://www.firstalert4.com/2026/12/02/webster-groves-community-land-trust-cuts-ribbon-first-home/",
         "https://www.firstalert4.com/2026/12/02/lithium-ion-battery-blamed-fire-south-st-louis-county-home/",
         "https://www.firstalert4.com/2026/12/02/fire-spreads-into-attic-2-story-home-clayton/",
-        "https://www.firstalert4.com/2026/12/02/goats-clear-invasive-plants-st-louis-county-park/",
-        "https://www.firstalert4.com/2026/12/01/family-seeks-video-after-deadly-police-shooting-wellston/",
-        "https://www.firstalert4.com/2026/12/01/st-louis-county-detainees-draw-portraits-help-shelter-dogs-find-homes/",
-        "https://www.firstalert4.com/2026/12/01/documents-man-accused-hitting-person-head-with-hammer-said-he-would-kill-them/"
+        "https://www.firstalert4.com/2026/12/02/goats-clear-invasive-plants-st-louis-county-park/"
       ],
-      "contentChangedAt": "2026-12-07T11:59:02.113245+00:00",
-      "etag": "W/\"c43d-8WkLKGS73lSpWOZD1LCnNSdefwA\"",
-      "lastModified": "Mon, 07 Dec 2026 11:59:06 GMT",
-      "latestPublishedAt": "2026-12-07T11:53:10+00:00",
-      "oldestPublishedAt": "2026-12-01T22:30:42+00:00",
+      "contentChangedAt": "2026-12-08T12:03:34.793469+00:00",
+      "etag": "W/\"c55b-ab3MBgzhIOfQfG+KewgBohere9I\"",
+      "lastModified": "Tue, 08 Dec 2026 12:03:37 GMT",
+      "latestPublishedAt": "2026-12-08T11:21:54+00:00",
+      "oldestPublishedAt": "2026-12-02T00:18:02+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/08/hillsboro-woman-says-bullet-hit-her-living-room-window-while-she-was-about-nap/",
+        "https://www.firstalert4.com/2026/12/07/man-convicted-role-st-louis-musicians-murder/",
+        "https://www.firstalert4.com/2026/12/07/boy-14-among-7-arrested-after-stolen-car-crashed-st-louis/",
+        "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/",
+        "https://www.firstalert4.com/2026/12/07/judge-releases-homeless-man-accused-bringing-loaded-rifle-st-louis-college/",
         "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/",
         "https://www.firstalert4.com/2026/12/06/vehicle-crash-closes-i-170-southbound-sunday-morning/",
         "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
@@ -1545,18 +1636,13 @@
         "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/",
         "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/",
         "https://www.firstalert4.com/2026/12/03/2-potosi-city-employees-charged-theft-water-meters-police-say/",
-        "https://www.firstalert4.com/2026/12/03/man-charged-after-shots-fired-car-i-55-collinsville-troopers-say/",
-        "https://www.firstalert4.com/2026/12/02/former-coach-sentenced-30-years-federal-prison-grooming-sexually-abusing-2-girls/",
-        "https://www.firstalert4.com/2026/12/01/really-hurtful-video-shows-man-stealing-north-st-louis-daycare/",
-        "https://www.firstalert4.com/2026/12/02/man-charged-with-murder-may-shooting-benton-park-neighborhood/",
-        "https://www.firstalert4.com/2026/12/02/more-than-30-vehicles-broken-into-south-st-louis-apartment-complex/",
-        "https://www.firstalert4.com/2026/12/02/not-guilty-plea-entered-trial-set-man-accused-setting-fatal-fire-cahokia-heights-spa/"
+        "https://www.firstalert4.com/2026/12/03/man-charged-after-shots-fired-car-i-55-collinsville-troopers-say/"
       ],
-      "contentChangedAt": "2026-12-07T11:59:02.113245+00:00",
-      "etag": "W/\"e5e9-py79Igzj/iGerrSGYQQXxUD1SWU\"",
-      "lastModified": "Mon, 07 Dec 2026 11:59:06 GMT",
-      "latestPublishedAt": "2026-12-07T04:58:02+00:00",
-      "oldestPublishedAt": "2026-12-02T00:06:16+00:00",
+      "contentChangedAt": "2026-12-08T12:03:34.793469+00:00",
+      "etag": "W/\"d4ef-IP4bDbkYWE1Qkh7creNNtEqLo48\"",
+      "lastModified": "Tue, 08 Dec 2026 11:58:44 GMT",
+      "latestPublishedAt": "2026-12-08T04:32:55+00:00",
+      "oldestPublishedAt": "2026-12-03T15:29:03+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
