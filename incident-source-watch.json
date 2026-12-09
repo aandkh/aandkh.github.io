@@ -1481,16 +1481,16 @@
       "url": "https://www.firstalert4.com/2026/12/07/boy-14-among-7-arrested-after-stolen-car-crashed-st-louis/"
     },
     "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/": {
-      "changedAt": "2026-12-08T12:03:34.793469+00:00",
+      "changedAt": "2026-12-09T12:07:27.938411+00:00",
       "discoveredAt": "2026-12-07T11:59:02.113245+00:00",
       "publishedAt": "2026-12-07T04:58:02+00:00",
       "review": {
-        "checkedAt": "2026-12-08T12:09:03.939378+00:00",
-        "disposition": "already-mapped",
-        "note": "Reviewed the follow-up revision; it adds remembrance context but no substantive map fact beyond the existing Manchester Avenue fatal shooting record.",
-        "revision": "da2029a9f47bce2a1dbeb64ae712cbfdd9f407b3dc64fbb708a3e76477d50b90"
+        "checkedAt": "2026-12-09T12:11:34.903783+00:00",
+        "disposition": "mapped",
+        "note": "Reviewed the changed article and updated the existing Manchester Avenue fatal shooting record with the reported person-of-interest status and no-custody qualification.",
+        "revision": "2dcad7d8d12b282b0b89b390150bf4c7c195dddc8abed5b8b78936e41e394169"
       },
-      "revision": "da2029a9f47bce2a1dbeb64ae712cbfdd9f407b3dc64fbb708a3e76477d50b90",
+      "revision": "2dcad7d8d12b282b0b89b390150bf4c7c195dddc8abed5b8b78936e41e394169",
       "sources": [
         "firstalert-crime"
       ],
@@ -1566,6 +1566,23 @@
       "title": "Teen struck, killed on I-270 while checking on people involved in earlier crashes, patrol says",
       "url": "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/"
     },
+    "https://www.firstalert4.com/2026/12/08/he-was-light-mother-remembers-normandy-high-school-senior-killed-helping-crash-victims-i-270/": {
+      "changedAt": "2026-12-09T12:07:27.938411+00:00",
+      "discoveredAt": "2026-12-09T12:07:27.938411+00:00",
+      "publishedAt": "2026-12-08T23:59:17+00:00",
+      "review": {
+        "checkedAt": "2026-12-09T12:11:34.739201+00:00",
+        "disposition": "already-mapped",
+        "note": "Reviewed the remembrance follow-up; the Dec. 6 time, I-270/Tesson Ferry location and one reported pedestrian death are already represented by the stable County crash incident.",
+        "revision": "6ee5792127982d5821960d8704610e90b6a89b92c0fa622a71ba48286811fa60"
+      },
+      "revision": "6ee5792127982d5821960d8704610e90b6a89b92c0fa622a71ba48286811fa60",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "‘He was a light’: Mother remembers Normandy High School senior killed helping crash victims on I-270",
+      "url": "https://www.firstalert4.com/2026/12/08/he-was-light-mother-remembers-normandy-high-school-senior-killed-helping-crash-victims-i-270/"
+    },
     "https://www.firstalert4.com/2026/12/08/hillsboro-woman-says-bullet-hit-her-living-room-window-while-she-was-about-nap/": {
       "changedAt": "2026-12-08T12:03:34.793469+00:00",
       "discoveredAt": "2026-12-08T12:03:34.793469+00:00",
@@ -1582,11 +1599,84 @@
       ],
       "title": "Hillsboro woman says bullet hit her living room window while she was about to nap",
       "url": "https://www.firstalert4.com/2026/12/08/hillsboro-woman-says-bullet-hit-her-living-room-window-while-she-was-about-nap/"
+    },
+    "https://www.firstalert4.com/2026/12/08/police-continue-look-suspect-armed-robbery-kingsway-west-neighborhood/": {
+      "changedAt": "2026-12-09T12:07:27.938411+00:00",
+      "discoveredAt": "2026-12-09T12:07:27.938411+00:00",
+      "publishedAt": "2026-12-08T19:19:31+00:00",
+      "review": {
+        "checkedAt": "2026-12-09T12:11:34.824877+00:00",
+        "disposition": "already-mapped",
+        "note": "Matched the official Nov. 19 robbery at the 3500 block of North Kingshighway to existing SLMPD case 26043294 in the permanent archive.",
+        "revision": "99b1e4ba988eeb33bece6d402a3f5b88bb6deb0370292c3386e6f936f9e81fb7"
+      },
+      "revision": "99b1e4ba988eeb33bece6d402a3f5b88bb6deb0370292c3386e6f936f9e81fb7",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Police continue look for suspect in armed robbery in Kingsway West neighborhood",
+      "url": "https://www.firstalert4.com/2026/12/08/police-continue-look-suspect-armed-robbery-kingsway-west-neighborhood/"
+    },
+    "https://www.firstalert4.com/2026/12/09/family-teen-shot-killed-by-st-louis-city-detective-during-pursuit-file-wrongful-death-lawsuit/": {
+      "changedAt": "2026-12-09T12:07:27.938411+00:00",
+      "discoveredAt": "2026-12-09T12:07:27.938411+00:00",
+      "publishedAt": "2026-12-09T00:30:48+00:00",
+      "review": {
+        "checkedAt": "2026-12-09T12:11:34.683946+00:00",
+        "disposition": "mapped",
+        "note": "Verified the June 18, 2024 occurrence, approximate Whittier/Maffitt public intersection, one reported death and police-caused fatality classification; added a stable historical City incident without victim metadata.",
+        "revision": "9e43746e669d72b22629f4f1b40173bdc0020d501520a49e3b5d1ca9bb7c7093"
+      },
+      "revision": "9e43746e669d72b22629f4f1b40173bdc0020d501520a49e3b5d1ca9bb7c7093",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Family of teen shot, killed by St. Louis City detective during pursuit file wrongful death lawsuit",
+      "url": "https://www.firstalert4.com/2026/12/09/family-teen-shot-killed-by-st-louis-city-detective-during-pursuit-file-wrongful-death-lawsuit/"
+    },
+    "https://www.firstalert4.com/2026/12/09/st-louis-asian-americans-react-death-new-york-chef-beaten-subway/": {
+      "changedAt": "2026-12-09T12:07:27.938411+00:00",
+      "discoveredAt": "2026-12-09T12:07:27.938411+00:00",
+      "publishedAt": "2026-12-09T04:21:09+00:00",
+      "review": {
+        "checkedAt": "2026-12-09T12:11:34.625734+00:00",
+        "disposition": "outside-region",
+        "note": "The reported fatal incident occurred in New York; the St. Louis portion is community reaction and memorial coverage, not a regional crime scene.",
+        "revision": "61f1551a6c0e08ae85729ffc6bba080195d4593c92e47651e888f4d1b5a85574"
+      },
+      "revision": "61f1551a6c0e08ae85729ffc6bba080195d4593c92e47651e888f4d1b5a85574",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "St. Louis Asian Americans react to death of New York chef beaten on subway",
+      "url": "https://www.firstalert4.com/2026/12/09/st-louis-asian-americans-react-death-new-york-chef-beaten-subway/"
+    },
+    "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/": {
+      "changedAt": "2026-12-09T12:07:27.938411+00:00",
+      "discoveredAt": "2026-12-09T12:07:27.938411+00:00",
+      "publishedAt": "2026-12-09T11:38:47+00:00",
+      "review": {
+        "checkedAt": "2026-12-09T12:11:34.544166+00:00",
+        "disposition": "excluded-sensitive",
+        "note": "Verified a juvenile-only shooting report at a residential complex; excluded under the incident privacy rules rather than mapping a minor or private residential scene.",
+        "revision": "ce079831a8090be210576ca6cccb14aaa66fdf94c5c8a1486f4809adb697197e"
+      },
+      "revision": "ce079831a8090be210576ca6cccb14aaa66fdf94c5c8a1486f4809adb697197e",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "Teen shot after altercation at north St. Louis County apartment complex, police say",
+      "url": "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/",
+        "https://www.firstalert4.com/2026/12/09/st-louis-asian-americans-react-death-new-york-chef-beaten-subway/",
+        "https://www.firstalert4.com/2026/12/09/lines-long-reported-people-line-up-pay-personal-property-tax-st-louis-county/",
+        "https://www.firstalert4.com/2026/12/08/he-was-light-mother-remembers-normandy-high-school-senior-killed-helping-crash-victims-i-270/",
         "https://www.firstalert4.com/2026/12/08/vehicle-fire-closes-eastbound-i-270-route-367/",
         "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/",
         "https://www.firstalert4.com/2026/12/07/creed-announces-st-louis-concert-with-shinedown-2027/",
@@ -1602,21 +1692,20 @@
         "https://www.firstalert4.com/2026/12/04/crestwood-sues-homeowners-over-sidewalk-project/",
         "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/",
         "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/",
-        "https://www.firstalert4.com/2026/12/03/arnold-city-council-consider-new-restrictions-thc-kratom-products/",
-        "https://www.firstalert4.com/2026/12/02/webster-groves-community-land-trust-cuts-ribbon-first-home/",
-        "https://www.firstalert4.com/2026/12/02/lithium-ion-battery-blamed-fire-south-st-louis-county-home/",
-        "https://www.firstalert4.com/2026/12/02/fire-spreads-into-attic-2-story-home-clayton/",
-        "https://www.firstalert4.com/2026/12/02/goats-clear-invasive-plants-st-louis-county-park/"
+        "https://www.firstalert4.com/2026/12/03/arnold-city-council-consider-new-restrictions-thc-kratom-products/"
       ],
-      "contentChangedAt": "2026-12-08T12:03:34.793469+00:00",
-      "etag": "W/\"c55b-ab3MBgzhIOfQfG+KewgBohere9I\"",
-      "lastModified": "Tue, 08 Dec 2026 12:03:37 GMT",
-      "latestPublishedAt": "2026-12-08T11:21:54+00:00",
-      "oldestPublishedAt": "2026-12-02T00:18:02+00:00",
+      "contentChangedAt": "2026-12-09T12:07:27.938411+00:00",
+      "etag": "W/\"d1b4-4VvnPu1ZAs9OGKj31w8b6SCROeY\"",
+      "lastModified": "Wed, 09 Dec 2026 12:07:32 GMT",
+      "latestPublishedAt": "2026-12-09T11:38:47+00:00",
+      "oldestPublishedAt": "2026-12-03T14:41:47+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/",
+        "https://www.firstalert4.com/2026/12/09/family-teen-shot-killed-by-st-louis-city-detective-during-pursuit-file-wrongful-death-lawsuit/",
+        "https://www.firstalert4.com/2026/12/08/police-continue-look-suspect-armed-robbery-kingsway-west-neighborhood/",
         "https://www.firstalert4.com/2026/12/08/hillsboro-woman-says-bullet-hit-her-living-room-window-while-she-was-about-nap/",
         "https://www.firstalert4.com/2026/12/07/man-convicted-role-st-louis-musicians-murder/",
         "https://www.firstalert4.com/2026/12/07/boy-14-among-7-arrested-after-stolen-car-crashed-st-louis/",
@@ -1633,16 +1722,13 @@
         "https://www.firstalert4.com/2026/12/04/jefferson-county-sheriff-warns-jury-duty-scam-threatening-residents-with-jail-time/",
         "https://www.firstalert4.com/2026/12/04/scammers-use-ai-images-target-owners-lost-pets/",
         "https://www.firstalert4.com/2026/12/04/man-arrested-following-standoff-st-john/",
-        "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/",
-        "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/",
-        "https://www.firstalert4.com/2026/12/03/2-potosi-city-employees-charged-theft-water-meters-police-say/",
-        "https://www.firstalert4.com/2026/12/03/man-charged-after-shots-fired-car-i-55-collinsville-troopers-say/"
+        "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/"
       ],
-      "contentChangedAt": "2026-12-08T12:03:34.793469+00:00",
-      "etag": "W/\"d4ef-IP4bDbkYWE1Qkh7creNNtEqLo48\"",
-      "lastModified": "Tue, 08 Dec 2026 11:58:44 GMT",
-      "latestPublishedAt": "2026-12-08T04:32:55+00:00",
-      "oldestPublishedAt": "2026-12-03T15:29:03+00:00",
+      "contentChangedAt": "2026-12-09T12:07:27.938411+00:00",
+      "etag": "W/\"ea4d-KJmO0hHwH6KRLQIFCF3C1VukQOA\"",
+      "lastModified": "Wed, 09 Dec 2026 12:07:36 GMT",
+      "latestPublishedAt": "2026-12-09T11:38:47+00:00",
+      "oldestPublishedAt": "2026-12-04T00:51:18+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

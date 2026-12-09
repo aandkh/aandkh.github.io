@@ -98,6 +98,17 @@
     "source": "US Census Geocoder",
     "sourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1520+Market+Street+St.+Louis%2C+MO+63103&benchmark=Public_AR_Current&format=json"
   },
+  "1520 market, boardroom st. louis, mo 63103": {
+    "address": "1520 Market, Boardroom St. Louis, MO 63103",
+    "coordinates": [
+      -90.20271416085,
+      38.62842063303
+    ],
+    "locationAccuracy": "Approximate published street address · Census address interpolation",
+    "matchedAddress": "1520 MARKET ST, SAINT LOUIS, MO, 63103",
+    "source": "US Census Geocoder",
+    "sourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1520+Market%2C+Boardroom+St.+Louis%2C+MO+63103&benchmark=Public_AR_Current&format=json"
+  },
   "4045 holly hills blvd st. louis, mo 63116": {
     "address": "4045 Holly Hills Blvd St. Louis, MO 63116",
     "coordinates": [
