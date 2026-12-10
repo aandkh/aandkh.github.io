@@ -1617,22 +1617,56 @@
       "title": "Police continue look for suspect in armed robbery in Kingsway West neighborhood",
       "url": "https://www.firstalert4.com/2026/12/08/police-continue-look-suspect-armed-robbery-kingsway-west-neighborhood/"
     },
-    "https://www.firstalert4.com/2026/12/09/family-teen-shot-killed-by-st-louis-city-detective-during-pursuit-file-wrongful-death-lawsuit/": {
-      "changedAt": "2026-12-09T12:07:27.938411+00:00",
-      "discoveredAt": "2026-12-09T12:07:27.938411+00:00",
-      "publishedAt": "2026-12-09T00:30:48+00:00",
+    "https://www.firstalert4.com/2026/12/09/convicted-felon-accused-killing-girlfriend-south-st-louis/": {
+      "changedAt": "2026-12-10T12:02:34.101612+00:00",
+      "discoveredAt": "2026-12-10T12:02:34.101612+00:00",
+      "publishedAt": "2026-12-09T21:32:49+00:00",
       "review": {
-        "checkedAt": "2026-12-09T12:11:34.683946+00:00",
-        "disposition": "mapped",
-        "note": "Verified the June 18, 2024 occurrence, approximate Whittier/Maffitt public intersection, one reported death and police-caused fatality classification; added a stable historical City incident without victim metadata.",
-        "revision": "9e43746e669d72b22629f4f1b40173bdc0020d501520a49e3b5d1ca9bb7c7093"
+        "checkedAt": "2026-12-10T12:11:44.518656+00:00",
+        "disposition": "already-mapped",
+        "note": "Charging follow-up matches the existing November 21 California Avenue homicide record and official City case 26043476; occurrence, public block and one reported death are already mapped.",
+        "revision": "a74ecbd3a6119dca754d6139f716b5b7baac6301808edd7d61134c71ef751d62"
       },
-      "revision": "9e43746e669d72b22629f4f1b40173bdc0020d501520a49e3b5d1ca9bb7c7093",
+      "revision": "a74ecbd3a6119dca754d6139f716b5b7baac6301808edd7d61134c71ef751d62",
       "sources": [
         "firstalert-crime"
       ],
-      "title": "Family of teen shot, killed by St. Louis City detective during pursuit file wrongful death lawsuit",
+      "title": "Convicted felon accused of killing girlfriend in south St. Louis",
+      "url": "https://www.firstalert4.com/2026/12/09/convicted-felon-accused-killing-girlfriend-south-st-louis/"
+    },
+    "https://www.firstalert4.com/2026/12/09/family-teen-shot-killed-by-st-louis-city-detective-during-pursuit-file-wrongful-death-lawsuit/": {
+      "changedAt": "2026-12-10T12:02:34.101612+00:00",
+      "discoveredAt": "2026-12-09T12:07:27.938411+00:00",
+      "publishedAt": "2026-12-09T00:30:48+00:00",
+      "review": {
+        "checkedAt": "2026-12-10T12:11:44.722759+00:00",
+        "disposition": "already-mapped",
+        "note": "Article revision adds lawsuit context but does not change the mapped June 18, 2024 occurrence, approximate Whittier/Maffitt location, one death or police-caused classification.",
+        "revision": "23f90dd4d0a5d09a5b5c2bc901ec24046a10274002d5d3a624b3f89eb4c3e689"
+      },
+      "revision": "23f90dd4d0a5d09a5b5c2bc901ec24046a10274002d5d3a624b3f89eb4c3e689",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Family of teen shot, killed by St. Louis City detective during pursuit files wrongful death lawsuit",
       "url": "https://www.firstalert4.com/2026/12/09/family-teen-shot-killed-by-st-louis-city-detective-during-pursuit-file-wrongful-death-lawsuit/"
+    },
+    "https://www.firstalert4.com/2026/12/09/man-faces-murder-charge-november-baden-neighborhood-shooting/": {
+      "changedAt": "2026-12-10T12:02:34.101612+00:00",
+      "discoveredAt": "2026-12-10T12:02:34.101612+00:00",
+      "publishedAt": "2026-12-09T21:29:45+00:00",
+      "review": {
+        "checkedAt": "2026-12-10T12:11:44.627653+00:00",
+        "disposition": "already-mapped",
+        "note": "Charging follow-up matches the existing November 8 Newby Street homicide record and official City case 26041866; occurrence, public block and one reported death are already mapped.",
+        "revision": "974ef307affe1b123cd2f4b9c483e386cc524e568958872d28fbe194f2f8b739"
+      },
+      "revision": "974ef307affe1b123cd2f4b9c483e386cc524e568958872d28fbe194f2f8b739",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man faces murder charge for November Baden neighborhood shooting",
+      "url": "https://www.firstalert4.com/2026/12/09/man-faces-murder-charge-november-baden-neighborhood-shooting/"
     },
     "https://www.firstalert4.com/2026/12/09/st-louis-asian-americans-react-death-new-york-chef-beaten-subway/": {
       "changedAt": "2026-12-09T12:07:27.938411+00:00",
@@ -1673,6 +1707,8 @@
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/09/university-city-superintendent-named-missouris-2027-superintendent-year/",
+        "https://www.firstalert4.com/2026/12/09/ferguson-councilman-makes-obscene-gesture-leaves-meeting-after-failed-censure-motion/",
         "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/",
         "https://www.firstalert4.com/2026/12/09/st-louis-asian-americans-react-death-new-york-chef-beaten-subway/",
         "https://www.firstalert4.com/2026/12/09/lines-long-reported-people-line-up-pay-personal-property-tax-st-louis-county/",
@@ -1690,19 +1726,19 @@
         "https://www.firstalert4.com/2026/12/04/crews-scene-fire-with-live-downed-power-lines-fenton/",
         "https://www.firstalert4.com/2026/12/04/man-arrested-following-standoff-st-john/",
         "https://www.firstalert4.com/2026/12/04/crestwood-sues-homeowners-over-sidewalk-project/",
-        "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/",
-        "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/",
-        "https://www.firstalert4.com/2026/12/03/arnold-city-council-consider-new-restrictions-thc-kratom-products/"
+        "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/"
       ],
-      "contentChangedAt": "2026-12-09T12:07:27.938411+00:00",
-      "etag": "W/\"d1b4-4VvnPu1ZAs9OGKj31w8b6SCROeY\"",
-      "lastModified": "Wed, 09 Dec 2026 12:07:32 GMT",
-      "latestPublishedAt": "2026-12-09T11:38:47+00:00",
-      "oldestPublishedAt": "2026-12-03T14:41:47+00:00",
+      "contentChangedAt": "2026-12-10T12:02:34.101612+00:00",
+      "etag": "W/\"d3fc-Pups/awlvPc/mRhcGpfnBUS83hw\"",
+      "lastModified": "Thu, 10 Dec 2026 12:02:39 GMT",
+      "latestPublishedAt": "2026-12-09T23:53:13+00:00",
+      "oldestPublishedAt": "2026-12-04T00:51:18+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/09/convicted-felon-accused-killing-girlfriend-south-st-louis/",
+        "https://www.firstalert4.com/2026/12/09/man-faces-murder-charge-november-baden-neighborhood-shooting/",
         "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/",
         "https://www.firstalert4.com/2026/12/09/family-teen-shot-killed-by-st-louis-city-detective-during-pursuit-file-wrongful-death-lawsuit/",
         "https://www.firstalert4.com/2026/12/08/police-continue-look-suspect-armed-robbery-kingsway-west-neighborhood/",
@@ -1720,15 +1756,13 @@
         "https://www.firstalert4.com/2026/12/04/man-pleads-guilty-shooting-killing-coworker-2024/",
         "https://www.firstalert4.com/2026/12/04/man-sentenced-18-years-sexually-assaulting-teen-st-louis-patch-neighborhood/",
         "https://www.firstalert4.com/2026/12/04/jefferson-county-sheriff-warns-jury-duty-scam-threatening-residents-with-jail-time/",
-        "https://www.firstalert4.com/2026/12/04/scammers-use-ai-images-target-owners-lost-pets/",
-        "https://www.firstalert4.com/2026/12/04/man-arrested-following-standoff-st-john/",
-        "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/"
+        "https://www.firstalert4.com/2026/12/04/scammers-use-ai-images-target-owners-lost-pets/"
       ],
-      "contentChangedAt": "2026-12-09T12:07:27.938411+00:00",
-      "etag": "W/\"ea4d-KJmO0hHwH6KRLQIFCF3C1VukQOA\"",
-      "lastModified": "Wed, 09 Dec 2026 12:07:36 GMT",
-      "latestPublishedAt": "2026-12-09T11:38:47+00:00",
-      "oldestPublishedAt": "2026-12-04T00:51:18+00:00",
+      "contentChangedAt": "2026-12-10T12:02:34.101612+00:00",
+      "etag": "W/\"ee29-IhKO6n4whDy7wAmCJwsrrKLcsVk\"",
+      "lastModified": "Thu, 10 Dec 2026 12:02:43 GMT",
+      "latestPublishedAt": "2026-12-09T21:32:49+00:00",
+      "oldestPublishedAt": "2026-12-04T04:31:40+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
