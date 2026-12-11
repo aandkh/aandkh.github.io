@@ -1702,11 +1702,71 @@
       ],
       "title": "Teen shot after altercation at north St. Louis County apartment complex, police say",
       "url": "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/"
+    },
+    "https://www.firstalert4.com/2026/12/10/owner-metro-east-strip-mall-accused-planning-arson-collect-insurance-money/": {
+      "changedAt": "2026-12-11T12:06:19.484708+00:00",
+      "discoveredAt": "2026-12-11T12:06:19.484708+00:00",
+      "publishedAt": "2026-12-10T23:38:56+00:00",
+      "review": {
+        "checkedAt": "2026-12-11T12:09:42.948442+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed article; federal allegation concerns a February fire at Wilshire Village in East Alton, Illinois, outside the maintained City/County incident region.",
+        "revision": "8aefdd1405a90bbd51c12735475283f2192b40c6b53911584fff6dff1e52b3e2"
+      },
+      "revision": "8aefdd1405a90bbd51c12735475283f2192b40c6b53911584fff6dff1e52b3e2",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Owner of Metro East strip mall accused of planning arson to collect insurance money",
+      "url": "https://www.firstalert4.com/2026/12/10/owner-metro-east-strip-mall-accused-planning-arson-collect-insurance-money/"
+    },
+    "https://www.firstalert4.com/2026/12/10/riverviews-90-day-furlough-ends-questions-remain-citys-services-police-department/": {
+      "changedAt": "2026-12-11T12:06:19.484708+00:00",
+      "discoveredAt": "2026-12-11T12:06:19.484708+00:00",
+      "publishedAt": "2026-12-10T22:07:21+00:00",
+      "review": {
+        "checkedAt": "2026-12-11T12:09:43.005229+00:00",
+        "disposition": "not-incident",
+        "note": "Reviewed article; municipal fiscal and service-status update with no newly reported crime or serious-crash occurrence.",
+        "revision": "cdad2a8ae37513f900f431a6a1c3d84c1bfe6e4d6a51e591f2b6d81452907793"
+      },
+      "revision": "cdad2a8ae37513f900f431a6a1c3d84c1bfe6e4d6a51e591f2b6d81452907793",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Riverview’s 90-day furlough ends, questions remain on city’s services & police department",
+      "url": "https://www.firstalert4.com/2026/12/10/riverviews-90-day-furlough-ends-questions-remain-citys-services-police-department/"
+    },
+    "https://www.firstalert4.com/2026/12/11/spotted-police-volunteer-vehicle-chesterfield-heres-what-know/": {
+      "changedAt": "2026-12-11T12:06:19.484708+00:00",
+      "discoveredAt": "2026-12-11T12:06:19.484708+00:00",
+      "publishedAt": "2026-12-11T00:23:19+00:00",
+      "review": {
+        "checkedAt": "2026-12-11T12:09:42.852066+00:00",
+        "disposition": "not-incident",
+        "note": "Reviewed article; explains a longstanding volunteer vehicle program and reports no crime, crash, injury, or new incident.",
+        "revision": "d1ba11febe8974d35f82f3d6b8fe61ef30f0159bc33fbeae915bb020db0a8503"
+      },
+      "revision": "d1ba11febe8974d35f82f3d6b8fe61ef30f0159bc33fbeae915bb020db0a8503",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Spotted a ‘police volunteer’ vehicle in Chesterfield? Here’s what to know",
+      "url": "https://www.firstalert4.com/2026/12/11/spotted-police-volunteer-vehicle-chesterfield-heres-what-know/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/11/vacant-webster-groves-church-could-become-affordable-senior-apartments/",
+        "https://www.firstalert4.com/2026/12/11/west-county-center-sees-holiday-traffic-grow-shoppers-return-malls/",
+        "https://www.firstalert4.com/2026/12/11/tax-deadline-approaches-stl-co-residents-wait-over-5-hours-county-emphasizes-online-payments/",
+        "https://www.firstalert4.com/2026/12/11/spotted-police-volunteer-vehicle-chesterfield-heres-what-know/",
+        "https://www.firstalert4.com/2026/12/11/webster-groves-secures-91m-roadway-safety-improvements/",
+        "https://www.firstalert4.com/2026/12/10/giving-machines-return-west-county-mall-support-local-charities/",
+        "https://www.firstalert4.com/2026/12/10/jams-vault-opens-saturday-chesterfield/",
+        "https://www.firstalert4.com/2026/12/10/riverviews-90-day-furlough-ends-questions-remain-citys-services-police-department/",
+        "https://www.firstalert4.com/2026/12/10/judge-rules-riverview-violated-sunshine-law/",
         "https://www.firstalert4.com/2026/12/09/university-city-superintendent-named-missouris-2027-superintendent-year/",
         "https://www.firstalert4.com/2026/12/09/ferguson-councilman-makes-obscene-gesture-leaves-meeting-after-failed-censure-motion/",
         "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/",
@@ -1717,26 +1777,18 @@
         "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/",
         "https://www.firstalert4.com/2026/12/07/creed-announces-st-louis-concert-with-shinedown-2027/",
         "https://www.firstalert4.com/2026/12/07/teen-killed-i-270-while-checking-people-involved-earlier-crashes-patrol-says/",
-        "https://www.firstalert4.com/2026/12/06/no-child-should-wake-up-christmas-morning-without-toy-mother-carries-daughters-legacy/",
-        "https://www.firstalert4.com/2026/12/06/man-with-life-threatening-injuries-after-shooting-south-county-center/",
-        "https://www.firstalert4.com/2026/12/05/i-270-shut-down-lilac-bridge-construction/",
-        "https://www.firstalert4.com/2026/12/04/ballwin-man-sentenced-55-years-murder-estranged-wife/",
-        "https://www.firstalert4.com/2026/12/04/missouri-american-water-seeks-second-rate-increase-two-years/",
-        "https://www.firstalert4.com/2026/12/04/autism-medical-group-opens-therapy-clinic-children-ballwin/",
-        "https://www.firstalert4.com/2026/12/04/crews-scene-fire-with-live-downed-power-lines-fenton/",
-        "https://www.firstalert4.com/2026/12/04/man-arrested-following-standoff-st-john/",
-        "https://www.firstalert4.com/2026/12/04/crestwood-sues-homeowners-over-sidewalk-project/",
-        "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/"
+        "https://www.firstalert4.com/2026/12/06/no-child-should-wake-up-christmas-morning-without-toy-mother-carries-daughters-legacy/"
       ],
-      "contentChangedAt": "2026-12-10T12:02:34.101612+00:00",
-      "etag": "W/\"d3fc-Pups/awlvPc/mRhcGpfnBUS83hw\"",
-      "lastModified": "Thu, 10 Dec 2026 12:02:39 GMT",
-      "latestPublishedAt": "2026-12-09T23:53:13+00:00",
-      "oldestPublishedAt": "2026-12-04T00:51:18+00:00",
+      "contentChangedAt": "2026-12-11T12:06:19.484708+00:00",
+      "etag": "W/\"10de7-nZ/j0OQQc8kYhyux7I3SuTOIb+U\"",
+      "lastModified": "Fri, 11 Dec 2026 12:06:24 GMT",
+      "latestPublishedAt": "2026-12-11T04:32:22+00:00",
+      "oldestPublishedAt": "2026-12-06T04:37:38+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/10/owner-metro-east-strip-mall-accused-planning-arson-collect-insurance-money/",
         "https://www.firstalert4.com/2026/12/09/convicted-felon-accused-killing-girlfriend-south-st-louis/",
         "https://www.firstalert4.com/2026/12/09/man-faces-murder-charge-november-baden-neighborhood-shooting/",
         "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/",
@@ -1755,14 +1807,13 @@
         "https://www.firstalert4.com/2026/12/04/arrest-made-after-shot-fired-during-road-rage-incident-st-charles/",
         "https://www.firstalert4.com/2026/12/04/man-pleads-guilty-shooting-killing-coworker-2024/",
         "https://www.firstalert4.com/2026/12/04/man-sentenced-18-years-sexually-assaulting-teen-st-louis-patch-neighborhood/",
-        "https://www.firstalert4.com/2026/12/04/jefferson-county-sheriff-warns-jury-duty-scam-threatening-residents-with-jail-time/",
-        "https://www.firstalert4.com/2026/12/04/scammers-use-ai-images-target-owners-lost-pets/"
+        "https://www.firstalert4.com/2026/12/04/jefferson-county-sheriff-warns-jury-duty-scam-threatening-residents-with-jail-time/"
       ],
-      "contentChangedAt": "2026-12-10T12:02:34.101612+00:00",
-      "etag": "W/\"ee29-IhKO6n4whDy7wAmCJwsrrKLcsVk\"",
-      "lastModified": "Thu, 10 Dec 2026 12:02:43 GMT",
-      "latestPublishedAt": "2026-12-09T21:32:49+00:00",
-      "oldestPublishedAt": "2026-12-04T04:31:40+00:00",
+      "contentChangedAt": "2026-12-11T12:06:19.484708+00:00",
+      "etag": "W/\"e4fd-jJHxnTve5ZdTJcgoaHYhKjjavi8\"",
+      "lastModified": "Fri, 11 Dec 2026 12:04:43 GMT",
+      "latestPublishedAt": "2026-12-10T23:38:56+00:00",
+      "oldestPublishedAt": "2026-12-04T11:55:01+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
