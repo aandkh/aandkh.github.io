@@ -1,6 +1,38 @@
 {
-  "reviewedAt": "2026-12-10T12:09:17+00:00",
+  "reviewedAt": "2026-12-12T12:08:52+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.253,
+          38.701
+        ]
+      },
+      "properties": {
+        "id": "incident:city-gilmore-death-investigation-20261211",
+        "title": "Death investigation · Walnut Park East",
+        "incidentAt": "2026-12-11T22:00:00-06:00",
+        "incidentDate": "2026-12-11",
+        "incidentTimeAccuracy": "approximate reported time",
+        "incidentKind": "death investigation",
+        "incidentTypes": [
+          "death investigation"
+        ],
+        "description": "Police reported that a man was found dead in the 5200 block of Gilmore Avenue at about 10 p.m. Friday. Homicide detectives were investigating; the report did not state a cause of death, so the fatality remains unclassified.",
+        "address": "5200 block of Gilmore Avenue, St. Louis, MO",
+        "source": "First Alert 4 · attributed police report",
+        "url": "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/",
+        "sourceCheckedAt": "2026-12-12T12:08:52+00:00",
+        "sourceId": "city-reviewed-news",
+        "jurisdiction": "city",
+        "locationAccuracy": "Approximate reported public block, rounded to about 100 m; not an exact scene.",
+        "deaths": 1,
+        "color": "#c52f73"
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -3676,7 +3708,7 @@
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-12-10T12:09:17+00:00",
-    "city-reviewed-news": "2026-12-09T12:10:52.127218+00:00"
+    "city-reviewed-news": "2026-12-12T12:08:52+00:00"
   },
   "sourceReviewDetails": {
     "county-chesterfield-bulletins": {
