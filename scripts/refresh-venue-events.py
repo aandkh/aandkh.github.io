@@ -23,7 +23,7 @@ def feature(key,title,start,url):
  'start':start.isoformat(),'expiresAt':end.isoformat(),'description':f'{venue} · Check the official listing for tickets, admission requirements and changes.',
  'address':f'{venue}, {address}','source':f'Official {venue} calendar','sourceUrl':source,'url':url,'sourceCheckedAt':NOW.isoformat(),'venueSource':key}}
 def extract(key,html):
- soup=BeautifulSoup(html,'html.parser');out=[]
+ soup=BeautifulSoup(html,'html.parser');out=[];retained_urls=set()
  if key=='helium':
   for tag in soup.select('script[type="application/ld+json"]'):
    for e in json.loads(tag.string).get('Events',[]):
@@ -32,7 +32,11 @@ def extract(key,html):
  else:
   for card in soup.select('.schedule'):
    title=card.select_one('h3').get_text(' ',strip=True)
-   for row in card.select('.performanceRow'):
+   rows=card.select('.performanceRow')
+   if not rows:
+    ticket=card.select_one('.btnTickets[href]')
+    if ticket:retained_urls.add(urljoin(SOURCES[key][0],ticket['href']))
+   for row in rows:
     raw=row.select_one('.performanceDate').get_text(' ',strip=True).split(', ',1)[-1].title()
     day=dt.datetime.strptime(raw,'%B %d').replace(year=NOW.astimezone(ZONE).year)
     if day.month<NOW.astimezone(ZONE).month:day=day.replace(year=day.year+1)
@@ -41,7 +45,7 @@ def extract(key,html):
     clock=dt.datetime.strptime(time[1],'%I:%M %p').time();start=dt.datetime.combine(day.date(),clock,ZONE)
     out.append(feature(key,title,start,row.select_one('.performanceTicketBtn')['href']))
  if not out:raise ValueError(f'{key}: no shows parsed; keep previous records')
- return out
+ return out,retained_urls
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--snapshot-dir');args=parser.parse_args()
  path=ROOT/'comedy-calendar.json';data=json.loads(path.read_text()) if path.exists() else {'features':[]}
@@ -49,7 +53,11 @@ if __name__=='__main__':
   try:
    raw=Path(args.snapshot_dir,f'{key}.html').read_bytes() if args.snapshot_dir else urlopen(Request(url,headers={'User-Agent':'Andymap calendar refresh'}),timeout=30).read()
    if raw[:2]==b'\x1f\x8b':raw=gzip.decompress(raw)
-   shows=extract(key,raw)
+   shows,retained_urls=extract(key,raw)
+   parsed_urls={f['properties']['url'] for f in shows}
+   retained=[f for f in data['features'] if f['properties'].get('venueSource')==key and f['properties'].get('url') in retained_urls and f['properties'].get('url') not in parsed_urls and dt.datetime.fromisoformat(f['properties']['expiresAt'].replace('Z','+00:00'))>NOW]
+   if retained:print(f'WARNING: {key}: retained {len(retained)} still-linked future show(s) whose current card omitted parseable time')
+   shows+=retained
    data['features']=[f for f in data['features'] if f['properties'].get('venueSource')!=key]+shows
    print(key,len(shows))
   except Exception as error:print(f'WARNING: {key}: {error}')

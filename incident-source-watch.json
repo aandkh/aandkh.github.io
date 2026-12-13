@@ -1824,26 +1824,45 @@
       "url": "https://www.firstalert4.com/2026/12/12/eureka-police-department-signs-agreement-help-ice-with-immigration-enforcement/"
     },
     "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/": {
-      "changedAt": "2026-12-12T12:06:26.356123+00:00",
+      "changedAt": "2026-12-13T12:04:34.624469+00:00",
       "discoveredAt": "2026-12-12T12:06:26.356123+00:00",
-      "publishedAt": "2026-12-12T12:00:03+00:00",
+      "publishedAt": "2026-12-12T15:49:12+00:00",
       "review": {
-        "checkedAt": "2026-12-12T12:09:34.342262+00:00",
+        "checkedAt": "2026-12-13T12:08:12.796548+00:00",
         "disposition": "mapped",
-        "note": "Verified the December 11 occurrence, approximate 10 p.m. time, public 5200 block location and one reported death; added incident:city-gilmore-death-investigation-20261211 with cause/fatality category left unknown.",
-        "revision": "1c23968bd7c8ed9c7a78ca479615c7266878030df0ef87af9b4997869bd875aa"
+        "note": "Reviewed the changed article: police now report the man was shot. Updated incident:city-gilmore-death-investigation-20261211 to a fatal shooting with one other-homicide fatality; preserved the reported December 11 occurrence, approximate 10 p.m. time and 5200 block location.",
+        "revision": "de35c44fc97e9d878b9f23803ed8888d78f7ddb4eff6be192c08e64abf61166a"
       },
-      "revision": "1c23968bd7c8ed9c7a78ca479615c7266878030df0ef87af9b4997869bd875aa",
+      "revision": "de35c44fc97e9d878b9f23803ed8888d78f7ddb4eff6be192c08e64abf61166a",
       "sources": [
         "firstalert-crime"
       ],
       "title": "Homicide detectives investigating after man found dead in North City",
       "url": "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/"
+    },
+    "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/": {
+      "changedAt": "2026-12-13T12:04:34.624469+00:00",
+      "discoveredAt": "2026-12-13T12:04:34.624469+00:00",
+      "publishedAt": "2026-12-13T04:44:22+00:00",
+      "review": {
+        "checkedAt": "2026-12-13T12:08:12.660304+00:00",
+        "disposition": "not-incident",
+        "note": "Reviewed the current article: it reports Eureka Police joining a DHS/ICE 287(g) partnership and community reaction, not a new dated crime or serious-crash incident.",
+        "revision": "40dbb168408f0eba41ec3e277b354c1ed78de7ad915e065c348f97fa93ef537f"
+      },
+      "revision": "40dbb168408f0eba41ec3e277b354c1ed78de7ad915e065c348f97fa93ef537f",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Eureka police partner with ICE, sparking concerns in the community",
+      "url": "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/",
+        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
         "https://www.firstalert4.com/2026/12/12/customers-pack-corner-17-support-family-chef-killed-nyc-subway-attack/",
         "https://www.firstalert4.com/2026/12/12/eureka-police-department-signs-agreement-help-ice-with-immigration-enforcement/",
         "https://www.firstalert4.com/2026/12/12/first-long-waits-now-closed-doors-st-louis-county-taxpayers-express-more-frustration/",
@@ -1861,19 +1880,18 @@
         "https://www.firstalert4.com/2026/12/10/riverviews-90-day-furlough-ends-questions-remain-citys-services-police-department/",
         "https://www.firstalert4.com/2026/12/10/judge-rules-riverview-violated-sunshine-law/",
         "https://www.firstalert4.com/2026/12/09/university-city-superintendent-named-missouris-2027-superintendent-year/",
-        "https://www.firstalert4.com/2026/12/09/ferguson-councilman-makes-obscene-gesture-leaves-meeting-after-failed-censure-motion/",
-        "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/",
-        "https://www.firstalert4.com/2026/12/09/st-louis-asian-americans-react-death-new-york-chef-beaten-subway/"
+        "https://www.firstalert4.com/2026/12/09/ferguson-councilman-makes-obscene-gesture-leaves-meeting-after-failed-censure-motion/"
       ],
-      "contentChangedAt": "2026-12-12T12:06:26.356123+00:00",
-      "etag": "W/\"11072-z91W7f1fs/L9dJsx5Am7TV/gFP0\"",
-      "lastModified": "Sat, 12 Dec 2026 12:06:31 GMT",
-      "latestPublishedAt": "2026-12-12T04:34:05+00:00",
-      "oldestPublishedAt": "2026-12-09T04:21:09+00:00",
+      "contentChangedAt": "2026-12-13T12:04:34.624469+00:00",
+      "etag": "W/\"11b7a-+RIoWzPE9E60nvprcWBh2gxpqMw\"",
+      "lastModified": "Sun, 13 Dec 2026 12:04:39 GMT",
+      "latestPublishedAt": "2026-12-13T04:44:22+00:00",
+      "oldestPublishedAt": "2026-12-09T20:14:08+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
         "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/",
         "https://www.firstalert4.com/2026/12/04/man-pleads-guilty-shooting-killing-coworker-2024/",
         "https://www.firstalert4.com/2026/12/11/man-sentenced-15-years-2021-deadly-shooting-dutchtown-neighborhood/",
@@ -1892,14 +1910,13 @@
         "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/",
         "https://www.firstalert4.com/2026/12/06/vehicle-crash-closes-i-170-southbound-sunday-morning/",
         "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
-        "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/",
-        "https://www.firstalert4.com/2026/12/04/ballwin-man-sentenced-55-years-murder-estranged-wife/"
+        "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/"
       ],
-      "contentChangedAt": "2026-12-12T12:06:26.356123+00:00",
-      "etag": "W/\"dcd3-vr9b5pSN0t2dY9CrM7QbtKnWndU\"",
-      "lastModified": "Sat, 12 Dec 2026 12:06:35 GMT",
-      "latestPublishedAt": "2026-12-12T12:00:03+00:00",
-      "oldestPublishedAt": "2026-12-04T22:09:22+00:00",
+      "contentChangedAt": "2026-12-13T12:04:34.624469+00:00",
+      "etag": "W/\"dfd0-g1MVeyvIRg9Bc9NGcMusmWwGF+o\"",
+      "lastModified": "Sun, 13 Dec 2026 12:00:01 GMT",
+      "latestPublishedAt": "2026-12-13T03:58:12+00:00",
+      "oldestPublishedAt": "2026-12-06T11:21:15+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

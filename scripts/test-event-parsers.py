@@ -4,7 +4,7 @@ ROOT=Path(__file__).resolve().parent
 
 def module(name):
  spec=importlib.util.spec_from_file_location(name,ROOT/('refresh-'+name+'.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
-movies=module('movies');sports=module('sports')
+movies=module('movies');sports=module('sports');venues=module('venue-events')
 class EventParsers(unittest.TestCase):
  def test_retired_theater_is_not_a_source_or_fallback(self):
   self.assertNotIn('galleria-6-cinemas',movies.THEATERS)
@@ -33,4 +33,12 @@ class EventParsers(unittest.TestCase):
   event={'title':'OMNIMAX: Film','start':'2026-11-16T19:00:00-06:00','permalink':'https://example.org/film','details':'RATING: G RUNTIME: Approx. 45 minutes.','rset':json.dumps([{'type':'EXDATE','EXDATE':{'date':'2026-11-16T00:00:00'}}])}
   self.assertEqual(movies.parse_slsc('eventSources: '+json.dumps([[event]])),[])
   event['rset']='[]';p=movies.parse_slsc('eventSources: '+json.dumps([[event]]))[0]['properties'];self.assertEqual(p['runtimeMinutes'],45);self.assertEqual(p['contentRating'],'G')
+ def test_funnybone_retains_still_linked_card_when_time_temporarily_missing(self):
+  html='''
+  <div class="schedule"><h3>Parsed Show</h3><div class="performanceRow"><span class="performanceDate">TUESDAY, DECEMBER 15</span><span class="performanceTime">Show: 7:30 PM</span><a class="performanceTicketBtn" href="https://tickets.example/parsed"></a></div></div>
+  <div class="schedule"><h3>Still Linked Show</h3><h5>Sun, Dec 13</h5><a class="btnTickets" href="https://tickets.example/retained"></a></div>
+  '''
+  rows,retained=venues.extract('funny',html)
+  self.assertEqual(len(rows),1)
+  self.assertEqual(retained,{'https://tickets.example/retained'})
 if __name__=='__main__':unittest.main()
