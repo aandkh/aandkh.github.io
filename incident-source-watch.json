@@ -1824,20 +1824,20 @@
       "url": "https://www.firstalert4.com/2026/12/12/eureka-police-department-signs-agreement-help-ice-with-immigration-enforcement/"
     },
     "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/": {
-      "changedAt": "2026-12-13T12:04:34.624469+00:00",
+      "changedAt": "2026-12-14T12:04:22.497390+00:00",
       "discoveredAt": "2026-12-12T12:06:26.356123+00:00",
-      "publishedAt": "2026-12-12T15:49:12+00:00",
+      "publishedAt": "2026-12-13T16:24:37+00:00",
       "review": {
-        "checkedAt": "2026-12-13T12:08:12.796548+00:00",
+        "checkedAt": "2026-12-14T12:08:33+00:00",
         "disposition": "mapped",
-        "note": "Reviewed the changed article: police now report the man was shot. Updated incident:city-gilmore-death-investigation-20261211 to a fatal shooting with one other-homicide fatality; preserved the reported December 11 occurrence, approximate 10 p.m. time and 5200 block location.",
-        "revision": "de35c44fc97e9d878b9f23803ed8888d78f7ddb4eff6be192c08e64abf61166a"
+        "note": "Reviewed the changed article: police now identify the victim as a 17-year-old boy. Updated incident:city-gilmore-death-investigation-20261211 with the reported age; preserved the fatal-shooting classification, December 11 occurrence, approximate 10 p.m. time and 5200 block location.",
+        "revision": "f2501a0a8af0a0b1ef9f2faf75c596c414b6ac83d2d811898ba9c83a418e7fe5"
       },
-      "revision": "de35c44fc97e9d878b9f23803ed8888d78f7ddb4eff6be192c08e64abf61166a",
+      "revision": "f2501a0a8af0a0b1ef9f2faf75c596c414b6ac83d2d811898ba9c83a418e7fe5",
       "sources": [
         "firstalert-crime"
       ],
-      "title": "Homicide detectives investigating after man found dead in North City",
+      "title": "Homicide detectives investigating after 17-year-old boy found fatally shot in North City",
       "url": "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/"
     },
     "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/": {
@@ -1861,6 +1861,7 @@
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/14/bennett-project-holiday-shop-supports-families-facing-pediatric-cancer/",
         "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/",
         "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
         "https://www.firstalert4.com/2026/12/12/customers-pack-corner-17-support-family-chef-killed-nyc-subway-attack/",
@@ -1879,20 +1880,19 @@
         "https://www.firstalert4.com/2026/12/10/jams-vault-opens-saturday-chesterfield/",
         "https://www.firstalert4.com/2026/12/10/riverviews-90-day-furlough-ends-questions-remain-citys-services-police-department/",
         "https://www.firstalert4.com/2026/12/10/judge-rules-riverview-violated-sunshine-law/",
-        "https://www.firstalert4.com/2026/12/09/university-city-superintendent-named-missouris-2027-superintendent-year/",
-        "https://www.firstalert4.com/2026/12/09/ferguson-councilman-makes-obscene-gesture-leaves-meeting-after-failed-censure-motion/"
+        "https://www.firstalert4.com/2026/12/09/university-city-superintendent-named-missouris-2027-superintendent-year/"
       ],
-      "contentChangedAt": "2026-12-13T12:04:34.624469+00:00",
-      "etag": "W/\"11b7a-+RIoWzPE9E60nvprcWBh2gxpqMw\"",
-      "lastModified": "Sun, 13 Dec 2026 12:04:39 GMT",
-      "latestPublishedAt": "2026-12-13T04:44:22+00:00",
-      "oldestPublishedAt": "2026-12-09T20:14:08+00:00",
+      "contentChangedAt": "2026-12-14T12:04:22.497390+00:00",
+      "etag": "W/\"11825-vxlF8YEjWw81GMC6G1Wb6PscHWA\"",
+      "lastModified": "Mon, 14 Dec 2026 12:04:26 GMT",
+      "latestPublishedAt": "2026-12-14T04:29:58+00:00",
+      "oldestPublishedAt": "2026-12-09T23:53:13+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
-        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
         "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/",
+        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
         "https://www.firstalert4.com/2026/12/04/man-pleads-guilty-shooting-killing-coworker-2024/",
         "https://www.firstalert4.com/2026/12/11/man-sentenced-15-years-2021-deadly-shooting-dutchtown-neighborhood/",
         "https://www.firstalert4.com/2026/12/11/velda-village-hills-man-sentenced-more-than-7-years-drug-trafficking-police-chase/",
@@ -1912,10 +1912,10 @@
         "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
         "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/"
       ],
-      "contentChangedAt": "2026-12-13T12:04:34.624469+00:00",
-      "etag": "W/\"dfd0-g1MVeyvIRg9Bc9NGcMusmWwGF+o\"",
-      "lastModified": "Sun, 13 Dec 2026 12:00:01 GMT",
-      "latestPublishedAt": "2026-12-13T03:58:12+00:00",
+      "contentChangedAt": "2026-12-14T12:04:22.497390+00:00",
+      "etag": "W/\"e0f0-i3Bs09YxnTGKjXA+vqr0fZ3WpL8\"",
+      "lastModified": "Mon, 14 Dec 2026 12:04:31 GMT",
+      "latestPublishedAt": "2026-12-13T16:24:37+00:00",
       "oldestPublishedAt": "2026-12-06T11:21:15+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
