@@ -1856,11 +1856,64 @@
       ],
       "title": "Eureka police partner with ICE, sparking concerns in the community",
       "url": "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/"
+    },
+    "https://www.firstalert4.com/2026/12/14/5-members-st-louis-gang-indicted-crimes-related-7-murders/": {
+      "changedAt": "2026-12-15T11:57:45.749966+00:00",
+      "discoveredAt": "2026-12-15T11:57:45.749966+00:00",
+      "publishedAt": "2026-12-14T19:38:56+00:00",
+      "review": {
+        "checkedAt": "2026-12-15T12:00:51.890852+00:00",
+        "disposition": "historical-followup",
+        "note": "Reviewed the current report: it concerns federal indictments tied to seven previously reported 2020–2022 homicides, not a new occurrence or a correction to an existing maintained incident record; no historical backfill was performed.",
+        "revision": "f69fc871d2468cfdecc4969aecbf06f3fa5cb89bb5d386d0363b0cd468e92acb"
+      },
+      "revision": "f69fc871d2468cfdecc4969aecbf06f3fa5cb89bb5d386d0363b0cd468e92acb",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "5 members of St. Louis gang indicted for crimes related 7 murders",
+      "url": "https://www.firstalert4.com/2026/12/14/5-members-st-louis-gang-indicted-crimes-related-7-murders/"
+    },
+    "https://www.firstalert4.com/2026/12/14/police-august-assault-north-pointe-neighborhood-ruled-homicide/": {
+      "changedAt": "2026-12-15T11:57:45.749966+00:00",
+      "discoveredAt": "2026-12-15T11:57:45.749966+00:00",
+      "publishedAt": "2026-12-14T16:19:43+00:00",
+      "review": {
+        "checkedAt": "2026-12-15T12:00:52.026497+00:00",
+        "disposition": "mapped",
+        "note": "Reviewed the current report and added incident:city-goodfellow-assault-homicide-20260824 for the August 24 assault whose victim death was classified as a homicide on December 11; preserved the reported occurrence date, approximate 10:15 p.m. call time and 5900 block public location.",
+        "revision": "abaf4821140e9eaca2f20900008d6e5ff804d64c14f8eba7599a26e50df57b6f"
+      },
+      "revision": "abaf4821140e9eaca2f20900008d6e5ff804d64c14f8eba7599a26e50df57b6f",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Police: August assault in North Pointe neighborhood ruled as homicide",
+      "url": "https://www.firstalert4.com/2026/12/14/police-august-assault-north-pointe-neighborhood-ruled-homicide/"
+    },
+    "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/": {
+      "changedAt": "2026-12-15T11:57:45.749966+00:00",
+      "discoveredAt": "2026-12-15T11:57:45.749966+00:00",
+      "publishedAt": "2026-12-14T22:11:03+00:00",
+      "review": {
+        "checkedAt": "2026-12-15T12:00:51.743124+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed the current report: the December 9 fatal officer shooting occurred in O’Fallon, St. Charles County, outside the maintained St. Louis City and St. Louis County incident region; no regional incident record was added.",
+        "revision": "5b638828eeb22df15ace4d8949825b8d4647cdb0fe134f7fdb75162a30236f54"
+      },
+      "revision": "5b638828eeb22df15ace4d8949825b8d4647cdb0fe134f7fdb75162a30236f54",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Teen with knife shot, killed by O’Fallon, Mo., officer had called 911 on himself, police say",
+      "url": "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/15/wet-roads-could-turn-icy-overnight-temperatures-drop/",
+        "https://www.firstalert4.com/2026/12/14/st-louis-lambert-international-airport-names-new-director/",
         "https://www.firstalert4.com/2026/12/14/bennett-project-holiday-shop-supports-families-facing-pediatric-cancer/",
         "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/",
         "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
@@ -1878,19 +1931,21 @@
         "https://www.firstalert4.com/2026/12/11/webster-groves-secures-91m-roadway-safety-improvements/",
         "https://www.firstalert4.com/2026/12/10/giving-machines-return-west-county-mall-support-local-charities/",
         "https://www.firstalert4.com/2026/12/10/jams-vault-opens-saturday-chesterfield/",
-        "https://www.firstalert4.com/2026/12/10/riverviews-90-day-furlough-ends-questions-remain-citys-services-police-department/",
-        "https://www.firstalert4.com/2026/12/10/judge-rules-riverview-violated-sunshine-law/",
-        "https://www.firstalert4.com/2026/12/09/university-city-superintendent-named-missouris-2027-superintendent-year/"
+        "https://www.firstalert4.com/2026/12/10/riverviews-90-day-furlough-ends-questions-remain-citys-services-police-department/"
       ],
-      "contentChangedAt": "2026-12-14T12:04:22.497390+00:00",
-      "etag": "W/\"11825-vxlF8YEjWw81GMC6G1Wb6PscHWA\"",
-      "lastModified": "Mon, 14 Dec 2026 12:04:26 GMT",
-      "latestPublishedAt": "2026-12-14T04:29:58+00:00",
-      "oldestPublishedAt": "2026-12-09T23:53:13+00:00",
+      "contentChangedAt": "2026-12-15T11:57:45.749966+00:00",
+      "etag": "W/\"1208f-yZdOmZuJKsmZBz80iVx7DN22xpM\"",
+      "lastModified": "Tue, 15 Dec 2026 11:57:50 GMT",
+      "latestPublishedAt": "2026-12-15T04:30:56+00:00",
+      "oldestPublishedAt": "2026-12-10T22:07:21+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/",
+        "https://www.firstalert4.com/2026/12/14/sheriffs-office-warns-scammers-impersonating-law-enforcement/",
+        "https://www.firstalert4.com/2026/12/14/5-members-st-louis-gang-indicted-crimes-related-7-murders/",
+        "https://www.firstalert4.com/2026/12/14/police-august-assault-north-pointe-neighborhood-ruled-homicide/",
         "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/",
         "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
         "https://www.firstalert4.com/2026/12/04/man-pleads-guilty-shooting-killing-coworker-2024/",
@@ -1906,17 +1961,13 @@
         "https://www.firstalert4.com/2026/12/07/man-convicted-role-st-louis-musicians-murder/",
         "https://www.firstalert4.com/2026/12/07/boy-14-among-7-arrested-after-stolen-car-crashed-st-louis/",
         "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/",
-        "https://www.firstalert4.com/2026/12/07/judge-releases-homeless-man-accused-bringing-loaded-rifle-st-louis-college/",
-        "https://www.firstalert4.com/2026/12/07/friend-remembers-security-guard-killed-shooting-grove/",
-        "https://www.firstalert4.com/2026/12/06/vehicle-crash-closes-i-170-southbound-sunday-morning/",
-        "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
-        "https://www.firstalert4.com/2026/12/06/1-dead-3-injured-overnight-shooting-north-city/"
+        "https://www.firstalert4.com/2026/12/07/judge-releases-homeless-man-accused-bringing-loaded-rifle-st-louis-college/"
       ],
-      "contentChangedAt": "2026-12-14T12:04:22.497390+00:00",
-      "etag": "W/\"e0f0-i3Bs09YxnTGKjXA+vqr0fZ3WpL8\"",
-      "lastModified": "Mon, 14 Dec 2026 12:04:31 GMT",
-      "latestPublishedAt": "2026-12-13T16:24:37+00:00",
-      "oldestPublishedAt": "2026-12-06T11:21:15+00:00",
+      "contentChangedAt": "2026-12-15T11:57:45.749966+00:00",
+      "etag": "W/\"e5fd-nFbzkxm68TlCa5eQqps/vjRm+Wc\"",
+      "lastModified": "Tue, 15 Dec 2026 11:57:53 GMT",
+      "latestPublishedAt": "2026-12-14T22:11:03+00:00",
+      "oldestPublishedAt": "2026-12-07T17:00:18+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

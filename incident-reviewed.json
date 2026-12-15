@@ -1,6 +1,49 @@
 {
-  "reviewedAt": "2026-12-14T12:08:33+00:00",
+  "reviewedAt": "2026-12-15T12:06:26+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.254,
+          38.715
+        ]
+      },
+      "properties": {
+        "id": "incident:city-goodfellow-assault-homicide-20260824",
+        "title": "Fatal assault · North Pointe",
+        "incidentAt": "2026-08-24T22:15:00-05:00",
+        "incidentDate": "2026-08-24",
+        "incidentTimeAccuracy": "approximate reported call time",
+        "incidentKind": "homicide",
+        "incidentTypes": [
+          "assault",
+          "homicide"
+        ],
+        "description": "Police reported that a 59-year-old man lost consciousness during an assault in the 5900 block of Goodfellow Boulevard at about 10:15 p.m. August 24 and later died at a hospital. On December 11, the medical examiner ruled that a heart attack brought on by the assault caused his death and classified the death as a homicide. Police continued searching for the reported 28-year-old suspect.",
+        "address": "5900 block of Goodfellow Boulevard, St. Louis, MO",
+        "source": "First Alert 4 · attributed police and medical-examiner report",
+        "url": "https://www.firstalert4.com/2026/12/14/police-august-assault-north-pointe-neighborhood-ruled-homicide/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/14/police-august-assault-north-pointe-neighborhood-ruled-homicide/",
+        "sourceCheckedAt": "2026-12-15T12:00:06+00:00",
+        "sourceId": "city-reviewed-news",
+        "jurisdiction": "city",
+        "locationAccuracy": "Approximate reported public block, rounded to about 100 m; not an exact scene.",
+        "deaths": 1,
+        "severity": "fatal",
+        "fatalityEvidence": [
+          {
+            "category": "other-homicide",
+            "deaths": 1,
+            "sourceUrl": "https://www.firstalert4.com/2026/12/14/police-august-assault-north-pointe-neighborhood-ruled-homicide/",
+            "summary": "First Alert 4, citing St. Louis police and the medical examiner, reported that the victim died after the August 24 assault and that the death was classified as a homicide.",
+            "checkedAt": "2026-12-15T12:00:06+00:00"
+          }
+        ],
+        "color": "#c52f73"
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -3711,18 +3754,197 @@
         "locationAccuracy": "Approximate reported public intersection, rounded to about 100 m; not an exact stop position.",
         "color": "#c52f73"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.538, 38.616]},
+      "properties": {
+        "id": "incident:county-chesterfield:26-5366",
+        "title": "Drug-possession report · Wildwood Plaza",
+        "incidentAt": "2026-12-09T14:59:00-06:00",
+        "incidentDate": "2026-12-09",
+        "incidentTimeAccuracy": "reported local time",
+        "incidentKind": "drugs",
+        "incidentTypes": ["drugs"],
+        "description": "Chesterfield police reported finding marijuana and drug paraphernalia while investigating suspicious activity at Wildwood Plaza on December 9. Preliminary police report; not a finding of guilt.",
+        "address": "Wildwood Plaza area, Clayton Road, Chesterfield, MO",
+        "reportNumber": "26-5366",
+        "reportingAgency": "CHESTERFIELD",
+        "sourceId": "county-chesterfield-bulletins",
+        "source": "Chesterfield Police Department · daily crime bulletin",
+        "url": "https://content.civicplus.com/api/assets/mo-chesterfield/90bc7e8f-74dc-4900-a11b-884775d3bef8?cache=1800",
+        "sourceUrl": "https://content.civicplus.com/api/assets/mo-chesterfield/90bc7e8f-74dc-4900-a11b-884775d3bef8?cache=1800",
+        "sourceCheckedAt": "2026-12-15T12:06:26+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public shopping-center marker, rounded to about 100 m; not an exact interior position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=14830+Clayton+Road%2C+Chesterfield%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
+        "color": "#c52f73"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.558, 38.653]},
+      "properties": {
+        "id": "incident:county-chesterfield:26-5371",
+        "title": "Impaired-driving report · I-64 at Clarkson",
+        "incidentAt": "2026-12-09T21:36:00-06:00",
+        "incidentDate": "2026-12-09",
+        "incidentTimeAccuracy": "reported local time",
+        "incidentKind": "impaired driving",
+        "incidentTypes": ["impaired driving"],
+        "description": "Chesterfield police reported finding an intoxicated driver during a speeding stop on eastbound I-64 at Clarkson Road on December 9. Preliminary police report; not a finding of guilt. The bulletin did not report injuries.",
+        "address": "Eastbound I-64 at Clarkson Road, Chesterfield, MO",
+        "reportNumber": "26-5371",
+        "reportingAgency": "CHESTERFIELD",
+        "sourceId": "county-chesterfield-bulletins",
+        "source": "Chesterfield Police Department · daily crime bulletin",
+        "url": "https://content.civicplus.com/api/assets/mo-chesterfield/90bc7e8f-74dc-4900-a11b-884775d3bef8?cache=1800",
+        "sourceUrl": "https://content.civicplus.com/api/assets/mo-chesterfield/90bc7e8f-74dc-4900-a11b-884775d3bef8?cache=1800",
+        "sourceCheckedAt": "2026-12-15T12:06:26+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public interchange, rounded to about 100 m; not an exact stop position.",
+        "color": "#c52f73"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.55, 38.659]},
+      "properties": {
+        "id": "incident:county-chesterfield:26-5354",
+        "title": "Impaired-driving report · Olive and Wellesley Place",
+        "incidentAt": "2026-12-09T01:38:00-06:00",
+        "incidentDate": "2026-12-09",
+        "incidentTimeAccuracy": "reported window start",
+        "incidentKind": "impaired driving",
+        "incidentTypes": ["impaired driving"],
+        "description": "Chesterfield police reported finding an intoxicated driver during a lane-maintenance stop at Olive Boulevard and Wellesley Place Drive during a window beginning early December 9. Preliminary police report; not a finding of guilt. The bulletin did not report injuries.",
+        "address": "Olive Boulevard at Wellesley Place Drive, Chesterfield, MO",
+        "reportNumber": "26-5354",
+        "reportingAgency": "CHESTERFIELD",
+        "sourceId": "county-chesterfield-bulletins",
+        "source": "Chesterfield Police Department · daily crime bulletin",
+        "url": "https://content.civicplus.com/api/assets/mo-chesterfield/90bc7e8f-74dc-4900-a11b-884775d3bef8?cache=1800",
+        "sourceUrl": "https://content.civicplus.com/api/assets/mo-chesterfield/90bc7e8f-74dc-4900-a11b-884775d3bef8?cache=1800",
+        "sourceCheckedAt": "2026-12-15T12:06:26+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public intersection, rounded to about 100 m; not an exact stop position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Olive+Boulevard+and+Wellesley+Place+Drive%2C+Chesterfield%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
+        "color": "#c52f73"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.662, 38.678]},
+      "properties": {
+        "id": "incident:county-chesterfield:26-5433",
+        "title": "Aggravated-assault report · St. Louis Premium Outlets",
+        "incidentAt": "2026-12-13T17:11:00-06:00",
+        "incidentDate": "2026-12-13",
+        "incidentTimeAccuracy": "reported local time",
+        "incidentKind": "assault",
+        "incidentTypes": ["assault"],
+        "description": "Chesterfield police reported that unknown subjects assaulted a group of shoppers at St. Louis Premium Outlets on December 13. Preliminary police report; not a finding of guilt. Injury and death counts were not supplied.",
+        "address": "St. Louis Premium Outlets area, Outlet Boulevard, Chesterfield, MO",
+        "reportNumber": "26-5433",
+        "reportingAgency": "CHESTERFIELD",
+        "sourceId": "county-chesterfield-bulletins",
+        "source": "Chesterfield Police Department · daily crime bulletin",
+        "url": "https://content.civicplus.com/api/assets/mo-chesterfield/89f675b1-d3f1-4603-9ff4-e94cf8f33b6e?cache=1800",
+        "sourceUrl": "https://content.civicplus.com/api/assets/mo-chesterfield/89f675b1-d3f1-4603-9ff4-e94cf8f33b6e?cache=1800",
+        "sourceCheckedAt": "2026-12-15T12:06:26+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public shopping-center marker, rounded to about 100 m; not an exact interior position.",
+        "color": "#c52f73"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.53, 38.647]},
+      "properties": {
+        "id": "incident:county-chesterfield:26-5425",
+        "title": "Impaired-driving report · I-64 at Timberlake Manor",
+        "incidentAt": "2026-12-12T23:45:00-06:00",
+        "incidentDate": "2026-12-12",
+        "incidentTimeAccuracy": "reported local time",
+        "incidentKind": "impaired driving",
+        "incidentTypes": ["impaired driving"],
+        "description": "Chesterfield police reported finding an intoxicated driver during a speeding stop on eastbound I-64 at Timberlake Manor Parkway on December 12. Preliminary police report; not a finding of guilt. The bulletin did not report injuries.",
+        "address": "Eastbound I-64 at Timberlake Manor Parkway, Chesterfield, MO",
+        "reportNumber": "26-5425",
+        "reportingAgency": "CHESTERFIELD",
+        "sourceId": "county-chesterfield-bulletins",
+        "source": "Chesterfield Police Department · daily crime bulletin",
+        "url": "https://content.civicplus.com/api/assets/mo-chesterfield/89f675b1-d3f1-4603-9ff4-e94cf8f33b6e?cache=1800",
+        "sourceUrl": "https://content.civicplus.com/api/assets/mo-chesterfield/89f675b1-d3f1-4603-9ff4-e94cf8f33b6e?cache=1800",
+        "sourceCheckedAt": "2026-12-15T12:06:26+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public interchange, rounded to about 100 m; not an exact stop position.",
+        "color": "#c52f73"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.529, 38.648]},
+      "properties": {
+        "id": "incident:county-chesterfield:26-5409",
+        "title": "Theft report · Timberlake Corporate Center",
+        "incidentAt": "2026-12-09T09:15:00-06:00",
+        "incidentDate": "2026-12-09",
+        "incidentTimeAccuracy": "reported window start",
+        "incidentKind": "theft",
+        "incidentTypes": ["theft"],
+        "description": "Chesterfield police reported cash stolen from a bag at Timberlake Corporate Center during a window beginning December 9. Preliminary police report; not a finding of guilt.",
+        "address": "Timberlake Corporate Center, Timberlake Manor Parkway, Chesterfield, MO",
+        "reportNumber": "26-5409",
+        "reportingAgency": "CHESTERFIELD",
+        "sourceId": "county-chesterfield-bulletins",
+        "source": "Chesterfield Police Department · daily crime bulletin",
+        "url": "https://content.civicplus.com/api/assets/mo-chesterfield/89f675b1-d3f1-4603-9ff4-e94cf8f33b6e?cache=1800",
+        "sourceUrl": "https://content.civicplus.com/api/assets/mo-chesterfield/89f675b1-d3f1-4603-9ff4-e94cf8f33b6e?cache=1800",
+        "sourceCheckedAt": "2026-12-15T12:06:26+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public office-center marker, rounded to about 100 m; not an exact interior position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1390+Timberlake+Manor+Parkway%2C+Chesterfield%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
+        "color": "#c52f73"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.601, 38.666]},
+      "properties": {
+        "id": "incident:county-chesterfield:26-5393",
+        "title": "Shoplifting report · THF Boulevard",
+        "incidentAt": "2026-09-16T17:42:00-05:00",
+        "incidentDate": "2026-09-16",
+        "incidentTimeAccuracy": "reported window start",
+        "incidentKind": "theft",
+        "incidentTypes": ["theft"],
+        "description": "Chesterfield police reported that tools were stolen from the Lowe's on THF Boulevard and later sold online during a reported window beginning September 16. Preliminary police report; not a finding of guilt.",
+        "address": "Lowe's, THF Boulevard, Chesterfield, MO",
+        "reportNumber": "26-5393",
+        "reportingAgency": "CHESTERFIELD",
+        "sourceId": "county-chesterfield-bulletins",
+        "source": "Chesterfield Police Department · daily crime bulletin",
+        "url": "https://content.civicplus.com/api/assets/mo-chesterfield/89f675b1-d3f1-4603-9ff4-e94cf8f33b6e?cache=1800",
+        "sourceUrl": "https://content.civicplus.com/api/assets/mo-chesterfield/89f675b1-d3f1-4603-9ff4-e94cf8f33b6e?cache=1800",
+        "sourceCheckedAt": "2026-12-15T12:06:26+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public store marker, rounded to about 100 m; not an exact interior position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=290+THF+Boulevard%2C+Chesterfield%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
+        "color": "#c52f73"
+      }
     }
   ],
   "sourceReviews": {
     "county-reviewed-news": "2026-12-07T12:02:06.621957+00:00",
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
-    "county-chesterfield-bulletins": "2026-12-10T12:09:17+00:00",
-    "city-reviewed-news": "2026-12-12T12:08:52+00:00"
+    "county-chesterfield-bulletins": "2026-12-15T12:06:26+00:00",
+    "city-reviewed-news": "2026-12-15T12:00:06+00:00"
   },
   "sourceReviewDetails": {
     "county-chesterfield-bulletins": {
-      "latestBulletinPublished": "2026-12-09",
+      "latestBulletinPublished": "2026-12-14",
       "coverage": "Selected official Chesterfield daily bulletins supplement the weekly County feed. Reviewed reports with defensible public-area locations are mapped; private residential positions and juvenile cases are not. This is not complete municipal coverage.",
       "sourceMethod": "AI review of official linked PDFs; not an unattended PDF feed."
     }
