@@ -3933,10 +3933,37 @@
         "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=290+THF+Boulevard%2C+Chesterfield%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
         "color": "#c52f73"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.421, 38.787]},
+      "properties": {
+        "id": "incident:county-bridgeton-mo370-officer-injury-crash-20261214",
+        "title": "Injury crash · Missouri 370",
+        "incidentAt": "2026-12-14T22:25:00-06:00",
+        "incidentDate": "2026-12-14",
+        "incidentTimeAccuracy": "reported local time",
+        "incidentKind": "crash",
+        "incidentTypes": ["crash"],
+        "description": "Bridgeton police and the Missouri State Highway Patrol reported that a Cadillac lost control on ice and struck a marked police vehicle stopped with emergency lights while an officer investigated an earlier crash. The impact pushed the police vehicle into the officer. Police reported a dislocated shoulder, scrapes and bruises for the officer; MSHP reported moderate injuries for the Cadillac driver and the driver from the earlier crash.",
+        "address": "Eastbound Missouri 370 west of St. Louis Mills Boulevard, Bridgeton, MO",
+        "reportingAgency": "BRIDGETON / MSHP",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 · Bridgeton Police and MSHP reporting",
+        "url": "https://www.firstalert4.com/2026/12/15/bridgeton-police-officer-injured-by-sliding-car-while-investigating-previous-crash/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/15/bridgeton-police-officer-injured-by-sliding-car-while-investigating-previous-crash/",
+        "sourceCheckedAt": "2026-12-16T12:04:28+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public roadway marker, rounded to about 100 m; not an exact crash position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=MO-370+and+St+Louis+Mills+Boulevard%2C+Bridgeton%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
+        "color": "#ed5900",
+        "injuries": 3,
+        "severity": "serious"
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-12-07T12:02:06.621957+00:00",
+    "county-reviewed-news": "2026-12-16T12:04:28+00:00",
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-12-15T12:06:26+00:00",

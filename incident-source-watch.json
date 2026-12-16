@@ -1907,11 +1907,66 @@
       ],
       "title": "Teen with knife shot, killed by O’Fallon, Mo., officer had called 911 on himself, police say",
       "url": "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/"
+    },
+    "https://www.firstalert4.com/2026/12/15/bridgeton-police-officer-injured-by-sliding-car-while-investigating-previous-crash/": {
+      "changedAt": "2026-12-16T12:01:52.532832+00:00",
+      "discoveredAt": "2026-12-16T12:01:52.532832+00:00",
+      "publishedAt": "2026-12-15T17:50:06+00:00",
+      "review": {
+        "checkedAt": "2026-12-16T12:05:17.213297+00:00",
+        "disposition": "mapped",
+        "note": "Mapped as incident:county-bridgeton-mo370-officer-injury-crash-20261214 after review of Bridgeton Police/MSHP-reported injuries.",
+        "revision": "307d47b187423f5538f21eafd1aaf2709712166b32d0003d9eb0bd1624120a07"
+      },
+      "revision": "307d47b187423f5538f21eafd1aaf2709712166b32d0003d9eb0bd1624120a07",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Bridgeton Police Officer injured by sliding car while investigating previous crash",
+      "url": "https://www.firstalert4.com/2026/12/15/bridgeton-police-officer-injured-by-sliding-car-while-investigating-previous-crash/"
+    },
+    "https://www.firstalert4.com/2026/12/15/crash-closes-northbound-i-170-near-airport-road/": {
+      "changedAt": "2026-12-16T12:01:52.532832+00:00",
+      "discoveredAt": "2026-12-16T12:01:52.532832+00:00",
+      "publishedAt": "2026-12-15T13:19:04+00:00",
+      "review": {
+        "checkedAt": "2026-12-16T12:05:17.383141+00:00",
+        "disposition": "not-incident",
+        "note": "Temporary closure-only traffic report; no injury or death outcome was published, so it remains in live traffic rather than the serious-crash archive.",
+        "revision": "caa08fc1cc21b0d8c0c2c89a2a0c626e157a197c55ebfccf600f3064f8274f54"
+      },
+      "revision": "caa08fc1cc21b0d8c0c2c89a2a0c626e157a197c55ebfccf600f3064f8274f54",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Crash temporarily closes northbound I-170 near Airport Road",
+      "url": "https://www.firstalert4.com/2026/12/15/crash-closes-northbound-i-170-near-airport-road/"
+    },
+    "https://www.firstalert4.com/2026/12/15/police-man-stole-pickup-truck-with-snowplow-midtown-topgolf/": {
+      "changedAt": "2026-12-16T12:01:52.532832+00:00",
+      "discoveredAt": "2026-12-16T12:01:52.532832+00:00",
+      "publishedAt": "2026-12-15T13:24:38+00:00",
+      "review": {
+        "checkedAt": "2026-12-16T12:05:17.313204+00:00",
+        "disposition": "already-mapped",
+        "note": "Already represented by SLMPD case 26045615 at the same reported 12:45 a.m. time and 3200 block of Chouteau; news weekday differs by one day from the structured City incident date, so the City source date was preserved.",
+        "revision": "856c7c37568fc20101a038ee8fa0922606c25500f410c41c8d503b11d4f35c98"
+      },
+      "revision": "856c7c37568fc20101a038ee8fa0922606c25500f410c41c8d503b11d4f35c98",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Police: Man stole pickup truck with snowplow from Midtown Topgolf",
+      "url": "https://www.firstalert4.com/2026/12/15/police-man-stole-pickup-truck-with-snowplow-midtown-topgolf/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/16/whats-next-old-st-louis-mills-mall-cabelas-shuts-its-doors/",
+        "https://www.firstalert4.com/2026/12/16/market-olive-grows-u-city-starts-putting-tax-dollars-back-into-community/",
+        "https://www.firstalert4.com/2026/12/15/bridgeton-police-officer-injured-by-sliding-car-while-investigating-previous-crash/",
+        "https://www.firstalert4.com/2026/12/15/crash-closes-northbound-i-170-near-airport-road/",
         "https://www.firstalert4.com/2026/12/15/wet-roads-could-turn-icy-overnight-temperatures-drop/",
         "https://www.firstalert4.com/2026/12/14/st-louis-lambert-international-airport-names-new-director/",
         "https://www.firstalert4.com/2026/12/14/bennett-project-holiday-shop-supports-families-facing-pediatric-cancer/",
@@ -1927,21 +1982,18 @@
         "https://www.firstalert4.com/2026/12/11/vacant-webster-groves-church-could-become-affordable-senior-apartments/",
         "https://www.firstalert4.com/2026/12/11/west-county-center-sees-holiday-traffic-grow-shoppers-return-malls/",
         "https://www.firstalert4.com/2026/12/11/tax-deadline-approaches-stl-co-residents-wait-over-5-hours-county-emphasizes-online-payments/",
-        "https://www.firstalert4.com/2026/12/11/spotted-police-volunteer-vehicle-chesterfield-heres-what-know/",
-        "https://www.firstalert4.com/2026/12/11/webster-groves-secures-91m-roadway-safety-improvements/",
-        "https://www.firstalert4.com/2026/12/10/giving-machines-return-west-county-mall-support-local-charities/",
-        "https://www.firstalert4.com/2026/12/10/jams-vault-opens-saturday-chesterfield/",
-        "https://www.firstalert4.com/2026/12/10/riverviews-90-day-furlough-ends-questions-remain-citys-services-police-department/"
+        "https://www.firstalert4.com/2026/12/11/spotted-police-volunteer-vehicle-chesterfield-heres-what-know/"
       ],
-      "contentChangedAt": "2026-12-15T11:57:45.749966+00:00",
-      "etag": "W/\"1208f-yZdOmZuJKsmZBz80iVx7DN22xpM\"",
-      "lastModified": "Tue, 15 Dec 2026 11:57:50 GMT",
-      "latestPublishedAt": "2026-12-15T04:30:56+00:00",
-      "oldestPublishedAt": "2026-12-10T22:07:21+00:00",
+      "contentChangedAt": "2026-12-16T12:01:52.532832+00:00",
+      "etag": "W/\"112a5-t9On7U0HMEA452dGSUonyJmqmys\"",
+      "lastModified": "Wed, 16 Dec 2026 12:01:57 GMT",
+      "latestPublishedAt": "2026-12-16T00:41:49+00:00",
+      "oldestPublishedAt": "2026-12-11T00:23:19+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/15/police-man-stole-pickup-truck-with-snowplow-midtown-topgolf/",
         "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/",
         "https://www.firstalert4.com/2026/12/14/sheriffs-office-warns-scammers-impersonating-law-enforcement/",
         "https://www.firstalert4.com/2026/12/14/5-members-st-louis-gang-indicted-crimes-related-7-murders/",
@@ -1960,14 +2012,13 @@
         "https://www.firstalert4.com/2026/12/08/hillsboro-woman-says-bullet-hit-her-living-room-window-while-she-was-about-nap/",
         "https://www.firstalert4.com/2026/12/07/man-convicted-role-st-louis-musicians-murder/",
         "https://www.firstalert4.com/2026/12/07/boy-14-among-7-arrested-after-stolen-car-crashed-st-louis/",
-        "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/",
-        "https://www.firstalert4.com/2026/12/07/judge-releases-homeless-man-accused-bringing-loaded-rifle-st-louis-college/"
+        "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/"
       ],
-      "contentChangedAt": "2026-12-15T11:57:45.749966+00:00",
-      "etag": "W/\"e5fd-nFbzkxm68TlCa5eQqps/vjRm+Wc\"",
-      "lastModified": "Tue, 15 Dec 2026 11:57:53 GMT",
-      "latestPublishedAt": "2026-12-14T22:11:03+00:00",
-      "oldestPublishedAt": "2026-12-07T17:00:18+00:00",
+      "contentChangedAt": "2026-12-16T12:01:52.532832+00:00",
+      "etag": "W/\"e516-az8vTEEhwvtt7v/BdNyCmhHx+rY\"",
+      "lastModified": "Wed, 16 Dec 2026 12:02:01 GMT",
+      "latestPublishedAt": "2026-12-15T13:24:38+00:00",
+      "oldestPublishedAt": "2026-12-07T18:04:52+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
