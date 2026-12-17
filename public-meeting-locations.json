@@ -131,6 +131,17 @@
     "source": "US Census Geocoder",
     "sourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=41+S+Central+Ave%2C+Clayton%2C+MO+63105&benchmark=Public_AR_Current&format=json"
   },
+  "41 s. central ave., clayton mo 63105. 5ht floor- planning department library": {
+    "address": "41 S. Central Ave., Clayton MO 63105. 5ht Floor- Planning Department Library",
+    "coordinates": [
+      -90.33841639305,
+      38.649726624373
+    ],
+    "locationAccuracy": "Approximate published street address · Census address interpolation",
+    "matchedAddress": "41 S CENTRAL AVE, CLAYTON, MO, 63105",
+    "source": "US Census Geocoder",
+    "sourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=41+S.+Central+Ave.%2C+Clayton+MO+63105.+5ht+Floor-+Planning+Department+Library&benchmark=Public_AR_Current&format=json"
+  },
   "4220 duncan ave st. louis, mo 63110": {
     "address": "4220 Duncan Ave St. Louis, MO 63110",
     "coordinates": [

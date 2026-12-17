@@ -3960,10 +3960,64 @@
         "injuries": 3,
         "severity": "serious"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.242, 38.746]},
+      "properties": {
+        "id": "incident:county-moline-acres-cambria-shooting-20261216",
+        "title": "Shooting injures three · Cambria Drive",
+        "incidentAt": "2026-12-16T19:40:00-06:00",
+        "incidentDate": "2026-12-16",
+        "incidentTimeAccuracy": "reported local time",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting"],
+        "description": "Moline Acres police reported finding a vehicle with multiple bullet holes and three people who had been shot on Cambria Drive around 7:40 p.m. All three were taken to a hospital with injuries described as non-life-threatening. Other circumstances were not yet reported.",
+        "address": "Cambria Drive, Moline Acres, MO",
+        "reportingAgency": "MOLINE ACRES",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 · Moline Acres police reporting",
+        "url": "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
+        "sourceCheckedAt": "2026-12-17T12:03:24+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public street marker, rounded to about 100 m; no block or exact shooting position was published.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Cambria+Drive%2C+Moline+Acres%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
+        "color": "#c52f73",
+        "injuries": 3,
+        "severity": "non-life-threatening injuries"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.446, 38.645]},
+      "properties": {
+        "id": "incident:county-mercy-st-louis-assault-20261216",
+        "title": "Hospital assault injures three · Mercy St. Louis",
+        "incidentAt": "2026-12-16",
+        "incidentDate": "2026-12-16",
+        "incidentTimeAccuracy": "date-only",
+        "incidentKind": "assault",
+        "incidentTypes": ["assault"],
+        "description": "St. Louis County prosecutors alleged that a patient assaulted two doctors and an employee during a consultation at Mercy St. Louis. Prosecutors said one doctor suffered a fractured orbital bone; Mercy reported that three caregivers were injured. Charges are allegations and not findings of guilt.",
+        "address": "Mercy Hospital St. Louis, South New Ballas Road, Creve Coeur, MO",
+        "reportingAgency": "CREVE COEUR / ST. LOUIS COUNTY PROSECUTING ATTORNEY",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 · St. Louis County prosecutors and Mercy reporting",
+        "url": "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
+        "sourceCheckedAt": "2026-12-17T12:03:24+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public hospital marker, rounded to about 100 m; not an exact clinic-office position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=615+South+New+Ballas+Road%2C+Creve+Coeur%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
+        "color": "#c52f73",
+        "injuries": 3,
+        "severity": "injuries reported"
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-12-16T12:04:28+00:00",
+    "county-reviewed-news": "2026-12-17T12:03:24+00:00",
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-12-15T12:06:26+00:00",

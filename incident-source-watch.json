@@ -1958,11 +1958,118 @@
       ],
       "title": "Police: Man stole pickup truck with snowplow from Midtown Topgolf",
       "url": "https://www.firstalert4.com/2026/12/15/police-man-stole-pickup-truck-with-snowplow-midtown-topgolf/"
+    },
+    "https://www.firstalert4.com/2026/12/16/former-apartment-executive-pleads-guilty-federal-fraud-charges/": {
+      "changedAt": "2026-12-17T11:59:40.690601+00:00",
+      "discoveredAt": "2026-12-17T11:59:40.690601+00:00",
+      "publishedAt": "2026-12-16T21:34:52+00:00",
+      "review": {
+        "checkedAt": "2026-12-17T12:04:12.210410+00:00",
+        "disposition": "historical-followup",
+        "note": "Plea in a multi-year federal fraud case with no new local occurrence date or defensible incident point.",
+        "revision": "2809d8998b6899b804f8ba8c6084c872bebda59c162037afdac40b67cabbf648"
+      },
+      "revision": "2809d8998b6899b804f8ba8c6084c872bebda59c162037afdac40b67cabbf648",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Former apartment executive pleads guilty to federal fraud charges",
+      "url": "https://www.firstalert4.com/2026/12/16/former-apartment-executive-pleads-guilty-federal-fraud-charges/"
+    },
+    "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/": {
+      "changedAt": "2026-12-17T11:59:40.690601+00:00",
+      "discoveredAt": "2026-12-17T11:59:40.690601+00:00",
+      "publishedAt": "2026-12-16T22:42:55+00:00",
+      "review": {
+        "checkedAt": "2026-12-17T12:04:11.944562+00:00",
+        "disposition": "mapped",
+        "note": "Mapped as incident:county-mercy-st-louis-assault-20261216 with three explicitly reported caregiver injuries and an approximate public hospital marker.",
+        "revision": "098721a3a59fe44cf431b7aca156881fcc276b624ca8d0fd71c2a45d9b583bc7"
+      },
+      "revision": "098721a3a59fe44cf431b7aca156881fcc276b624ca8d0fd71c2a45d9b583bc7",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "Man accused of assaulting Mercy doctors, staff",
+      "url": "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/"
+    },
+    "https://www.firstalert4.com/2026/12/16/sentence-handed-down-man-st-louis-toddlers-death/": {
+      "changedAt": "2026-12-17T11:59:40.690601+00:00",
+      "discoveredAt": "2026-12-17T11:59:40.690601+00:00",
+      "publishedAt": "2026-12-16T22:15:41+00:00",
+      "review": {
+        "checkedAt": "2026-12-17T12:04:12.103974+00:00",
+        "disposition": "historical-followup",
+        "note": "Sentencing follow-up for an October 27, 2025 homicide; publication date is not a new incident date.",
+        "revision": "3eb442662d7203a53622a8964de73759a9830ee2bb85ebecd883e651228765a7"
+      },
+      "revision": "3eb442662d7203a53622a8964de73759a9830ee2bb85ebecd883e651228765a7",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Sentence handed down to man in St. Louis toddler’s death",
+      "url": "https://www.firstalert4.com/2026/12/16/sentence-handed-down-man-st-louis-toddlers-death/"
+    },
+    "https://www.firstalert4.com/2026/12/16/st-louis-county-man-convicted-killing-neighbors-puppy/": {
+      "changedAt": "2026-12-17T11:59:40.690601+00:00",
+      "discoveredAt": "2026-12-17T11:59:40.690601+00:00",
+      "publishedAt": "2026-12-16T22:54:19+00:00",
+      "review": {
+        "checkedAt": "2026-12-17T12:04:12.012773+00:00",
+        "disposition": "historical-followup",
+        "note": "Court outcome for a December 15, 2024 animal-abuse incident; not a new current incident.",
+        "revision": "723d12ae294002d2375693d808e10e38839dfdf1d7bd27953af2624fe1a0eab3"
+      },
+      "revision": "723d12ae294002d2375693d808e10e38839dfdf1d7bd27953af2624fe1a0eab3",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "St. Louis County man convicted of killing neighbor’s puppy",
+      "url": "https://www.firstalert4.com/2026/12/16/st-louis-county-man-convicted-killing-neighbors-puppy/"
+    },
+    "https://www.firstalert4.com/2026/12/16/watch-escaped-inmate-indiana-arrested-eureka-mo-walmart-parking-lot/": {
+      "changedAt": "2026-12-17T11:59:40.690601+00:00",
+      "discoveredAt": "2026-12-17T11:59:40.690601+00:00",
+      "publishedAt": "2026-12-16T20:40:43+00:00",
+      "review": {
+        "checkedAt": "2026-12-17T12:04:12.273871+00:00",
+        "disposition": "not-incident",
+        "note": "Out-of-state escape follow-up ending in a local arrest without incident; not a new local crime or serious-crash event.",
+        "revision": "18b550ce945b2854aefe901d297421f399da7e77c95346d37ea701218caf1cf4"
+      },
+      "revision": "18b550ce945b2854aefe901d297421f399da7e77c95346d37ea701218caf1cf4",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "WATCH: Escaped inmate from Indiana arrested in Eureka, Mo. Walmart parking lot",
+      "url": "https://www.firstalert4.com/2026/12/16/watch-escaped-inmate-indiana-arrested-eureka-mo-walmart-parking-lot/"
+    },
+    "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/": {
+      "changedAt": "2026-12-17T11:59:40.690601+00:00",
+      "discoveredAt": "2026-12-17T11:59:40.690601+00:00",
+      "publishedAt": "2026-12-17T03:11:21+00:00",
+      "review": {
+        "checkedAt": "2026-12-17T12:04:11.858981+00:00",
+        "disposition": "mapped",
+        "note": "Mapped as incident:county-moline-acres-cambria-shooting-20261216 with three explicitly reported non-life-threatening injuries and an approximate public street marker.",
+        "revision": "4c2bb2f947280f7acbefbe29d3bf9e7b4e145836c1d82cb373b9b81509f7314f"
+      },
+      "revision": "4c2bb2f947280f7acbefbe29d3bf9e7b4e145836c1d82cb373b9b81509f7314f",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "3 wounded in Moline Acres shooting",
+      "url": "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
+        "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
+        "https://www.firstalert4.com/2026/12/16/mid-america-adventure-retheme-dc-rides-rename-hurricane-harbor/",
         "https://www.firstalert4.com/2026/12/16/whats-next-old-st-louis-mills-mall-cabelas-shuts-its-doors/",
         "https://www.firstalert4.com/2026/12/16/market-olive-grows-u-city-starts-putting-tax-dollars-back-into-community/",
         "https://www.firstalert4.com/2026/12/15/bridgeton-police-officer-injured-by-sliding-car-while-investigating-previous-crash/",
@@ -1979,20 +2086,24 @@
         "https://www.firstalert4.com/2026/12/11/maryland-heights-unveils-plans-development-near-creve-coeur-lake/",
         "https://www.firstalert4.com/2026/12/11/sb-i-270-near-olive-shut-down-vehicle-fire/",
         "https://www.firstalert4.com/2026/12/11/velda-village-hills-man-sentenced-more-than-7-years-drug-trafficking-police-chase/",
-        "https://www.firstalert4.com/2026/12/11/vacant-webster-groves-church-could-become-affordable-senior-apartments/",
-        "https://www.firstalert4.com/2026/12/11/west-county-center-sees-holiday-traffic-grow-shoppers-return-malls/",
-        "https://www.firstalert4.com/2026/12/11/tax-deadline-approaches-stl-co-residents-wait-over-5-hours-county-emphasizes-online-payments/",
-        "https://www.firstalert4.com/2026/12/11/spotted-police-volunteer-vehicle-chesterfield-heres-what-know/"
+        "https://www.firstalert4.com/2026/12/11/vacant-webster-groves-church-could-become-affordable-senior-apartments/"
       ],
-      "contentChangedAt": "2026-12-16T12:01:52.532832+00:00",
-      "etag": "W/\"112a5-t9On7U0HMEA452dGSUonyJmqmys\"",
-      "lastModified": "Wed, 16 Dec 2026 12:01:57 GMT",
-      "latestPublishedAt": "2026-12-16T00:41:49+00:00",
-      "oldestPublishedAt": "2026-12-11T00:23:19+00:00",
+      "contentChangedAt": "2026-12-17T11:59:40.690601+00:00",
+      "etag": "W/\"10549-4Bx3LZTQ4cLgDvKNifzmCV8pRzk\"",
+      "lastModified": "Thu, 17 Dec 2026 11:59:45 GMT",
+      "latestPublishedAt": "2026-12-17T03:11:21+00:00",
+      "oldestPublishedAt": "2026-12-11T04:32:22+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
+        "https://www.firstalert4.com/2026/12/16/st-louis-county-man-convicted-killing-neighbors-puppy/",
+        "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
+        "https://www.firstalert4.com/2026/12/16/sentence-handed-down-man-st-louis-toddlers-death/",
+        "https://www.firstalert4.com/2026/12/16/st-louis-county-felon-sentenced-after-claiming-be-part-unauthorized-military/",
+        "https://www.firstalert4.com/2026/12/16/former-apartment-executive-pleads-guilty-federal-fraud-charges/",
+        "https://www.firstalert4.com/2026/12/16/watch-escaped-inmate-indiana-arrested-eureka-mo-walmart-parking-lot/",
         "https://www.firstalert4.com/2026/12/15/police-man-stole-pickup-truck-with-snowplow-midtown-topgolf/",
         "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/",
         "https://www.firstalert4.com/2026/12/14/sheriffs-office-warns-scammers-impersonating-law-enforcement/",
@@ -2005,20 +2116,13 @@
         "https://www.firstalert4.com/2026/12/11/velda-village-hills-man-sentenced-more-than-7-years-drug-trafficking-police-chase/",
         "https://www.firstalert4.com/2026/12/10/owner-metro-east-strip-mall-accused-planning-arson-collect-insurance-money/",
         "https://www.firstalert4.com/2026/12/09/convicted-felon-accused-killing-girlfriend-south-st-louis/",
-        "https://www.firstalert4.com/2026/12/09/man-faces-murder-charge-november-baden-neighborhood-shooting/",
-        "https://www.firstalert4.com/2026/12/09/teen-shot-after-altercation-north-st-louis-county-apartment-complex-police-say/",
-        "https://www.firstalert4.com/2026/12/09/family-teen-shot-killed-by-st-louis-city-detective-during-pursuit-file-wrongful-death-lawsuit/",
-        "https://www.firstalert4.com/2026/12/08/police-continue-look-suspect-armed-robbery-kingsway-west-neighborhood/",
-        "https://www.firstalert4.com/2026/12/08/hillsboro-woman-says-bullet-hit-her-living-room-window-while-she-was-about-nap/",
-        "https://www.firstalert4.com/2026/12/07/man-convicted-role-st-louis-musicians-murder/",
-        "https://www.firstalert4.com/2026/12/07/boy-14-among-7-arrested-after-stolen-car-crashed-st-louis/",
-        "https://www.firstalert4.com/2026/12/07/registered-sex-offender-charged-after-being-found-clayton-park-after-hours-police-say/"
+        "https://www.firstalert4.com/2026/12/09/man-faces-murder-charge-november-baden-neighborhood-shooting/"
       ],
-      "contentChangedAt": "2026-12-16T12:01:52.532832+00:00",
-      "etag": "W/\"e516-az8vTEEhwvtt7v/BdNyCmhHx+rY\"",
-      "lastModified": "Wed, 16 Dec 2026 12:02:01 GMT",
-      "latestPublishedAt": "2026-12-15T13:24:38+00:00",
-      "oldestPublishedAt": "2026-12-07T18:04:52+00:00",
+      "contentChangedAt": "2026-12-17T11:59:40.690601+00:00",
+      "etag": "W/\"c1fb-7D3Up8U+BhuvD9sL1MpPvFLLnt0\"",
+      "lastModified": "Thu, 17 Dec 2026 11:59:49 GMT",
+      "latestPublishedAt": "2026-12-17T03:11:21+00:00",
+      "oldestPublishedAt": "2026-12-09T21:29:45+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
