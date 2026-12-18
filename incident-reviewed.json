@@ -4014,6 +4014,31 @@
         "injuries": 3,
         "severity": "injuries reported"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.2, 38.632]},
+      "properties": {
+        "id": "incident:city-downtown-beauty-supply-armed-robbery-20261215",
+        "title": "Armed-robbery report · Washington Avenue",
+        "incidentAt": "2026-12-15T11:30:00-06:00",
+        "incidentDate": "2026-12-15",
+        "incidentTimeAccuracy": "reported local time",
+        "incidentKind": "robbery",
+        "incidentTypes": ["robbery", "weapons"],
+        "description": "St. Louis police reported that two men entered Nice Beauty Supply near Washington Avenue and North 14th Street. Police said one displayed a handgun and announced a robbery while the other acted as a lookout; the men left after taking a beanie. The report did not state that anyone was injured. Preliminary police report; not a finding of guilt.",
+        "address": "Washington Avenue at North 14th Street, St. Louis, MO",
+        "reportingAgency": "SLMPD",
+        "sourceId": "city-reviewed-news",
+        "source": "First Alert 4 · SLMPD reporting",
+        "url": "https://www.firstalert4.com/2026/12/17/police-seek-suspects-after-armed-robbery-downtown-st-louis-beauty-supply-store/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/17/police-seek-suspects-after-armed-robbery-downtown-st-louis-beauty-supply-store/",
+        "sourceCheckedAt": "2026-12-18T12:06:33+00:00",
+        "jurisdiction": "city",
+        "locationAccuracy": "Approximate reported public intersection, rounded to about 100 m; not an exact store-interior position.",
+        "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Washington+Avenue+and+North+14th+Street%2C+St.+Louis%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
+        "color": "#c52f73"
+      }
     }
   ],
   "sourceReviews": {
@@ -4021,7 +4046,7 @@
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-12-15T12:06:26+00:00",
-    "city-reviewed-news": "2026-12-15T12:00:06+00:00"
+    "city-reviewed-news": "2026-12-18T12:06:33+00:00"
   },
   "sourceReviewDetails": {
     "county-chesterfield-bulletins": {

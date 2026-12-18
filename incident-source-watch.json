@@ -2012,20 +2012,20 @@
       "url": "https://www.firstalert4.com/2026/12/16/sentence-handed-down-man-st-louis-toddlers-death/"
     },
     "https://www.firstalert4.com/2026/12/16/st-louis-county-man-convicted-killing-neighbors-puppy/": {
-      "changedAt": "2026-12-17T11:59:40.690601+00:00",
+      "changedAt": "2026-12-18T12:04:26.202632+00:00",
       "discoveredAt": "2026-12-17T11:59:40.690601+00:00",
-      "publishedAt": "2026-12-16T22:54:19+00:00",
+      "publishedAt": "2026-12-17T15:59:46+00:00",
       "review": {
-        "checkedAt": "2026-12-17T12:04:12.012773+00:00",
+        "checkedAt": "2026-12-18T12:07:26.342861+00:00",
         "disposition": "historical-followup",
-        "note": "Court outcome for a December 15, 2024 animal-abuse incident; not a new current incident.",
-        "revision": "723d12ae294002d2375693d808e10e38839dfdf1d7bd27953af2624fe1a0eab3"
+        "note": "Revised court follow-up for a December 15, 2024 animal-abuse case; the corrected article states the dog survived, and no fatality record is mapped.",
+        "revision": "2908465b558eef97f8d96054ed1be5417995ef9f14e0e9565202fbcccfc691f7"
       },
-      "revision": "723d12ae294002d2375693d808e10e38839dfdf1d7bd27953af2624fe1a0eab3",
+      "revision": "2908465b558eef97f8d96054ed1be5417995ef9f14e0e9565202fbcccfc691f7",
       "sources": [
         "firstalert-crime"
       ],
-      "title": "St. Louis County man convicted of killing neighbor’s puppy",
+      "title": "St. Louis County man convicted of shooting neighbor’s puppy",
       "url": "https://www.firstalert4.com/2026/12/16/st-louis-county-man-convicted-killing-neighbors-puppy/"
     },
     "https://www.firstalert4.com/2026/12/16/watch-escaped-inmate-indiana-arrested-eureka-mo-walmart-parking-lot/": {
@@ -2045,6 +2045,23 @@
       "title": "WATCH: Escaped inmate from Indiana arrested in Eureka, Mo. Walmart parking lot",
       "url": "https://www.firstalert4.com/2026/12/16/watch-escaped-inmate-indiana-arrested-eureka-mo-walmart-parking-lot/"
     },
+    "https://www.firstalert4.com/2026/12/17/2-inmates-charged-alleging-crimes-inside-federal-prison/": {
+      "changedAt": "2026-12-18T12:04:26.202632+00:00",
+      "discoveredAt": "2026-12-18T12:04:26.202632+00:00",
+      "publishedAt": "2026-12-17T17:52:19+00:00",
+      "review": {
+        "checkedAt": "2026-12-18T12:07:26.257943+00:00",
+        "disposition": "historical-followup",
+        "note": "Charges concern a July 30 incident at FCI Greenville outside the core region; not a new local incident.",
+        "revision": "8c4b86d1740f6fae20313ba518a29fd3562ee8163fe279c59d498db6059d470b"
+      },
+      "revision": "8c4b86d1740f6fae20313ba518a29fd3562ee8163fe279c59d498db6059d470b",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "2 inmates charged, alleging crimes inside federal prison",
+      "url": "https://www.firstalert4.com/2026/12/17/2-inmates-charged-alleging-crimes-inside-federal-prison/"
+    },
     "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/": {
       "changedAt": "2026-12-17T11:59:40.690601+00:00",
       "discoveredAt": "2026-12-17T11:59:40.690601+00:00",
@@ -2062,11 +2079,63 @@
       ],
       "title": "3 wounded in Moline Acres shooting",
       "url": "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/"
+    },
+    "https://www.firstalert4.com/2026/12/17/missouri-teacher-charged-with-possession-child-pornography/": {
+      "changedAt": "2026-12-18T12:04:26.202632+00:00",
+      "discoveredAt": "2026-12-18T12:04:26.202632+00:00",
+      "publishedAt": "2026-12-17T18:14:42+00:00",
+      "review": {
+        "checkedAt": "2026-12-18T12:07:26.179545+00:00",
+        "disposition": "outside-region",
+        "note": "Franklin County investigation centered on a private residence outside the City/County regional incident scope; no sensitive private-home marker created.",
+        "revision": "9cbf05793c3ca73c3bd8f590eda51c271337e0cc0e5acfaddce4399b386216c3"
+      },
+      "revision": "9cbf05793c3ca73c3bd8f590eda51c271337e0cc0e5acfaddce4399b386216c3",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Missouri teacher charged with possession of child pornography",
+      "url": "https://www.firstalert4.com/2026/12/17/missouri-teacher-charged-with-possession-child-pornography/"
+    },
+    "https://www.firstalert4.com/2026/12/17/police-seek-suspects-after-armed-robbery-downtown-st-louis-beauty-supply-store/": {
+      "changedAt": "2026-12-18T12:04:26.202632+00:00",
+      "discoveredAt": "2026-12-18T12:04:26.202632+00:00",
+      "publishedAt": "2026-12-17T18:25:27+00:00",
+      "review": {
+        "checkedAt": "2026-12-18T12:07:26.068041+00:00",
+        "disposition": "mapped",
+        "note": "Mapped as incident:city-downtown-beauty-supply-armed-robbery-20261215 using the reported incident time and approximate public intersection.",
+        "revision": "9654213bace93cd08c2d31f12b352bf50b747980726bb52ee2e26acdbe1ab8c5"
+      },
+      "revision": "9654213bace93cd08c2d31f12b352bf50b747980726bb52ee2e26acdbe1ab8c5",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Police seek suspects after armed robbery at downtown St. Louis beauty supply store",
+      "url": "https://www.firstalert4.com/2026/12/17/police-seek-suspects-after-armed-robbery-downtown-st-louis-beauty-supply-store/"
+    },
+    "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/": {
+      "changedAt": "2026-12-18T12:04:26.202632+00:00",
+      "discoveredAt": "2026-12-18T12:04:26.202632+00:00",
+      "publishedAt": "2026-12-18T00:00:38+00:00",
+      "review": {
+        "checkedAt": "2026-12-18T12:07:25.964366+00:00",
+        "disposition": "historical-followup",
+        "note": "Court-martial follow-up for a fatal 2025 wrong-way crash; publication date is not a new incident date.",
+        "revision": "05241632d3029be7b6d2dfa2e43c6360febb64acf4fb7a7363908422da94e2f9"
+      },
+      "revision": "05241632d3029be7b6d2dfa2e43c6360febb64acf4fb7a7363908422da94e2f9",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Military judge deliberating in airman’s deadly wrong-way crash case",
+      "url": "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/18/make-a-wish-surprises-local-8-year-old-with-disneyland-trip/",
         "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
         "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
         "https://www.firstalert4.com/2026/12/16/mid-america-adventure-retheme-dc-rides-rename-hurricane-harbor/",
@@ -2085,20 +2154,25 @@
         "https://www.firstalert4.com/2026/12/11/st-louis-area-superintendents-criticize-missouris-new-a-f-school-grading-system/",
         "https://www.firstalert4.com/2026/12/11/maryland-heights-unveils-plans-development-near-creve-coeur-lake/",
         "https://www.firstalert4.com/2026/12/11/sb-i-270-near-olive-shut-down-vehicle-fire/",
-        "https://www.firstalert4.com/2026/12/11/velda-village-hills-man-sentenced-more-than-7-years-drug-trafficking-police-chase/",
-        "https://www.firstalert4.com/2026/12/11/vacant-webster-groves-church-could-become-affordable-senior-apartments/"
+        "https://www.firstalert4.com/2026/12/11/velda-village-hills-man-sentenced-more-than-7-years-drug-trafficking-police-chase/"
       ],
-      "contentChangedAt": "2026-12-17T11:59:40.690601+00:00",
-      "etag": "W/\"10549-4Bx3LZTQ4cLgDvKNifzmCV8pRzk\"",
-      "lastModified": "Thu, 17 Dec 2026 11:59:45 GMT",
-      "latestPublishedAt": "2026-12-17T03:11:21+00:00",
-      "oldestPublishedAt": "2026-12-11T04:32:22+00:00",
+      "contentChangedAt": "2026-12-18T12:04:26.202632+00:00",
+      "etag": "W/\"fcf6-IU5aU9UTJ5ddUlQB5LdSto29NaY\"",
+      "lastModified": "Fri, 18 Dec 2026 12:04:30 GMT",
+      "latestPublishedAt": "2026-12-18T04:40:59+00:00",
+      "oldestPublishedAt": "2026-12-11T18:28:42+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
-        "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
+        "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/",
+        "https://www.firstalert4.com/2026/12/17/downtown-business-damaged-during-overnight-break-in/",
+        "https://www.firstalert4.com/2026/12/17/wood-river-man-accused-having-child-sexual-abuse-material/",
+        "https://www.firstalert4.com/2026/12/17/police-seek-suspects-after-armed-robbery-downtown-st-louis-beauty-supply-store/",
+        "https://www.firstalert4.com/2026/12/17/missouri-teacher-charged-with-possession-child-pornography/",
+        "https://www.firstalert4.com/2026/12/17/2-inmates-charged-alleging-crimes-inside-federal-prison/",
         "https://www.firstalert4.com/2026/12/16/st-louis-county-man-convicted-killing-neighbors-puppy/",
+        "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
         "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
         "https://www.firstalert4.com/2026/12/16/sentence-handed-down-man-st-louis-toddlers-death/",
         "https://www.firstalert4.com/2026/12/16/st-louis-county-felon-sentenced-after-claiming-be-part-unauthorized-military/",
@@ -2110,19 +2184,13 @@
         "https://www.firstalert4.com/2026/12/14/5-members-st-louis-gang-indicted-crimes-related-7-murders/",
         "https://www.firstalert4.com/2026/12/14/police-august-assault-north-pointe-neighborhood-ruled-homicide/",
         "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/",
-        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
-        "https://www.firstalert4.com/2026/12/04/man-pleads-guilty-shooting-killing-coworker-2024/",
-        "https://www.firstalert4.com/2026/12/11/man-sentenced-15-years-2021-deadly-shooting-dutchtown-neighborhood/",
-        "https://www.firstalert4.com/2026/12/11/velda-village-hills-man-sentenced-more-than-7-years-drug-trafficking-police-chase/",
-        "https://www.firstalert4.com/2026/12/10/owner-metro-east-strip-mall-accused-planning-arson-collect-insurance-money/",
-        "https://www.firstalert4.com/2026/12/09/convicted-felon-accused-killing-girlfriend-south-st-louis/",
-        "https://www.firstalert4.com/2026/12/09/man-faces-murder-charge-november-baden-neighborhood-shooting/"
+        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/"
       ],
-      "contentChangedAt": "2026-12-17T11:59:40.690601+00:00",
-      "etag": "W/\"c1fb-7D3Up8U+BhuvD9sL1MpPvFLLnt0\"",
-      "lastModified": "Thu, 17 Dec 2026 11:59:49 GMT",
-      "latestPublishedAt": "2026-12-17T03:11:21+00:00",
-      "oldestPublishedAt": "2026-12-09T21:29:45+00:00",
+      "contentChangedAt": "2026-12-18T12:04:26.202632+00:00",
+      "etag": "W/\"d70b-JA1zPHZS/1cimNN2faaxoC80OWY\"",
+      "lastModified": "Fri, 18 Dec 2026 12:04:35 GMT",
+      "latestPublishedAt": "2026-12-18T00:00:38+00:00",
+      "oldestPublishedAt": "2026-12-13T03:58:12+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
