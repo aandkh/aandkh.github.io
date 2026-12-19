@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-15T12:06:26+00:00",
+  "reviewedAt": "2026-12-19T12:05:03+00:00",
   "features": [
     {
       "type": "Feature",
@@ -4039,10 +4039,46 @@
         "locationSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Washington+Avenue+and+North+14th+Street%2C+St.+Louis%2C+Missouri&f=json&outFields=Addr_type%2CMatch_addr%2CLongLabel%2CScore&maxLocations=1",
         "color": "#c52f73"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.327, 38.749]},
+      "properties": {
+        "id": "incident:county-berkeley-airport-road-fatal-shooting-20260526",
+        "title": "Fatal shooting · Airport Road",
+        "incidentAt": "2026-05-26T07:30:00-05:00",
+        "incidentDate": "2026-05-26",
+        "incidentTimeAccuracy": "reported approximate local time",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting"],
+        "description": "Berkeley police and the Major Case Squad reported that 33-year-old Jamar Johnson was found fatally shot after officers responded to the 8300 block of Airport Road around 7:30 a.m. The St. Louis County Prosecuting Attorney's Office filed charges in December. Charges are allegations and not findings of guilt.",
+        "address": "8300 block of Airport Road, Berkeley, MO",
+        "reportingAgency": "BERKELEY / MAJOR CASE SQUAD",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 · Berkeley Police and Major Case Squad reporting",
+        "url": "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/",
+        "sourceCheckedAt": "2026-12-19T12:05:03+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public road block, rounded to about 100 m; not an exact shooting position.",
+        "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8300+Airport+Rd%2C+Berkeley%2C+MO&benchmark=Public_AR_Current&format=json",
+        "color": "#c52f73",
+        "deaths": 1,
+        "severity": "fatal",
+        "fatalityEvidence": [
+          {
+            "category": "other-homicide",
+            "deaths": 1,
+            "sourceUrl": "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/",
+            "summary": "First Alert 4, citing Berkeley police and the Major Case Squad, reported that Jamar Johnson was fatally shot on Airport Road.",
+            "checkedAt": "2026-12-19T12:05:03+00:00"
+          }
+        ]
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-12-17T12:03:24+00:00",
+    "county-reviewed-news": "2026-12-19T12:05:03+00:00",
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-12-15T12:06:26+00:00",

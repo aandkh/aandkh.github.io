@@ -2081,16 +2081,16 @@
       "url": "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/"
     },
     "https://www.firstalert4.com/2026/12/17/missouri-teacher-charged-with-possession-child-pornography/": {
-      "changedAt": "2026-12-18T12:04:26.202632+00:00",
+      "changedAt": "2026-12-19T11:58:36.039239+00:00",
       "discoveredAt": "2026-12-18T12:04:26.202632+00:00",
       "publishedAt": "2026-12-17T18:14:42+00:00",
       "review": {
-        "checkedAt": "2026-12-18T12:07:26.179545+00:00",
+        "checkedAt": "2026-12-19T12:05:44.613673+00:00",
         "disposition": "outside-region",
         "note": "Franklin County investigation centered on a private residence outside the City/County regional incident scope; no sensitive private-home marker created.",
-        "revision": "9cbf05793c3ca73c3bd8f590eda51c271337e0cc0e5acfaddce4399b386216c3"
+        "revision": "5e27835620aac81437fba51ba257ffb4e4d67666bc3c7721e9cbffa8b68ea74a"
       },
-      "revision": "9cbf05793c3ca73c3bd8f590eda51c271337e0cc0e5acfaddce4399b386216c3",
+      "revision": "5e27835620aac81437fba51ba257ffb4e4d67666bc3c7721e9cbffa8b68ea74a",
       "sources": [
         "firstalert-crime"
       ],
@@ -2114,27 +2114,65 @@
       "title": "Police seek suspects after armed robbery at downtown St. Louis beauty supply store",
       "url": "https://www.firstalert4.com/2026/12/17/police-seek-suspects-after-armed-robbery-downtown-st-louis-beauty-supply-store/"
     },
-    "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/": {
-      "changedAt": "2026-12-18T12:04:26.202632+00:00",
-      "discoveredAt": "2026-12-18T12:04:26.202632+00:00",
-      "publishedAt": "2026-12-18T00:00:38+00:00",
+    "https://www.firstalert4.com/2026/12/18/man-sentenced-st-louis-city-arson-attempt/": {
+      "changedAt": "2026-12-19T11:58:36.039239+00:00",
+      "discoveredAt": "2026-12-19T11:58:36.039239+00:00",
+      "publishedAt": "2026-12-18T22:10:14+00:00",
       "review": {
-        "checkedAt": "2026-12-18T12:07:25.964366+00:00",
+        "checkedAt": "2026-12-19T12:05:44.552891+00:00",
         "disposition": "historical-followup",
-        "note": "Court-martial follow-up for a fatal 2025 wrong-way crash; publication date is not a new incident date.",
-        "revision": "05241632d3029be7b6d2dfa2e43c6360febb64acf4fb7a7363908422da94e2f9"
+        "note": "Sentencing follow-up for an October 30, 2024 attempted arson; publication date is not a new incident date.",
+        "revision": "f01c89959ed42209c118ddb240dc4a1784b77042f07e60a4f70a6422c35e7615"
       },
-      "revision": "05241632d3029be7b6d2dfa2e43c6360febb64acf4fb7a7363908422da94e2f9",
+      "revision": "f01c89959ed42209c118ddb240dc4a1784b77042f07e60a4f70a6422c35e7615",
       "sources": [
         "firstalert-crime"
       ],
-      "title": "Military judge deliberating in airman’s deadly wrong-way crash case",
+      "title": "Man sentenced for St. Louis City arson attempt",
+      "url": "https://www.firstalert4.com/2026/12/18/man-sentenced-st-louis-city-arson-attempt/"
+    },
+    "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/": {
+      "changedAt": "2026-12-19T11:58:36.039239+00:00",
+      "discoveredAt": "2026-12-18T12:04:26.202632+00:00",
+      "publishedAt": "2026-12-19T02:08:46+00:00",
+      "review": {
+        "checkedAt": "2026-12-19T12:05:44.471452+00:00",
+        "disposition": "historical-followup",
+        "note": "Updated sentencing follow-up for the fatal January 2025 wrong-way crash; publication date is not a new incident date.",
+        "revision": "f68d2d25b2820eb6c998f4874d67a25c2eb48814816a35254d70e12da0c93f8e"
+      },
+      "revision": "f68d2d25b2820eb6c998f4874d67a25c2eb48814816a35254d70e12da0c93f8e",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Airman sentenced to military prison in deadly wrong-way drunk-driving crash case",
       "url": "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/"
+    },
+    "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/": {
+      "changedAt": "2026-12-19T11:58:36.039239+00:00",
+      "discoveredAt": "2026-12-19T11:58:36.039239+00:00",
+      "publishedAt": "2026-12-19T11:32:45+00:00",
+      "review": {
+        "checkedAt": "2026-12-19T12:05:44.360224+00:00",
+        "disposition": "mapped",
+        "note": "Mapped as incident:county-berkeley-airport-road-fatal-shooting-20260526 using the reported May 26 incident date, approximate time, public road block and sourced fatality.",
+        "revision": "051a03ebef6be566f3022c59d3c9ca1de55c02f7c611c0ca4abe295c55a67547"
+      },
+      "revision": "051a03ebef6be566f3022c59d3c9ca1de55c02f7c611c0ca4abe295c55a67547",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man charged in Berkeley homicide",
+      "url": "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/19/lost-power-during-thanksgiving-storm-you-could-get-150-groceries/",
+        "https://www.firstalert4.com/2026/12/19/lender-northern-village-apartments-says-foreclosure-proceedings-have-begun-residents-say-good-riddance-current-owner/",
+        "https://www.firstalert4.com/2026/12/18/state-files-discipline-peace-officer-license-former-riverview-captain/",
+        "https://www.firstalert4.com/2026/12/18/special-school-district-reaches-agreement-with-doj-over-use-seclusion-restraint/",
         "https://www.firstalert4.com/2026/12/18/make-a-wish-surprises-local-8-year-old-with-disneyland-trip/",
         "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
         "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
@@ -2150,22 +2188,21 @@
         "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
         "https://www.firstalert4.com/2026/12/12/customers-pack-corner-17-support-family-chef-killed-nyc-subway-attack/",
         "https://www.firstalert4.com/2026/12/12/eureka-police-department-signs-agreement-help-ice-with-immigration-enforcement/",
-        "https://www.firstalert4.com/2026/12/12/first-long-waits-now-closed-doors-st-louis-county-taxpayers-express-more-frustration/",
-        "https://www.firstalert4.com/2026/12/11/st-louis-area-superintendents-criticize-missouris-new-a-f-school-grading-system/",
-        "https://www.firstalert4.com/2026/12/11/maryland-heights-unveils-plans-development-near-creve-coeur-lake/",
-        "https://www.firstalert4.com/2026/12/11/sb-i-270-near-olive-shut-down-vehicle-fire/",
-        "https://www.firstalert4.com/2026/12/11/velda-village-hills-man-sentenced-more-than-7-years-drug-trafficking-police-chase/"
+        "https://www.firstalert4.com/2026/12/12/first-long-waits-now-closed-doors-st-louis-county-taxpayers-express-more-frustration/"
       ],
-      "contentChangedAt": "2026-12-18T12:04:26.202632+00:00",
-      "etag": "W/\"fcf6-IU5aU9UTJ5ddUlQB5LdSto29NaY\"",
-      "lastModified": "Fri, 18 Dec 2026 12:04:30 GMT",
-      "latestPublishedAt": "2026-12-18T04:40:59+00:00",
-      "oldestPublishedAt": "2026-12-11T18:28:42+00:00",
+      "contentChangedAt": "2026-12-19T11:58:36.039239+00:00",
+      "etag": "W/\"1215b-/2RwqokirveoLXtwPmUii+S0pKc\"",
+      "lastModified": "Sat, 19 Dec 2026 11:58:38 GMT",
+      "latestPublishedAt": "2026-12-19T04:26:43+00:00",
+      "oldestPublishedAt": "2026-12-12T00:35:27+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/",
         "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/",
+        "https://www.firstalert4.com/2026/12/18/man-sentenced-st-louis-city-arson-attempt/",
+        "https://www.firstalert4.com/2026/12/18/state-files-discipline-peace-officer-license-former-riverview-captain/",
         "https://www.firstalert4.com/2026/12/17/downtown-business-damaged-during-overnight-break-in/",
         "https://www.firstalert4.com/2026/12/17/wood-river-man-accused-having-child-sexual-abuse-material/",
         "https://www.firstalert4.com/2026/12/17/police-seek-suspects-after-armed-robbery-downtown-st-louis-beauty-supply-store/",
@@ -2181,16 +2218,13 @@
         "https://www.firstalert4.com/2026/12/15/police-man-stole-pickup-truck-with-snowplow-midtown-topgolf/",
         "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/",
         "https://www.firstalert4.com/2026/12/14/sheriffs-office-warns-scammers-impersonating-law-enforcement/",
-        "https://www.firstalert4.com/2026/12/14/5-members-st-louis-gang-indicted-crimes-related-7-murders/",
-        "https://www.firstalert4.com/2026/12/14/police-august-assault-north-pointe-neighborhood-ruled-homicide/",
-        "https://www.firstalert4.com/2026/12/12/homicide-detectives-investigating-after-man-found-dead-north-city/",
-        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/"
+        "https://www.firstalert4.com/2026/12/14/5-members-st-louis-gang-indicted-crimes-related-7-murders/"
       ],
-      "contentChangedAt": "2026-12-18T12:04:26.202632+00:00",
-      "etag": "W/\"d70b-JA1zPHZS/1cimNN2faaxoC80OWY\"",
-      "lastModified": "Fri, 18 Dec 2026 12:04:35 GMT",
-      "latestPublishedAt": "2026-12-18T00:00:38+00:00",
-      "oldestPublishedAt": "2026-12-13T03:58:12+00:00",
+      "contentChangedAt": "2026-12-19T11:58:36.039239+00:00",
+      "etag": "W/\"e704-ukD1Fd2XCaqs8IHnrxZ8tRUZ5kQ\"",
+      "lastModified": "Sat, 19 Dec 2026 11:53:46 GMT",
+      "latestPublishedAt": "2026-12-19T11:32:45+00:00",
+      "oldestPublishedAt": "2026-12-14T19:38:56+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
