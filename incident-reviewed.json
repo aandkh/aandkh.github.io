@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-19T12:05:03+00:00",
+  "reviewedAt": "2026-12-20T12:08:41+00:00",
   "features": [
     {
       "type": "Feature",
@@ -4075,10 +4075,68 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.217, 38.786]},
+      "properties": {
+        "id": "incident:county-spanish-lake-redman-fatal-crash-20261219",
+        "title": "Fatal crash · Redman Avenue",
+        "incidentAt": "2026-12-19T20:00:00-06:00",
+        "incidentDate": "2026-12-19",
+        "incidentTimeAccuracy": "reported approximate local time",
+        "incidentKind": "crash",
+        "incidentTypes": ["crash"],
+        "description": "Police reported that a car fled an attempted traffic stop on I-270 near Highway 367, without officers initiating a chase, and shortly afterward struck a tree on Redman Avenue near Bellefontaine Road. The driver died at the scene and three other occupants were taken to a hospital with injuries whose severity was not reported.",
+        "address": "Redman Avenue near Bellefontaine Road, Spanish Lake, MO",
+        "reportingAgency": "ST. LOUIS COUNTY POLICE",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 · police reporting",
+        "url": "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/",
+        "sourceCheckedAt": "2026-12-20T12:08:41+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public intersection, rounded to about 100 m; not an exact crash position.",
+        "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Redman+Ave+and+Bellefontaine+Rd%2C+Spanish+Lake%2C+MO&benchmark=Public_AR_Current&format=json",
+        "color": "#ed5900",
+        "deaths": 1,
+        "injuries": 3,
+        "vehicles": 1,
+        "severity": "fatal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.263, 38.715]},
+      "properties": {
+        "id": "incident:county-flordell-hills-head-on-fatal-crash-20261218",
+        "title": "Fatal head-on crash · Jennings Station Road",
+        "incidentAt": "2026-12-18T20:15:00-06:00",
+        "incidentDate": "2026-12-18",
+        "incidentTimeAccuracy": "reported approximate local time",
+        "incidentKind": "crash",
+        "incidentTypes": ["crash"],
+        "description": "Police reported that a BMW X3 entered the southbound lanes of Jennings Station Road while attempting to pass another BMW and then collided head-on with a Dodge Ram near Greenhaven Drive. One 20-year-old passenger died at a hospital; the 18-year-old driver and another 20-year-old passenger suffered serious injuries.",
+        "address": "Jennings Station Road at Greenhaven Drive, Flordell Hills, MO",
+        "reportingAgency": "ST. LOUIS COUNTY POLICE",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 · police reporting",
+        "url": "https://www.firstalert4.com/2026/12/20/man-killed-head-on-crash-flordell-hills/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/20/man-killed-head-on-crash-flordell-hills/",
+        "sourceCheckedAt": "2026-12-20T12:08:41+00:00",
+        "jurisdiction": "county",
+        "locationAccuracy": "Approximate reported public intersection, rounded to about 100 m; not an exact crash position.",
+        "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Jennings+Station+Rd+and+Greenhaven+Dr%2C+Flordell+Hills%2C+MO&benchmark=Public_AR_Current&format=json",
+        "color": "#ed5900",
+        "deaths": 1,
+        "injuries": 2,
+        "vehicles": 3,
+        "severity": "fatal"
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-12-19T12:05:03+00:00",
+    "county-reviewed-news": "2026-12-20T12:08:41+00:00",
     "county-releases": "2026-11-15T19:44:02.622984+00:00",
     "city-releases": "2026-11-15T19:44:02.622984+00:00",
     "county-chesterfield-bulletins": "2026-12-15T12:06:26+00:00",

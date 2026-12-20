@@ -2164,11 +2164,65 @@
       ],
       "title": "Man charged in Berkeley homicide",
       "url": "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/"
+    },
+    "https://www.firstalert4.com/2026/12/19/suspect-indicted-connection-with-downtown-st-louis-homicide/": {
+      "changedAt": "2026-12-20T12:03:31.813742+00:00",
+      "discoveredAt": "2026-12-20T12:03:31.813742+00:00",
+      "publishedAt": "2026-12-19T23:15:48+00:00",
+      "review": {
+        "checkedAt": "2026-12-20T12:09:19.057206+00:00",
+        "disposition": "historical-followup",
+        "note": "Indictment follow-up for the already archived November 8 downtown homicide incident:downtown-shooting; no duplicate incident created.",
+        "revision": "dcfbe13e1fe322162e64b09282b84eef18c81d3d5e4ed68dcbf575aef70701b2"
+      },
+      "revision": "dcfbe13e1fe322162e64b09282b84eef18c81d3d5e4ed68dcbf575aef70701b2",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Suspect indicted in connection with downtown St. Louis homicide",
+      "url": "https://www.firstalert4.com/2026/12/19/suspect-indicted-connection-with-downtown-st-louis-homicide/"
+    },
+    "https://www.firstalert4.com/2026/12/20/man-killed-head-on-crash-flordell-hills/": {
+      "changedAt": "2026-12-20T12:03:31.813742+00:00",
+      "discoveredAt": "2026-12-20T12:03:31.813742+00:00",
+      "publishedAt": "2026-12-20T00:22:29+00:00",
+      "review": {
+        "checkedAt": "2026-12-20T12:09:18.855479+00:00",
+        "disposition": "mapped",
+        "note": "Mapped as incident:county-flordell-hills-head-on-fatal-crash-20261218 using the reported incident date, approximate time, public intersection, one death and two nonfatal serious injuries.",
+        "revision": "5b27ca50c9b24758a5aed65636bb2493e97a127c0670a681e4f98be963d388c3"
+      },
+      "revision": "5b27ca50c9b24758a5aed65636bb2493e97a127c0670a681e4f98be963d388c3",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Man killed in head-on crash in Flordell Hills",
+      "url": "https://www.firstalert4.com/2026/12/20/man-killed-head-on-crash-flordell-hills/"
+    },
+    "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/": {
+      "changedAt": "2026-12-20T12:03:31.813742+00:00",
+      "discoveredAt": "2026-12-20T12:03:31.813742+00:00",
+      "publishedAt": "2026-12-20T03:57:00+00:00",
+      "review": {
+        "checkedAt": "2026-12-20T12:09:18.656528+00:00",
+        "disposition": "mapped",
+        "note": "Mapped as incident:county-spanish-lake-redman-fatal-crash-20261219 using the reported incident date, approximate time, public intersection, one death and three injuries.",
+        "revision": "b32ad7d5b298c7044be7eea9d15e38173c3dce1e3fa52285de30196d67613302"
+      },
+      "revision": "b32ad7d5b298c7044be7eea9d15e38173c3dce1e3fa52285de30196d67613302",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "1 dead, 3 injured in Spanish Lake crash",
+      "url": "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/20/volunteers-lay-thousands-wreaths-jefferson-barracks-ahead-christmas/",
+        "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/",
+        "https://www.firstalert4.com/2026/12/20/man-killed-head-on-crash-flordell-hills/",
         "https://www.firstalert4.com/2026/12/19/lost-power-during-thanksgiving-storm-you-could-get-150-groceries/",
         "https://www.firstalert4.com/2026/12/19/lender-northern-village-apartments-says-foreclosure-proceedings-have-begun-residents-say-good-riddance-current-owner/",
         "https://www.firstalert4.com/2026/12/18/state-files-discipline-peace-officer-license-former-riverview-captain/",
@@ -2185,20 +2239,18 @@
         "https://www.firstalert4.com/2026/12/14/st-louis-lambert-international-airport-names-new-director/",
         "https://www.firstalert4.com/2026/12/14/bennett-project-holiday-shop-supports-families-facing-pediatric-cancer/",
         "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/",
-        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/",
-        "https://www.firstalert4.com/2026/12/12/customers-pack-corner-17-support-family-chef-killed-nyc-subway-attack/",
-        "https://www.firstalert4.com/2026/12/12/eureka-police-department-signs-agreement-help-ice-with-immigration-enforcement/",
-        "https://www.firstalert4.com/2026/12/12/first-long-waits-now-closed-doors-st-louis-county-taxpayers-express-more-frustration/"
+        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/"
       ],
-      "contentChangedAt": "2026-12-19T11:58:36.039239+00:00",
-      "etag": "W/\"1215b-/2RwqokirveoLXtwPmUii+S0pKc\"",
-      "lastModified": "Sat, 19 Dec 2026 11:58:38 GMT",
-      "latestPublishedAt": "2026-12-19T04:26:43+00:00",
-      "oldestPublishedAt": "2026-12-12T00:35:27+00:00",
+      "contentChangedAt": "2026-12-20T12:03:31.813742+00:00",
+      "etag": "W/\"1095e-CfrJxkb8BKKMR1fLdSpyBcyfox4\"",
+      "lastModified": "Sun, 20 Dec 2026 12:03:35 GMT",
+      "latestPublishedAt": "2026-12-20T05:28:08+00:00",
+      "oldestPublishedAt": "2026-12-13T03:58:12+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/19/suspect-indicted-connection-with-downtown-st-louis-homicide/",
         "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/",
         "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/",
         "https://www.firstalert4.com/2026/12/18/man-sentenced-st-louis-city-arson-attempt/",
@@ -2217,14 +2269,13 @@
         "https://www.firstalert4.com/2026/12/16/watch-escaped-inmate-indiana-arrested-eureka-mo-walmart-parking-lot/",
         "https://www.firstalert4.com/2026/12/15/police-man-stole-pickup-truck-with-snowplow-midtown-topgolf/",
         "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/",
-        "https://www.firstalert4.com/2026/12/14/sheriffs-office-warns-scammers-impersonating-law-enforcement/",
-        "https://www.firstalert4.com/2026/12/14/5-members-st-louis-gang-indicted-crimes-related-7-murders/"
+        "https://www.firstalert4.com/2026/12/14/sheriffs-office-warns-scammers-impersonating-law-enforcement/"
       ],
-      "contentChangedAt": "2026-12-19T11:58:36.039239+00:00",
-      "etag": "W/\"e704-ukD1Fd2XCaqs8IHnrxZ8tRUZ5kQ\"",
-      "lastModified": "Sat, 19 Dec 2026 11:53:46 GMT",
-      "latestPublishedAt": "2026-12-19T11:32:45+00:00",
-      "oldestPublishedAt": "2026-12-14T19:38:56+00:00",
+      "contentChangedAt": "2026-12-20T12:03:31.813742+00:00",
+      "etag": "W/\"ded5-UGujd4N+UGP9PZuPfFqr5YjIds4\"",
+      "lastModified": "Sun, 20 Dec 2026 12:03:01 GMT",
+      "latestPublishedAt": "2026-12-19T23:15:48+00:00",
+      "oldestPublishedAt": "2026-12-14T20:18:22+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

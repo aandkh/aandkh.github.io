@@ -203,72 +203,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.2316,
-          38.6389
-        ]
-      },
-      "properties": {
-        "id": "venue-event:bc552516de1962d0b82f883a",
-        "title": "Cirque Dreams Holidaze",
-        "start": "2026-12-19T11:00:00-06:00",
-        "expiresAt": "2026-12-20T00:00:00-06:00",
-        "description": "The Fabulous Fox, 527 N Grand Blvd, St Louis MO · Check the official listing for showtime, tickets and changes.",
-        "address": "The Fabulous Fox, 527 N Grand Blvd, St Louis MO",
-        "source": "Official venue calendar",
-        "sourceUrl": "https://www.fabulousfox.com/events",
-        "url": "https://www.fabulousfox.com/events/detail/cirque-dreams-holidaze",
-        "sourceCheckedAt": "2026-11-15T18:29:26.036710+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.2316,
-          38.6389
-        ]
-      },
-      "properties": {
-        "id": "venue-event:5ed3bfb0ed67e5a7ebd93d07",
-        "title": "Cirque Dreams Holidaze",
-        "start": "2026-12-19T15:00:00-06:00",
-        "expiresAt": "2026-12-20T00:00:00-06:00",
-        "description": "The Fabulous Fox, 527 N Grand Blvd, St Louis MO · Check the official listing for showtime, tickets and changes.",
-        "address": "The Fabulous Fox, 527 N Grand Blvd, St Louis MO",
-        "source": "Official venue calendar",
-        "sourceUrl": "https://www.fabulousfox.com/events",
-        "url": "https://www.fabulousfox.com/events/detail/cirque-dreams-holidaze",
-        "sourceCheckedAt": "2026-11-15T18:29:26.036710+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.2316,
-          38.6389
-        ]
-      },
-      "properties": {
-        "id": "venue-event:9e0dab2ed167ba1d8bcaf49e",
-        "title": "Cirque Dreams Holidaze",
-        "start": "2026-12-19T19:00:00-06:00",
-        "expiresAt": "2026-12-20T00:00:00-06:00",
-        "description": "The Fabulous Fox, 527 N Grand Blvd, St Louis MO · Check the official listing for showtime, tickets and changes.",
-        "address": "The Fabulous Fox, 527 N Grand Blvd, St Louis MO",
-        "source": "Official venue calendar",
-        "sourceUrl": "https://www.fabulousfox.com/events",
-        "url": "https://www.fabulousfox.com/events/detail/cirque-dreams-holidaze",
-        "sourceCheckedAt": "2026-11-15T18:29:26.036710+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -90.2016,
           38.6273
         ]
@@ -384,52 +318,6 @@
         ]
       },
       "properties": {
-        "id": "venue-comedy:helium:a01f3a443a7599f4:2026-12-20T01:00:00+00:00",
-        "title": "Ryan Davis",
-        "start": "2026-12-20T01:00:00+00:00",
-        "expiresAt": "2026-12-20T00:00:00-06:00",
-        "description": "Helium Comedy Club · Check the official listing for tickets, admission requirements and changes.",
-        "address": "Helium Comedy Club, 1151 Saint Louis Galleria, Richmond Heights, MO",
-        "source": "Official Helium Comedy Club calendar",
-        "sourceUrl": "https://st-louis.heliumcomedy.com/events",
-        "url": "https://st-louis.heliumcomedy.com/shows/386754",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
-        "venueSource": "helium"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.3491,
-          38.6357
-        ]
-      },
-      "properties": {
-        "id": "venue-comedy:helium:ade0c8d9fbb61bcf:2026-12-20T03:30:00+00:00",
-        "title": "Ryan Davis",
-        "start": "2026-12-20T03:30:00+00:00",
-        "expiresAt": "2026-12-20T00:00:00-06:00",
-        "description": "Helium Comedy Club · Check the official listing for tickets, admission requirements and changes.",
-        "address": "Helium Comedy Club, 1151 Saint Louis Galleria, Richmond Heights, MO",
-        "source": "Official Helium Comedy Club calendar",
-        "sourceUrl": "https://st-louis.heliumcomedy.com/events",
-        "url": "https://st-louis.heliumcomedy.com/shows/386755",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
-        "venueSource": "helium"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.3491,
-          38.6357
-        ]
-      },
-      "properties": {
         "id": "venue-comedy:helium:fc1da932419759ac:2026-12-21T01:00:00+00:00",
         "title": "Ryan Davis",
         "start": "2026-12-21T01:00:00+00:00",
@@ -439,7 +327,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/386753",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -462,7 +350,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399226",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -485,7 +373,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399228",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -508,7 +396,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399227",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -531,7 +419,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/394190",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -554,7 +442,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/393722",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -577,7 +465,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/393721",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -600,7 +488,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/394670",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -623,7 +511,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/394671",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -646,7 +534,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/394672",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -669,7 +557,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/394673",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -692,7 +580,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/387377",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -715,7 +603,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/390967",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -738,7 +626,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/398752",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -761,7 +649,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399710",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -784,7 +672,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399711",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -807,7 +695,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/401124",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -830,7 +718,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400556",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -853,7 +741,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/401125",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -876,7 +764,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/398680",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -899,7 +787,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/390969",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -922,7 +810,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/398753",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -945,7 +833,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399549",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -968,7 +856,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399550",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -991,7 +879,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/391614",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1014,7 +902,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392809",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1037,7 +925,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/398754",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1060,7 +948,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392848",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1083,7 +971,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392849",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1106,7 +994,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392851",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1129,7 +1017,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392852",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1152,7 +1040,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400487",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1175,7 +1063,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392850",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1198,7 +1086,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/396720",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1221,7 +1109,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/396142",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1244,7 +1132,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/398755",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1267,7 +1155,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392855",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1290,7 +1178,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392856",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1313,7 +1201,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392857",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1336,7 +1224,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392859",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1359,7 +1247,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392858",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1382,7 +1270,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/398728",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1405,7 +1293,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/398091",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1428,7 +1316,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/391679",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1451,7 +1339,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392196",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1474,7 +1362,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392197",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1497,7 +1385,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392198",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1520,7 +1408,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392199",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1543,7 +1431,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392200",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1566,7 +1454,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/393490",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1589,7 +1477,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400557",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1612,7 +1500,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/394511",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1635,7 +1523,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/377111",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1658,7 +1546,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399027",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1681,7 +1569,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399028",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1704,7 +1592,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399030",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1727,7 +1615,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399031",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1750,7 +1638,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399029",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1773,7 +1661,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/390968",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1796,30 +1684,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/393496",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
-        "venueSource": "helium"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.3491,
-          38.6357
-        ]
-      },
-      "properties": {
-        "id": "venue-comedy:helium:ee525c7d4454ae1d:2027-02-26T01:30:00+00:00",
-        "title": "Corey B",
-        "start": "2027-02-26T01:30:00+00:00",
-        "expiresAt": "2027-02-26T00:00:00-06:00",
-        "description": "Helium Comedy Club · Check the official listing for tickets, admission requirements and changes.",
-        "address": "Helium Comedy Club, 1151 Saint Louis Galleria, Richmond Heights, MO",
-        "source": "Official Helium Comedy Club calendar",
-        "sourceUrl": "https://st-louis.heliumcomedy.com/events",
-        "url": "https://st-louis.heliumcomedy.com/shows/375819",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1842,7 +1707,30 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/398140",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
+        "venueSource": "helium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.3491,
+          38.6357
+        ]
+      },
+      "properties": {
+        "id": "venue-comedy:helium:ee525c7d4454ae1d:2027-02-26T01:30:00+00:00",
+        "title": "Corey B",
+        "start": "2027-02-26T01:30:00+00:00",
+        "expiresAt": "2027-02-26T00:00:00-06:00",
+        "description": "Helium Comedy Club · Check the official listing for tickets, admission requirements and changes.",
+        "address": "Helium Comedy Club, 1151 Saint Louis Galleria, Richmond Heights, MO",
+        "source": "Official Helium Comedy Club calendar",
+        "sourceUrl": "https://st-louis.heliumcomedy.com/events",
+        "url": "https://st-louis.heliumcomedy.com/shows/375819",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1865,7 +1753,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/375820",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1888,7 +1776,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/375821",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1911,7 +1799,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/375822",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1934,7 +1822,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/375823",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1957,7 +1845,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399025",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -1980,7 +1868,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392840",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2003,7 +1891,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392841",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2026,7 +1914,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392842",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2049,7 +1937,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392843",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2072,7 +1960,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/392844",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2095,7 +1983,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399041",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2118,7 +2006,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/398998",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2141,7 +2029,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399048",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2164,7 +2052,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399045",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2187,7 +2075,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399050",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2210,7 +2098,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399046",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2233,7 +2121,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399047",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2256,7 +2144,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399051",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2279,7 +2167,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/395945",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2302,7 +2190,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399049",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2325,7 +2213,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400495",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2348,7 +2236,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400489",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2371,7 +2259,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400490",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2394,7 +2282,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400491",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2417,7 +2305,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400492",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2440,7 +2328,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400493",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2463,7 +2351,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399425",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2486,7 +2374,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/395029",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2509,7 +2397,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/383097",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2532,7 +2420,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/383098",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2555,7 +2443,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/383099",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2578,7 +2466,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/383100",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2601,7 +2489,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/383101",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2624,7 +2512,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399052",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2647,7 +2535,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/387401",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2670,7 +2558,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/387402",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2693,7 +2581,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/394824",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2716,7 +2604,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/387403",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2739,7 +2627,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/387404",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2762,7 +2650,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/400872",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2785,7 +2673,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/368223",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2808,7 +2696,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/368224",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2831,7 +2719,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/368226",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2854,7 +2742,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/368225",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2877,7 +2765,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/377114",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2900,7 +2788,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/395944",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2923,7 +2811,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/399707",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2946,7 +2834,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/397221",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2969,7 +2857,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/393498",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -2992,7 +2880,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/389257",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -3015,7 +2903,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/390784",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -3038,7 +2926,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/390785",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -3061,7 +2949,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/390786",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -3084,7 +2972,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/390787",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -3107,7 +2995,7 @@
         "source": "Official Helium Comedy Club calendar",
         "sourceUrl": "https://st-louis.heliumcomedy.com/events",
         "url": "https://st-louis.heliumcomedy.com/shows/390788",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "helium"
       }
     },
@@ -3130,7 +3018,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=5a72b15d-e659-451e-9583-cd12493d9c4f",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3153,7 +3041,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=69bcff10-7c04-40d8-9e3f-4ef9178f94fc",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3176,7 +3064,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=6455bf48-e518-4998-9527-e85cf198186d",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3199,7 +3087,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=c59041b9-3a0d-484e-a9f3-f96a06703615",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3222,7 +3110,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=a04bbd0b-48ee-4b96-a1e8-3d62a323854c",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3245,7 +3133,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=369c81b6-ffe0-4c2f-bccb-602ea5ab8eb4",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3268,7 +3156,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=29e6ed5f-adae-4195-945b-69f3e7e398fb",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3291,7 +3179,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=9975aa23-3331-48cc-a854-78caf13941e9",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3314,7 +3202,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=6694f9b6-99c3-4c52-96c4-4ddf289b2c7b",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3337,7 +3225,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=6e81e2e7-a085-44ff-afa3-c08d592b51ec",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3360,7 +3248,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=9cdfda1b-2116-444d-84d5-9c77896a5e11",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3383,7 +3271,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=29329cf3-573c-4e7f-93ae-711171d52824",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3406,7 +3294,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=33a4c5a7-a40f-46d5-a5f5-409d5be9f3ab",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3429,7 +3317,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=a2e36b4c-01e0-4a7e-afb9-6e05382c9166",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3452,7 +3340,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=f6fec342-e96e-4778-a825-3c7557b395d2",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3475,7 +3363,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=9615fccf-5f4e-4eae-8c4d-539a18e846f5",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3498,7 +3386,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=c2fedc96-4aa9-4430-8cff-c5d045ae9360",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3521,7 +3409,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=f45bb8cc-e207-4f6e-82c2-b1042db6ab63",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3544,7 +3432,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=2e805cac-4716-44fd-9a66-bbea9ffb8f1a",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3567,7 +3455,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=552b7210-3133-4f78-9277-355935b6daa2",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3590,76 +3478,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=04a7c6fa-3fe1-4a7f-abd7-f388588f1827&sid=9625ef0c-909d-4443-bc7b-ec21fc81ebcf",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
-        "venueSource": "funny"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.4477,
-          38.701
-        ]
-      },
-      "properties": {
-        "id": "venue-comedy:funny:8d6791900e7d92b0:2026-12-19T18:30:00-06:00",
-        "title": "Auggie Smith",
-        "start": "2026-12-19T18:30:00-06:00",
-        "expiresAt": "2026-12-20T00:00:00-06:00",
-        "description": "Westport Funny Bone · Check the official listing for tickets, admission requirements and changes.",
-        "address": "Westport Funny Bone, 614 West Port Plaza, St. Louis, MO",
-        "source": "Official Westport Funny Bone calendar",
-        "sourceUrl": "https://stlouisfunnybone.com/events",
-        "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=4d4b3bbf-fda1-4d22-9e43-fc78500ec9ee&sid=b7918759-ca39-4743-9419-5f1ae3f45489",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
-        "venueSource": "funny"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.4477,
-          38.701
-        ]
-      },
-      "properties": {
-        "id": "venue-comedy:funny:43463cb347c00b05:2026-12-19T21:00:00-06:00",
-        "title": "Auggie Smith",
-        "start": "2026-12-19T21:00:00-06:00",
-        "expiresAt": "2026-12-20T00:00:00-06:00",
-        "description": "Westport Funny Bone · Check the official listing for tickets, admission requirements and changes.",
-        "address": "Westport Funny Bone, 614 West Port Plaza, St. Louis, MO",
-        "source": "Official Westport Funny Bone calendar",
-        "sourceUrl": "https://stlouisfunnybone.com/events",
-        "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=4d4b3bbf-fda1-4d22-9e43-fc78500ec9ee&sid=15dd49e4-ada2-4b65-8187-561e469572c5",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
-        "venueSource": "funny"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.4477,
-          38.701
-        ]
-      },
-      "properties": {
-        "id": "venue-comedy:funny:4e6b5fa638feba09:2026-12-20T19:30:00-06:00",
-        "title": "Auggie Smith",
-        "start": "2026-12-20T19:30:00-06:00",
-        "expiresAt": "2026-12-21T00:00:00-06:00",
-        "description": "Westport Funny Bone · Check the official listing for tickets, admission requirements and changes.",
-        "address": "Westport Funny Bone, 614 West Port Plaza, St. Louis, MO",
-        "source": "Official Westport Funny Bone calendar",
-        "sourceUrl": "https://stlouisfunnybone.com/events",
-        "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=4d4b3bbf-fda1-4d22-9e43-fc78500ec9ee&sid=e69aeefa-3bd8-4782-b46b-a09b1c33e80e",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3682,7 +3501,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=e87de4ca-7a23-47b9-8c05-decafba41508&sid=95e4d1a2-b84d-4d03-94f7-6a562c5e0e3e",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3705,7 +3524,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=e87de4ca-7a23-47b9-8c05-decafba41508&sid=01788826-c3a2-42af-85c3-d2d8e348325b",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3728,7 +3547,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=e87de4ca-7a23-47b9-8c05-decafba41508&sid=afc07c9a-892f-4129-8c1e-7bc3f570ce84",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3751,7 +3570,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=bbe773e7-1f7a-4803-81b0-2b3a88b4407f&sid=02b7cdae-0054-45b3-9d83-0242bc6b65a7",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3774,7 +3593,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=bbe773e7-1f7a-4803-81b0-2b3a88b4407f&sid=76009ced-225d-e6fd-848c-80b2eeac5c8c",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3797,7 +3616,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=bbe773e7-1f7a-4803-81b0-2b3a88b4407f&sid=9819b254-1e3e-f7b6-b705-693ab9c46f05",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3820,7 +3639,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=30ea2d68-bdd0-4f6a-a305-27ae5b1a44e4&sid=703951e4-f6ed-42d9-a5aa-4bb762847198",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3843,7 +3662,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=30ea2d68-bdd0-4f6a-a305-27ae5b1a44e4&sid=e4754f22-56ce-427a-b2bb-88721c1ea26f",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3866,7 +3685,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=30ea2d68-bdd0-4f6a-a305-27ae5b1a44e4&sid=ff8c0d70-67a2-4214-aa34-66c40a4acfe4",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3889,7 +3708,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=30ea2d68-bdd0-4f6a-a305-27ae5b1a44e4&sid=3d4c5272-4704-4671-b30a-a6dd60089156",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3912,7 +3731,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=30ea2d68-bdd0-4f6a-a305-27ae5b1a44e4&sid=08a7d0d2-bd69-48cc-93a7-e9dbe4303ef7",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3935,7 +3754,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7136e263-95d9-4770-b375-703c90be0ef3&sid=e35e97e2-9e0b-48c9-a82b-7f6afae5c445",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3958,7 +3777,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7136e263-95d9-4770-b375-703c90be0ef3&sid=760b193a-d2d8-4745-83c6-cc4a92bb185c",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -3981,7 +3800,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7136e263-95d9-4770-b375-703c90be0ef3&sid=648164b4-e986-4b22-b4f1-a431c7e99f62",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4004,7 +3823,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7136e263-95d9-4770-b375-703c90be0ef3&sid=195cc3d0-f5ff-469c-9cc0-c47f9356c104",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4027,7 +3846,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7136e263-95d9-4770-b375-703c90be0ef3&sid=60917a08-fd97-4e31-bac8-6f75c28bd1ae",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4050,7 +3869,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7136e263-95d9-4770-b375-703c90be0ef3&sid=2afd3743-412b-447b-93d1-a36193ab5a40",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4073,7 +3892,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3952bd57-796a-4946-87d5-0ec384e07735&sid=74f455da-b754-4c51-93b5-2d3babf79dfd",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4096,7 +3915,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3952bd57-796a-4946-87d5-0ec384e07735&sid=dd463888-f8c4-40bb-a742-3a77abab9c2f",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4119,7 +3938,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3952bd57-796a-4946-87d5-0ec384e07735&sid=aa94308e-47cc-42ec-921d-53d2e4ea2258",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4142,7 +3961,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3952bd57-796a-4946-87d5-0ec384e07735&sid=ebd4d3f2-0c24-4ffb-9525-bc096a8dee67",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4165,7 +3984,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3952bd57-796a-4946-87d5-0ec384e07735&sid=12dad067-181f-4ee9-9fa9-c20baa27f644",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4188,7 +4007,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=0eb45561-1e67-441d-bf43-d5db6da53a8e&sid=e3783e51-25c8-4dea-a842-6f8b87b561de",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4211,7 +4030,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=0eb45561-1e67-441d-bf43-d5db6da53a8e&sid=f930b512-ac1d-4718-be6c-c788bfb29be9",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4234,7 +4053,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=0eb45561-1e67-441d-bf43-d5db6da53a8e&sid=d61b8128-867e-452d-bb73-4f153b62ad92",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4257,7 +4076,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=0eb45561-1e67-441d-bf43-d5db6da53a8e&sid=cb1db841-440b-4a0f-9dd4-898f3b0e2c09",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4280,7 +4099,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=0eb45561-1e67-441d-bf43-d5db6da53a8e&sid=12b21596-764b-469f-955c-453e8c91cce2",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4303,7 +4122,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=0eb45561-1e67-441d-bf43-d5db6da53a8e&sid=92c66654-267a-43de-aee6-0873995b3c48",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4326,7 +4145,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3296edd8-ca3d-4daa-ab98-f068bc1a8685&sid=be55d70a-2519-41f2-82f4-e6af86240dfc",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4349,7 +4168,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3296edd8-ca3d-4daa-ab98-f068bc1a8685&sid=3fbba870-9b03-4512-a578-f7805c2ac8b7",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4372,7 +4191,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3296edd8-ca3d-4daa-ab98-f068bc1a8685&sid=57c72049-e9aa-4732-ac38-04c0c8163c1a",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4395,7 +4214,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3296edd8-ca3d-4daa-ab98-f068bc1a8685&sid=14185552-c68a-4f51-b0c1-2e4ed28d57e2",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4418,7 +4237,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3296edd8-ca3d-4daa-ab98-f068bc1a8685&sid=f53ffdb7-ad5f-492a-b2ae-254344ec88f7",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4441,7 +4260,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3296edd8-ca3d-4daa-ab98-f068bc1a8685&sid=31880299-2f25-466c-964d-8ba3c147747a",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4464,7 +4283,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=cbf43cbf-7a5f-47c4-8a30-21a42780f335&sid=cd2965e9-7503-43a3-8093-e14efd87996e",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4487,7 +4306,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=cbf43cbf-7a5f-47c4-8a30-21a42780f335&sid=7bee75c7-7d71-4ab3-95b5-41730a5c3443",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4510,7 +4329,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=cbf43cbf-7a5f-47c4-8a30-21a42780f335&sid=4f1ffd59-2b14-4148-b6ae-fc2c3a176229",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4533,7 +4352,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=cbf43cbf-7a5f-47c4-8a30-21a42780f335&sid=21edd28c-71db-0fd5-abdc-66a367ffc615",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4556,7 +4375,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7268873b-a674-411d-ac79-f2fbbc78c6d7&sid=571abf7d-8290-41d6-ba12-1557aa8b52c5",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4579,7 +4398,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7268873b-a674-411d-ac79-f2fbbc78c6d7&sid=cd9c7bc7-4988-4976-ad83-761303b27a63",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4602,7 +4421,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7268873b-a674-411d-ac79-f2fbbc78c6d7&sid=bdf39c03-70ac-43fe-a3af-b93722efd5f0",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4625,7 +4444,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7268873b-a674-411d-ac79-f2fbbc78c6d7&sid=b091e876-e83e-4629-804d-fbf9a52e653f",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4648,7 +4467,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=7268873b-a674-411d-ac79-f2fbbc78c6d7&sid=a8f94154-e346-407d-9d06-bd5a99285d52",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4671,7 +4490,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=18f566be-040b-4424-9479-f73fc384ad3f&sid=0389c6c8-4386-4944-b160-0cefb90d073e",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4694,7 +4513,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=18f566be-040b-4424-9479-f73fc384ad3f&sid=1a7f5431-36a5-4987-b095-d16803c21829",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4717,7 +4536,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=18f566be-040b-4424-9479-f73fc384ad3f&sid=d5a7c746-f421-4dc8-8abf-c57d8fb671b7",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4740,7 +4559,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=18f566be-040b-4424-9479-f73fc384ad3f&sid=83186b9d-c21b-4af0-ae5f-4cf0bee127aa",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4763,7 +4582,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=18f566be-040b-4424-9479-f73fc384ad3f&sid=0c61471f-725b-4c4f-8697-acbfaa2ade02",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4786,7 +4605,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=6c926c57-8de9-4998-a115-5c832547e16a&sid=ae821c25-e7e6-465b-901f-973f7629c0b3",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4809,7 +4628,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=6c926c57-8de9-4998-a115-5c832547e16a&sid=42c46692-b8da-42c3-95ba-44fbb2372b2c",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4832,7 +4651,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=6c926c57-8de9-4998-a115-5c832547e16a&sid=bc9fac7d-d920-4a69-95e4-1660acdd1d24",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4855,7 +4674,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=6c926c57-8de9-4998-a115-5c832547e16a&sid=67d47b65-d2cf-470e-8fca-4ecfd8aac92b",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4878,7 +4697,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=6c926c57-8de9-4998-a115-5c832547e16a&sid=39685a97-0cbe-4745-9303-cb009ce4b10e",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4901,7 +4720,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=6c926c57-8de9-4998-a115-5c832547e16a&sid=73670d6f-88d6-4fd5-a01d-fad99d3dcfdb",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4924,7 +4743,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3207564b-e90d-414c-a447-0d7e0df3bbd0&sid=3f0c8def-5c9b-4fdf-91db-ac2bb0748927",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4947,7 +4766,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3207564b-e90d-414c-a447-0d7e0df3bbd0&sid=a430fce4-8877-4b7f-8763-a311e5eaf14b",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4970,7 +4789,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=3207564b-e90d-414c-a447-0d7e0df3bbd0&sid=fe613893-be87-48f1-b197-0051e4709f7b",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -4993,7 +4812,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=2eac07af-5769-4a25-a8c9-8fc3e725cfdb&sid=641c0365-deca-4b14-8ff6-a2c880141bf8",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5016,7 +4835,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=2eac07af-5769-4a25-a8c9-8fc3e725cfdb&sid=81d07251-e79c-4d9f-bc85-88848255c209",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5039,7 +4858,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=2eac07af-5769-4a25-a8c9-8fc3e725cfdb&sid=867d2b02-4da6-4902-b8a8-c0dfa193a060",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5062,7 +4881,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=2eac07af-5769-4a25-a8c9-8fc3e725cfdb&sid=9316036f-abf3-4041-aa4a-94eadc29a320",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5085,7 +4904,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=226711b4-4411-40d6-af6f-c8686dbf5af5&sid=12644648-873f-4452-9d8e-0ed44715ca5b",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5108,7 +4927,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=226711b4-4411-40d6-af6f-c8686dbf5af5&sid=26bf4b6b-6cc2-4b2b-a8f3-ed7d6a021333",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5131,7 +4950,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=226711b4-4411-40d6-af6f-c8686dbf5af5&sid=90652596-b1e2-47e8-9635-15a9c4b03048",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5154,7 +4973,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=226711b4-4411-40d6-af6f-c8686dbf5af5&sid=18254fa3-7aa2-4107-b286-2b3268cf9c20",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5177,7 +4996,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=226711b4-4411-40d6-af6f-c8686dbf5af5&sid=119d6026-bb97-4e1a-8131-beaf958e3fec",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5200,7 +5019,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=a3ba36a6-56e2-4dd9-af86-753d4a6ca426&sid=ec1aeccb-46a4-43a6-9851-04c1a91fc6b5",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5223,7 +5042,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=a3ba36a6-56e2-4dd9-af86-753d4a6ca426&sid=c0c81ebb-d15c-4f7e-8388-c81ef4cf8040",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5246,7 +5065,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=a3ba36a6-56e2-4dd9-af86-753d4a6ca426&sid=7c87f4a4-efdc-4485-af33-86ba2e25ff7f",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5269,7 +5088,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=a3ba36a6-56e2-4dd9-af86-753d4a6ca426&sid=fd842cb8-9aa5-4ebe-b3c3-a171080f5090",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5292,7 +5111,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=a3ba36a6-56e2-4dd9-af86-753d4a6ca426&sid=4fb85957-220f-4ba4-b1fa-82a3e760db23",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5315,7 +5134,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=cf8ae2b6-1fd3-4ffa-abc4-8d3fdc88ef11&sid=e9773b69-12c6-4a07-aa5d-7b23a91e68ba",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5338,7 +5157,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=cf8ae2b6-1fd3-4ffa-abc4-8d3fdc88ef11&sid=60b42c6f-636a-4d20-bb2f-d493edff25b8",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5361,7 +5180,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=cf8ae2b6-1fd3-4ffa-abc4-8d3fdc88ef11&sid=9eaba54f-e504-4781-8f00-309654edf98c",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5384,7 +5203,7 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=cf8ae2b6-1fd3-4ffa-abc4-8d3fdc88ef11&sid=dda17b8d-458e-4feb-a500-03e53891f680",
-        "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
         "venueSource": "funny"
       }
     },
@@ -5407,6 +5226,29 @@
         "source": "Official Westport Funny Bone calendar",
         "sourceUrl": "https://stlouisfunnybone.com/events",
         "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=cf8ae2b6-1fd3-4ffa-abc4-8d3fdc88ef11&sid=49469220-994c-4768-a72c-deac0d96cabb",
+        "sourceCheckedAt": "2026-12-20T12:06:48.854499+00:00",
+        "venueSource": "funny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.4477,
+          38.701
+        ]
+      },
+      "properties": {
+        "id": "venue-comedy:funny:4e6b5fa638feba09:2026-12-20T19:30:00-06:00",
+        "title": "Auggie Smith",
+        "start": "2026-12-20T19:30:00-06:00",
+        "expiresAt": "2026-12-21T00:00:00-06:00",
+        "description": "Westport Funny Bone · Check the official listing for tickets, admission requirements and changes.",
+        "address": "Westport Funny Bone, 614 West Port Plaza, St. Louis, MO",
+        "source": "Official Westport Funny Bone calendar",
+        "sourceUrl": "https://stlouisfunnybone.com/events",
+        "url": "https://standupmedia.com/newreservations/?club=718bd264-309b-4fa0-a6fa-0b93455f88d0&c=4d4b3bbf-fda1-4d22-9e43-fc78500ec9ee&sid=e69aeefa-3bd8-4782-b46b-a09b1c33e80e",
         "sourceCheckedAt": "2026-12-19T12:01:39.903018+00:00",
         "venueSource": "funny"
       }

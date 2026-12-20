@@ -81,6 +81,11 @@ def parse_slsc_upcoming(text):
   result.append(feature(m[1].strip(),start,'Saint Louis Science Center OMNIMAX',[-90.2706523,38.6289444],url,'slsc-upcoming','Saint Louis Science Center official calendar',address='5050 Oakland Ave, St. Louis, MO 63110',screenFormat='OMNIMAX'))
  return result
 
+def partial_source(group,rows):
+ # A 200 response with no future bulk-calendar rows is not authoritative when
+ # the Science Center's own upcoming widget still publishes OMNIMAX sessions.
+ return group=='slsc' and not any(future(f) for f in rows)
+
 def main():
  old=read('movie-screenings.json');features=list(read('movie-reviewed.json')['features']);health=[];successful=set();updates=[]
  jobs=[('fever:'+slug+':'+str(TODAY+dt.timedelta(days=i)),FEVER+slug+'?date='+str(TODAY+dt.timedelta(days=i)),lambda text,s=slug,d=str(TODAY+dt.timedelta(days=i)):parse_fever(text,s,d)) for slug in THEATERS for i in range(8)]
@@ -88,15 +93,22 @@ def main():
  def run(job):
   group,url,parse=job
   try:
-   rows=parse(get(url));return group,rows,{'source':group,'url':url,'status':'ok','count':sum(future(f) for f in rows),'checkedAt':CHECKED}
+   rows=parse(get(url))
+   if partial_source(group,rows):
+    return group,[],{'source':group,'url':url,'status':'partial','count':0,'warning':'Bulk OMNIMAX calendar returned no future rows; retaining still-future last-good rows without renewing verification time.','attemptedAt':CHECKED}
+   return group,rows,{'source':group,'url':url,'status':'ok','count':sum(future(f) for f in rows),'checkedAt':CHECKED}
   except Exception as e:return group,[],{'source':group,'url':url,'status':'failed','error':str(e)[:180],'attemptedAt':CHECKED}
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
   for group,rows,status in pool.map(run,jobs):
    health.append(status)
    if status['status']=='ok':successful.add(group);updates+=rows
+ retained={}
  for f in old.get('features',[]):
   group=f.get('properties',{}).get('refreshGroup','')
-  if group and not group.startswith('reviewed:') and group not in successful:features.append(f)
+  if group and not group.startswith('reviewed:') and group not in successful:
+   features.append(f);retained[group]=retained.get(group,0)+1
+ for status in health:
+  if status['source'] in retained:status['retainedCount']=retained[status['source']]
  features+=updates;unique={}
  for f in features:
   if not future(f) or excluded_venue(f.get('properties',{})):continue
@@ -106,5 +118,5 @@ def main():
  if not features:raise SystemExit('No future verified screenings; not replacing snapshot')
  out={'type':'FeatureCollection','generatedAt':CHECKED,'coverage':'Partial independent/local cinema coverage across St. Louis City and County. Only published film screenings; no undated theater pins. OMNIMAX recurring schedules are partial.','sources':health,'features':features}
  (ROOT/'movie-screenings.json').write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n')
- print(json.dumps({'screenings':len(features),'venues':sorted({f['properties']['venue'] for f in features}),'successfulSources':len(successful),'failedSources':sum(x['status']=='failed' for x in health)}))
+ print(json.dumps({'screenings':len(features),'venues':sorted({f['properties']['venue'] for f in features}),'successfulSources':len(successful),'partialSources':sum(x['status']=='partial' for x in health),'failedSources':sum(x['status']=='failed' for x in health)}))
 if __name__=='__main__':main()
