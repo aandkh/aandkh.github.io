@@ -2182,6 +2182,23 @@
       "title": "Suspect indicted in connection with downtown St. Louis homicide",
       "url": "https://www.firstalert4.com/2026/12/19/suspect-indicted-connection-with-downtown-st-louis-homicide/"
     },
+    "https://www.firstalert4.com/2026/12/20/man-killed-early-saturday-morning-shooting-north-county/": {
+      "changedAt": "2026-12-21T12:03:46.629238+00:00",
+      "discoveredAt": "2026-12-21T12:03:46.629238+00:00",
+      "publishedAt": "2026-12-20T22:18:53+00:00",
+      "review": {
+        "checkedAt": "2026-12-21T12:10:15.830114+00:00",
+        "disposition": "mapped",
+        "note": "Verified occurrence, death, and Cameron Road discovery area; mapped with explicit notice that police reported the shooting occurred at an unknown different location.",
+        "revision": "df966000b0c29634249c4ead60f4c94d8bc0bd39834b00e23ad1854086128302"
+      },
+      "revision": "df966000b0c29634249c4ead60f4c94d8bc0bd39834b00e23ad1854086128302",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Man killed in early Saturday morning shooting in North County",
+      "url": "https://www.firstalert4.com/2026/12/20/man-killed-early-saturday-morning-shooting-north-county/"
+    },
     "https://www.firstalert4.com/2026/12/20/man-killed-head-on-crash-flordell-hills/": {
       "changedAt": "2026-12-20T12:03:31.813742+00:00",
       "discoveredAt": "2026-12-20T12:03:31.813742+00:00",
@@ -2215,11 +2232,29 @@
       ],
       "title": "1 dead, 3 injured in Spanish Lake crash",
       "url": "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/"
+    },
+    "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/": {
+      "changedAt": "2026-12-21T12:03:46.629238+00:00",
+      "discoveredAt": "2026-12-21T12:03:46.629238+00:00",
+      "publishedAt": "2026-12-21T11:23:06+00:00",
+      "review": {
+        "checkedAt": "2026-12-21T12:10:15.679001+00:00",
+        "disposition": "mapped",
+        "note": "Verified occurrence, critical injury outcome, public crash intersection, and unresolved ballistic evidence; added stable City incident ID.",
+        "revision": "326037e1f8c1fb09ab33f5d2155d736e5a18cd03dac7bbb941f895a689ac0ef4"
+      },
+      "revision": "326037e1f8c1fb09ab33f5d2155d736e5a18cd03dac7bbb941f895a689ac0ef4",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man in 60s in critical condition after crash, ballistic damage found on car door",
+      "url": "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/20/man-killed-early-saturday-morning-shooting-north-county/",
         "https://www.firstalert4.com/2026/12/20/volunteers-lay-thousands-wreaths-jefferson-barracks-ahead-christmas/",
         "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/",
         "https://www.firstalert4.com/2026/12/20/man-killed-head-on-crash-flordell-hills/",
@@ -2238,18 +2273,18 @@
         "https://www.firstalert4.com/2026/12/15/wet-roads-could-turn-icy-overnight-temperatures-drop/",
         "https://www.firstalert4.com/2026/12/14/st-louis-lambert-international-airport-names-new-director/",
         "https://www.firstalert4.com/2026/12/14/bennett-project-holiday-shop-supports-families-facing-pediatric-cancer/",
-        "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/",
-        "https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/"
+        "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/"
       ],
-      "contentChangedAt": "2026-12-20T12:03:31.813742+00:00",
-      "etag": "W/\"1095e-CfrJxkb8BKKMR1fLdSpyBcyfox4\"",
-      "lastModified": "Sun, 20 Dec 2026 12:03:35 GMT",
-      "latestPublishedAt": "2026-12-20T05:28:08+00:00",
-      "oldestPublishedAt": "2026-12-13T03:58:12+00:00",
+      "contentChangedAt": "2026-12-21T12:03:46.629238+00:00",
+      "etag": "W/\"1030e-16ebyTxx2msoVYGKhiNW4ZEg8ZA\"",
+      "lastModified": "Mon, 21 Dec 2026 12:03:50 GMT",
+      "latestPublishedAt": "2026-12-20T22:18:53+00:00",
+      "oldestPublishedAt": "2026-12-13T04:44:22+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/",
         "https://www.firstalert4.com/2026/12/19/suspect-indicted-connection-with-downtown-st-louis-homicide/",
         "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/",
         "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/",
@@ -2268,14 +2303,13 @@
         "https://www.firstalert4.com/2026/12/16/former-apartment-executive-pleads-guilty-federal-fraud-charges/",
         "https://www.firstalert4.com/2026/12/16/watch-escaped-inmate-indiana-arrested-eureka-mo-walmart-parking-lot/",
         "https://www.firstalert4.com/2026/12/15/police-man-stole-pickup-truck-with-snowplow-midtown-topgolf/",
-        "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/",
-        "https://www.firstalert4.com/2026/12/14/sheriffs-office-warns-scammers-impersonating-law-enforcement/"
+        "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/"
       ],
-      "contentChangedAt": "2026-12-20T12:03:31.813742+00:00",
-      "etag": "W/\"ded5-UGujd4N+UGP9PZuPfFqr5YjIds4\"",
-      "lastModified": "Sun, 20 Dec 2026 12:03:01 GMT",
-      "latestPublishedAt": "2026-12-19T23:15:48+00:00",
-      "oldestPublishedAt": "2026-12-14T20:18:22+00:00",
+      "contentChangedAt": "2026-12-21T12:03:46.629238+00:00",
+      "etag": "W/\"d849-ddZ6OqpY6UCzBNoyY+McOYfkS0U\"",
+      "lastModified": "Mon, 21 Dec 2026 12:03:56 GMT",
+      "latestPublishedAt": "2026-12-21T11:23:06+00:00",
+      "oldestPublishedAt": "2026-12-14T22:11:03+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
