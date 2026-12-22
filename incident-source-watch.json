@@ -2233,27 +2233,133 @@
       "title": "1 dead, 3 injured in Spanish Lake crash",
       "url": "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/"
     },
-    "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/": {
-      "changedAt": "2026-12-21T12:03:46.629238+00:00",
-      "discoveredAt": "2026-12-21T12:03:46.629238+00:00",
-      "publishedAt": "2026-12-21T11:23:06+00:00",
+    "https://www.firstalert4.com/2026/12/21/felon-spend-decades-prison-shooting-officer-during-chase/": {
+      "changedAt": "2026-12-22T12:04:37.165089+00:00",
+      "discoveredAt": "2026-12-22T12:04:37.165089+00:00",
+      "publishedAt": "2026-12-21T20:40:17+00:00",
       "review": {
-        "checkedAt": "2026-12-21T12:10:15.679001+00:00",
-        "disposition": "mapped",
-        "note": "Verified occurrence, critical injury outcome, public crash intersection, and unresolved ballistic evidence; added stable City incident ID.",
-        "revision": "326037e1f8c1fb09ab33f5d2155d736e5a18cd03dac7bbb941f895a689ac0ef4"
+        "checkedAt": "2026-12-22T12:11:53.166272+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed article; the February chase and shots occurred in Centralia and Washington County, Illinois, outside the maintained City and County incident region.",
+        "revision": "d33984eae36aed11bc93cf1179d5d1e7dd6310d63cefb6d05e1fe4ba55997566"
       },
-      "revision": "326037e1f8c1fb09ab33f5d2155d736e5a18cd03dac7bbb941f895a689ac0ef4",
+      "revision": "d33984eae36aed11bc93cf1179d5d1e7dd6310d63cefb6d05e1fe4ba55997566",
       "sources": [
         "firstalert-crime"
       ],
-      "title": "Man in 60s in critical condition after crash, ballistic damage found on car door",
+      "title": "Felon to spend decades in prison for shooting at officer during chase",
+      "url": "https://www.firstalert4.com/2026/12/21/felon-spend-decades-prison-shooting-officer-during-chase/"
+    },
+    "https://www.firstalert4.com/2026/12/21/fight-investigation-east-st-louis-leads-child-sexual-abuse-material-charge/": {
+      "changedAt": "2026-12-22T12:04:37.165089+00:00",
+      "discoveredAt": "2026-12-22T12:04:37.165089+00:00",
+      "publishedAt": "2026-12-21T18:24:37+00:00",
+      "review": {
+        "checkedAt": "2026-12-22T12:11:53.753611+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed article; the reported investigation is in East St. Louis and Cahokia Heights, Illinois, outside the maintained City and County region.",
+        "revision": "34bcc3ad6350dae031e418132307aa7c414555fbaf6f93aa87b477dbb7f7104f"
+      },
+      "revision": "34bcc3ad6350dae031e418132307aa7c414555fbaf6f93aa87b477dbb7f7104f",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Fight investigation in East St. Louis leads to child sexual abuse material charge",
+      "url": "https://www.firstalert4.com/2026/12/21/fight-investigation-east-st-louis-leads-child-sexual-abuse-material-charge/"
+    },
+    "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/": {
+      "changedAt": "2026-12-22T12:04:37.165089+00:00",
+      "discoveredAt": "2026-12-21T12:03:46.629238+00:00",
+      "publishedAt": "2026-12-21T18:13:09+00:00",
+      "review": {
+        "checkedAt": "2026-12-22T12:11:53.957010+00:00",
+        "disposition": "mapped",
+        "note": "Reviewed changed article and the official SLMPD release; corrected the stable Greater Ville record to a shooting and crash with multiple reported gunshot wounds and critical injury.",
+        "revision": "f06114bd818a7d4979112d4b8ca55d6997f3b5fb1aa4840b784cb6ddaea0356e"
+      },
+      "revision": "f06114bd818a7d4979112d4b8ca55d6997f3b5fb1aa4840b784cb6ddaea0356e",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man found shot in crashed car in north St. Louis; police investigating",
       "url": "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/"
+    },
+    "https://www.firstalert4.com/2026/12/21/ozarks-unsolved-springfield-police-release-composite-unidentified-2-decade-old-remains-case/": {
+      "changedAt": "2026-12-22T12:04:37.165089+00:00",
+      "discoveredAt": "2026-12-22T12:04:37.165089+00:00",
+      "publishedAt": "2026-12-21T19:24:12+00:00",
+      "review": {
+        "checkedAt": "2026-12-22T12:11:53.571259+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed article; the unidentified-remains case is in Springfield, Missouri, outside the maintained City and County region.",
+        "revision": "533df6f8e7afd02c3104bb17fc1dab520abb4b31b8dab731eb0e47d437c9250d"
+      },
+      "revision": "533df6f8e7afd02c3104bb17fc1dab520abb4b31b8dab731eb0e47d437c9250d",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Ozarks Unsolved: Springfield Police release composite in unidentified 2-decade-old remains case",
+      "url": "https://www.firstalert4.com/2026/12/21/ozarks-unsolved-springfield-police-release-composite-unidentified-2-decade-old-remains-case/"
+    },
+    "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/": {
+      "changedAt": "2026-12-22T12:04:37.165089+00:00",
+      "discoveredAt": "2026-12-22T12:04:37.165089+00:00",
+      "publishedAt": "2026-12-21T22:34:55+00:00",
+      "review": {
+        "checkedAt": "2026-12-22T12:11:52.959082+00:00",
+        "disposition": "already-mapped",
+        "note": "Reviewed the changed article; the November 5 Wellston police-caused death is already archived as incident:county-wellston-sutter with the official County source and explicit fatality attribution.",
+        "revision": "3d62c18c9cac0db4c791a4e88311fbac6740d930695caa4491be02ef3b1cfe80"
+      },
+      "revision": "3d62c18c9cac0db4c791a4e88311fbac6740d930695caa4491be02ef3b1cfe80",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "Police release video of fatal police shooting at Wellston salvage yard",
+      "url": "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/"
+    },
+    "https://www.firstalert4.com/2026/12/21/police-troy-missouri-woman-forced-child-run-down-road-without-coat-winter-weather/": {
+      "changedAt": "2026-12-22T12:04:37.165089+00:00",
+      "discoveredAt": "2026-12-22T12:04:37.165089+00:00",
+      "publishedAt": "2026-12-21T16:30:49+00:00",
+      "review": {
+        "checkedAt": "2026-12-22T12:11:54.149080+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed article; the alleged abuse occurred in Troy, Missouri, outside the maintained City and County region.",
+        "revision": "cfa193b8a9276f3cb3f7b01f9811421fd37298bd020564c0b96644ab4977eaf4"
+      },
+      "revision": "cfa193b8a9276f3cb3f7b01f9811421fd37298bd020564c0b96644ab4977eaf4",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Police: Troy, Missouri, woman forced child to run down road without coat in winter weather",
+      "url": "https://www.firstalert4.com/2026/12/21/police-troy-missouri-woman-forced-child-run-down-road-without-coat-winter-weather/"
+    },
+    "https://www.firstalert4.com/2026/12/21/sentence-handed-down-2025-shooting-death-st-louis/": {
+      "changedAt": "2026-12-22T12:04:37.165089+00:00",
+      "discoveredAt": "2026-12-22T12:04:37.165089+00:00",
+      "publishedAt": "2026-12-21T20:33:21+00:00",
+      "review": {
+        "checkedAt": "2026-12-22T12:11:53.342203+00:00",
+        "disposition": "historical-followup",
+        "note": "Reviewed article; this is a sentencing follow-up for a March 30, 2025 homicide, not a new or corrected current incident.",
+        "revision": "00c7950fb7daf29b2c7f8d6591ad74da16d19edb9eda63afc6af99ecf4700d35"
+      },
+      "revision": "00c7950fb7daf29b2c7f8d6591ad74da16d19edb9eda63afc6af99ecf4700d35",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Sentence handed down in 2025 shooting death in St. Louis",
+      "url": "https://www.firstalert4.com/2026/12/21/sentence-handed-down-2025-shooting-death-st-louis/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/22/former-county-dph-leader-sues-alleging-retaliation-discrimination-based-race-sex/",
+        "https://www.firstalert4.com/2026/12/22/long-lines-slow-in-person-property-tax-payments-st-louis-county-deadline-approaches/",
+        "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/",
         "https://www.firstalert4.com/2026/12/20/man-killed-early-saturday-morning-shooting-north-county/",
         "https://www.firstalert4.com/2026/12/20/volunteers-lay-thousands-wreaths-jefferson-barracks-ahead-christmas/",
         "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/",
@@ -2270,21 +2376,24 @@
         "https://www.firstalert4.com/2026/12/16/market-olive-grows-u-city-starts-putting-tax-dollars-back-into-community/",
         "https://www.firstalert4.com/2026/12/15/bridgeton-police-officer-injured-by-sliding-car-while-investigating-previous-crash/",
         "https://www.firstalert4.com/2026/12/15/crash-closes-northbound-i-170-near-airport-road/",
-        "https://www.firstalert4.com/2026/12/15/wet-roads-could-turn-icy-overnight-temperatures-drop/",
-        "https://www.firstalert4.com/2026/12/14/st-louis-lambert-international-airport-names-new-director/",
-        "https://www.firstalert4.com/2026/12/14/bennett-project-holiday-shop-supports-families-facing-pediatric-cancer/",
-        "https://www.firstalert4.com/2026/12/13/eureka-police-partner-with-ice-sparking-concerns-community/"
+        "https://www.firstalert4.com/2026/12/15/wet-roads-could-turn-icy-overnight-temperatures-drop/"
       ],
-      "contentChangedAt": "2026-12-21T12:03:46.629238+00:00",
-      "etag": "W/\"1030e-16ebyTxx2msoVYGKhiNW4ZEg8ZA\"",
-      "lastModified": "Mon, 21 Dec 2026 12:03:50 GMT",
-      "latestPublishedAt": "2026-12-20T22:18:53+00:00",
-      "oldestPublishedAt": "2026-12-13T04:44:22+00:00",
+      "contentChangedAt": "2026-12-22T12:04:37.165089+00:00",
+      "etag": "W/\"12062-uloRMaUiWeky919J23iFAmWN0W8\"",
+      "lastModified": "Tue, 22 Dec 2026 12:04:42 GMT",
+      "latestPublishedAt": "2026-12-22T01:58:10+00:00",
+      "oldestPublishedAt": "2026-12-15T04:30:56+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/",
+        "https://www.firstalert4.com/2026/12/21/felon-spend-decades-prison-shooting-officer-during-chase/",
+        "https://www.firstalert4.com/2026/12/21/sentence-handed-down-2025-shooting-death-st-louis/",
+        "https://www.firstalert4.com/2026/12/21/ozarks-unsolved-springfield-police-release-composite-unidentified-2-decade-old-remains-case/",
+        "https://www.firstalert4.com/2026/12/21/fight-investigation-east-st-louis-leads-child-sexual-abuse-material-charge/",
         "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/",
+        "https://www.firstalert4.com/2026/12/21/police-troy-missouri-woman-forced-child-run-down-road-without-coat-winter-weather/",
         "https://www.firstalert4.com/2026/12/19/suspect-indicted-connection-with-downtown-st-louis-homicide/",
         "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/",
         "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/",
@@ -2297,19 +2406,13 @@
         "https://www.firstalert4.com/2026/12/17/2-inmates-charged-alleging-crimes-inside-federal-prison/",
         "https://www.firstalert4.com/2026/12/16/st-louis-county-man-convicted-killing-neighbors-puppy/",
         "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
-        "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
-        "https://www.firstalert4.com/2026/12/16/sentence-handed-down-man-st-louis-toddlers-death/",
-        "https://www.firstalert4.com/2026/12/16/st-louis-county-felon-sentenced-after-claiming-be-part-unauthorized-military/",
-        "https://www.firstalert4.com/2026/12/16/former-apartment-executive-pleads-guilty-federal-fraud-charges/",
-        "https://www.firstalert4.com/2026/12/16/watch-escaped-inmate-indiana-arrested-eureka-mo-walmart-parking-lot/",
-        "https://www.firstalert4.com/2026/12/15/police-man-stole-pickup-truck-with-snowplow-midtown-topgolf/",
-        "https://www.firstalert4.com/2026/12/14/teen-with-knife-shot-killed-by-ofallon-mo-officer-had-called-911-himself-police-say/"
+        "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/"
       ],
-      "contentChangedAt": "2026-12-21T12:03:46.629238+00:00",
-      "etag": "W/\"d849-ddZ6OqpY6UCzBNoyY+McOYfkS0U\"",
-      "lastModified": "Mon, 21 Dec 2026 12:03:56 GMT",
-      "latestPublishedAt": "2026-12-21T11:23:06+00:00",
-      "oldestPublishedAt": "2026-12-14T22:11:03+00:00",
+      "contentChangedAt": "2026-12-22T12:04:37.165089+00:00",
+      "etag": "W/\"f875-l0NVWxZeugaMGP/bgcqIo2BsREU\"",
+      "lastModified": "Tue, 22 Dec 2026 12:04:47 GMT",
+      "latestPublishedAt": "2026-12-21T22:34:55+00:00",
+      "oldestPublishedAt": "2026-12-16T22:42:55+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

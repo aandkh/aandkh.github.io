@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-21T12:08:19+00:00",
+  "reviewedAt": "2026-12-22T12:11:36.730399+00:00",
   "features": [
     {
       "type": "Feature",
@@ -4139,23 +4139,23 @@
       "geometry": {"type": "Point", "coordinates": [-90.242, 38.668]},
       "properties": {
         "id": "incident:city-taylor-elmbank-critical-crash-20261221",
-        "title": "Critical-injury crash · Taylor and Elmbank",
+        "title": "Critical shooting and crash · Greater Ville",
         "incidentAt": "2026-12-21T01:45:00-06:00",
         "incidentDate": "2026-12-21",
         "incidentTimeAccuracy": "reported approximate local time",
-        "incidentKind": "crash",
-        "incidentTypes": ["crash"],
-        "description": "St. Louis police reported finding a man unconscious but breathing after his car struck a concrete barrier and then a parked car near Taylor and Elmbank avenues. The man was taken to a hospital in critical and unstable condition. Police reported ballistic damage on the driver's door and said the events leading to the crash remained under investigation; the available report did not state that the driver had been shot.",
-        "address": "Taylor Avenue at Elmbank Avenue, St. Louis, MO",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting", "crash"],
+        "description": "SLMPD reported that a 66-year-old man was found inside a wrecked vehicle with multiple gunshot wounds after the vehicle struck parked cars in the 3200 block of North Taylor Avenue. The vehicle had ballistic damage before the crash. The man was hospitalized in critical and unstable condition, and detectives were investigating what led to the shooting.",
+        "address": "3200 block of N Taylor Avenue, St. Louis, MO",
         "reportingAgency": "SLMPD",
-        "sourceId": "city-reviewed-news",
-        "source": "First Alert 4 · SLMPD reporting",
-        "url": "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/",
-        "sourceUrl": "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/",
-        "sourceCheckedAt": "2026-12-21T12:08:19+00:00",
+        "sourceId": "city-releases",
+        "source": "SLMPD",
+        "url": "https://slmpd.org/man-in-critical-condition-after-shooting-in-the-greater-ville/",
+        "sourceUrl": "https://slmpd.org/man-in-critical-condition-after-shooting-in-the-greater-ville/",
+        "sourceCheckedAt": "2026-12-22T12:11:36.730399+00:00",
         "jurisdiction": "city",
-        "locationAccuracy": "Approximate reported public intersection, rounded to about 100 m; not an exact crash position.",
-        "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Taylor+Ave+and+Elmbank+Ave%2C+St.+Louis%2C+MO&benchmark=Public_AR_Current&format=json",
+        "locationAccuracy": "Approximate reported public block, rounded to about 100 m; not an exact shooting or crash position.",
+        "locationSourceUrl": "https://slmpd.org/man-in-critical-condition-after-shooting-in-the-greater-ville/",
         "color": "#ed5900",
         "injuries": 1,
         "vehicles": 2,
@@ -4351,14 +4351,70 @@
         "locationSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=18000+Edison+Ave%2C+Chesterfield%2C+MO&benchmark=Public_AR_Current&format=json",
         "color": "#c52f73"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.228, 38.630]},
+      "properties": {
+        "id": "incident:city-i64-compton-fatal-pedestrian-crash-20261214",
+        "title": "Fatal pedestrian crash · I-64 near South Compton",
+        "incidentAt": "2026-12-14T20:00:00-06:00",
+        "incidentDate": "2026-12-14",
+        "incidentTimeAccuracy": "reported approximate local time",
+        "incidentKind": "crash",
+        "incidentTypes": ["crash"],
+        "description": "SLMPD reported that a pedestrian was in the eastbound lanes of Interstate 64 just past South Compton Avenue when a box truck struck him. The pedestrian was pronounced dead at the scene. The truck driver remained and cooperated with investigators.",
+        "address": "I-64 eastbound near S Compton Avenue, St. Louis, MO",
+        "reportingAgency": "SLMPD Accident Reconstruction",
+        "sourceId": "city-releases",
+        "source": "SLMPD",
+        "url": "https://slmpd.org/pedestrian-struck-killed-on-i-64-in-midtown/",
+        "sourceUrl": "https://slmpd.org/pedestrian-struck-killed-on-i-64-in-midtown/",
+        "sourceCheckedAt": "2026-12-22T12:11:36.730399+00:00",
+        "jurisdiction": "city",
+        "locationAccuracy": "Approximate reported highway area, rounded to about 100 m; not an exact impact position.",
+        "locationSourceUrl": "https://slmpd.org/pedestrian-struck-killed-on-i-64-in-midtown/",
+        "color": "#ed5900",
+        "deaths": 1,
+        "vehicles": 1,
+        "severity": "fatal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.315, 38.601]},
+      "properties": {
+        "id": "incident:city-wellington-fatal-pedestrian-crash-20261210",
+        "title": "Fatal pedestrian crash · Wellington Avenue rail yard",
+        "incidentAt": "2026-12-10T15:30:00-06:00",
+        "incidentDate": "2026-12-10",
+        "incidentTimeAccuracy": "reported approximate local time",
+        "incidentKind": "crash",
+        "incidentTypes": ["crash"],
+        "description": "SLMPD reported that a man walked in front of the left rear axle of a semi-truck as the truck pulled forward in a lot in the 3500 block of Wellington Avenue. He was hospitalized in critical and unstable condition and was later reported deceased.",
+        "address": "3500 block of Wellington Avenue, St. Louis, MO",
+        "reportingAgency": "SLMPD Accident Reconstruction",
+        "sourceId": "city-releases",
+        "source": "SLMPD",
+        "url": "https://slmpd.org/man-struck-by-vehicle-in-ellendale/",
+        "sourceUrl": "https://slmpd.org/man-struck-by-vehicle-in-ellendale/",
+        "sourceCheckedAt": "2026-12-22T12:11:36.730399+00:00",
+        "jurisdiction": "city",
+        "locationAccuracy": "Approximate reported public industrial property, rounded to about 100 m; not an exact impact position.",
+        "locationSourceUrl": "https://slmpd.org/man-struck-by-vehicle-in-ellendale/",
+        "color": "#ed5900",
+        "deaths": 1,
+        "vehicles": 1,
+        "severity": "fatal"
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-12-21T12:08:19+00:00",
-    "county-releases": "2026-12-21T12:08:19+00:00",
-    "city-releases": "2026-12-21T12:08:19+00:00",
-    "county-chesterfield-bulletins": "2026-12-21T12:08:19+00:00",
-    "city-reviewed-news": "2026-12-21T12:08:19+00:00"
+    "county-reviewed-news": "2026-12-22T12:11:36.730399+00:00",
+    "county-releases": "2026-12-22T12:11:36.730399+00:00",
+    "city-releases": "2026-12-22T12:11:36.730399+00:00",
+    "county-chesterfield-bulletins": "2026-12-22T12:11:36.730399+00:00",
+    "city-reviewed-news": "2026-12-22T12:11:36.730399+00:00"
   },
   "sourceReviewDetails": {
     "county-chesterfield-bulletins": {
