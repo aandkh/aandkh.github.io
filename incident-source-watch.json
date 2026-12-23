@@ -2352,11 +2352,100 @@
       ],
       "title": "Sentence handed down in 2025 shooting death in St. Louis",
       "url": "https://www.firstalert4.com/2026/12/21/sentence-handed-down-2025-shooting-death-st-louis/"
+    },
+    "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/": {
+      "changedAt": "2026-12-23T12:04:14.008675+00:00",
+      "discoveredAt": "2026-12-23T12:04:14.008675+00:00",
+      "publishedAt": "2026-12-22T21:20:09+00:00",
+      "review": {
+        "checkedAt": "2026-12-23T12:11:58.541289+00:00",
+        "disposition": "mapped",
+        "note": "Reviewed article; verified December 20 shooting at the public Monarch Drive and Chambers Road bus-stop area and added stable incident ID incident:county-monarch-chambers-shooting-20261220.",
+        "revision": "bb343ce6ce1f4ce9aa1c96ce8198c6951325f8d9af27ff0afc89d498795c0750"
+      },
+      "revision": "bb343ce6ce1f4ce9aa1c96ce8198c6951325f8d9af27ff0afc89d498795c0750",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "Man faces charges for shooting woman during argument",
+      "url": "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/"
+    },
+    "https://www.firstalert4.com/2026/12/22/police-investigating-after-officer-involved-shooting-lebanon-ill/": {
+      "changedAt": "2026-12-23T12:04:14.008675+00:00",
+      "discoveredAt": "2026-12-23T12:04:14.008675+00:00",
+      "publishedAt": "2026-12-22T22:19:10+00:00",
+      "review": {
+        "checkedAt": "2026-12-23T12:11:58.717027+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed article; the police-caused death occurred in Lebanon, Illinois, outside the maintained St. Louis City and County region.",
+        "revision": "43922aa1dca2af369c581b58e89ea6f2799aa11956c5de44e7f66f46f9ef55cf"
+      },
+      "revision": "43922aa1dca2af369c581b58e89ea6f2799aa11956c5de44e7f66f46f9ef55cf",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man shot, killed by police after attacking officer with ‘sharp tool’ in St. Clair County",
+      "url": "https://www.firstalert4.com/2026/12/22/police-investigating-after-officer-involved-shooting-lebanon-ill/"
+    },
+    "https://www.firstalert4.com/2026/12/22/woman-critically-injured-north-st-louis-shooting/": {
+      "changedAt": "2026-12-23T12:04:14.008675+00:00",
+      "discoveredAt": "2026-12-23T12:04:14.008675+00:00",
+      "publishedAt": "2026-12-22T15:47:32+00:00",
+      "review": {
+        "checkedAt": "2026-12-23T12:11:58.804550+00:00",
+        "disposition": "mapped",
+        "note": "Reviewed article and official SLMPD release; verified the December 21 critical Academy shooting and added stable incident ID incident:city-maple-academy-shooting-20261221.",
+        "revision": "8a1749776cd5887fb761dadc3fe5493f9dd96a94d79641b8873a3f06808ef932"
+      },
+      "revision": "8a1749776cd5887fb761dadc3fe5493f9dd96a94d79641b8873a3f06808ef932",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Woman critically injured in north St. Louis shooting",
+      "url": "https://www.firstalert4.com/2026/12/22/woman-critically-injured-north-st-louis-shooting/"
+    },
+    "https://www.firstalert4.com/2026/12/23/family-dellwood-man-asks-driver-come-forward-after-hit-and-run-chambers-road/": {
+      "changedAt": "2026-12-23T12:04:14.008675+00:00",
+      "discoveredAt": "2026-12-23T12:04:14.008675+00:00",
+      "publishedAt": "2026-12-23T04:21:42+00:00",
+      "review": {
+        "checkedAt": "2026-12-23T12:11:58.896108+00:00",
+        "disposition": "mapped",
+        "note": "Reviewed article; verified the December 13 Chambers Road hit-and-run and later reported death, added stable incident ID incident:county-dellwood-chambers-fatal-hit-run-20261213.",
+        "revision": "ede913b7235ab236b4250a3324593925e1bd68f3d2073be7058bdf8c1f993cd8"
+      },
+      "revision": "ede913b7235ab236b4250a3324593925e1bd68f3d2073be7058bdf8c1f993cd8",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Family of Dellwood man asks driver to come forward after hit-and-run on Chambers Road",
+      "url": "https://www.firstalert4.com/2026/12/23/family-dellwood-man-asks-driver-come-forward-after-hit-and-run-chambers-road/"
+    },
+    "https://www.firstalert4.com/2026/12/23/new-haven-man-accused-abusing-his-elderly-parents/": {
+      "changedAt": "2026-12-23T12:04:14.008675+00:00",
+      "discoveredAt": "2026-12-23T12:04:14.008675+00:00",
+      "publishedAt": "2026-12-23T00:49:12+00:00",
+      "review": {
+        "checkedAt": "2026-12-23T12:11:59.001385+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed article; the alleged abuse occurred in New Haven, Franklin County, outside the maintained St. Louis City and County region.",
+        "revision": "8306b73e68fdcb4ae35bef002424d37e78013aa78c3b5a15267ecfec5ed79c9f"
+      },
+      "revision": "8306b73e68fdcb4ae35bef002424d37e78013aa78c3b5a15267ecfec5ed79c9f",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "New Haven man accused of abusing his elderly parents",
+      "url": "https://www.firstalert4.com/2026/12/23/new-haven-man-accused-abusing-his-elderly-parents/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/23/st-louis-county-sees-more-flu-covid-cases-than-last-year/",
+        "https://www.firstalert4.com/2026/12/23/family-dellwood-man-asks-driver-come-forward-after-hit-and-run-chambers-road/",
+        "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/",
         "https://www.firstalert4.com/2026/12/22/former-county-dph-leader-sues-alleging-retaliation-discrimination-based-race-sex/",
         "https://www.firstalert4.com/2026/12/22/long-lines-slow-in-person-property-tax-payments-st-louis-county-deadline-approaches/",
         "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/",
@@ -2373,20 +2462,21 @@
         "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
         "https://www.firstalert4.com/2026/12/16/mid-america-adventure-retheme-dc-rides-rename-hurricane-harbor/",
         "https://www.firstalert4.com/2026/12/16/whats-next-old-st-louis-mills-mall-cabelas-shuts-its-doors/",
-        "https://www.firstalert4.com/2026/12/16/market-olive-grows-u-city-starts-putting-tax-dollars-back-into-community/",
-        "https://www.firstalert4.com/2026/12/15/bridgeton-police-officer-injured-by-sliding-car-while-investigating-previous-crash/",
-        "https://www.firstalert4.com/2026/12/15/crash-closes-northbound-i-170-near-airport-road/",
-        "https://www.firstalert4.com/2026/12/15/wet-roads-could-turn-icy-overnight-temperatures-drop/"
+        "https://www.firstalert4.com/2026/12/16/market-olive-grows-u-city-starts-putting-tax-dollars-back-into-community/"
       ],
-      "contentChangedAt": "2026-12-22T12:04:37.165089+00:00",
-      "etag": "W/\"12062-uloRMaUiWeky919J23iFAmWN0W8\"",
-      "lastModified": "Tue, 22 Dec 2026 12:04:42 GMT",
-      "latestPublishedAt": "2026-12-22T01:58:10+00:00",
-      "oldestPublishedAt": "2026-12-15T04:30:56+00:00",
+      "contentChangedAt": "2026-12-23T12:04:14.008675+00:00",
+      "etag": "W/\"1358b-snFImuXvH+o4OYGUdc+z+qZiAwk\"",
+      "lastModified": "Wed, 23 Dec 2026 12:04:23 GMT",
+      "latestPublishedAt": "2026-12-23T04:29:02+00:00",
+      "oldestPublishedAt": "2026-12-16T00:25:54+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/23/new-haven-man-accused-abusing-his-elderly-parents/",
+        "https://www.firstalert4.com/2026/12/22/police-investigating-after-officer-involved-shooting-lebanon-ill/",
+        "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/",
+        "https://www.firstalert4.com/2026/12/22/woman-critically-injured-north-st-louis-shooting/",
         "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/",
         "https://www.firstalert4.com/2026/12/21/felon-spend-decades-prison-shooting-officer-during-chase/",
         "https://www.firstalert4.com/2026/12/21/sentence-handed-down-2025-shooting-death-st-louis/",
@@ -2402,17 +2492,13 @@
         "https://www.firstalert4.com/2026/12/17/downtown-business-damaged-during-overnight-break-in/",
         "https://www.firstalert4.com/2026/12/17/wood-river-man-accused-having-child-sexual-abuse-material/",
         "https://www.firstalert4.com/2026/12/17/police-seek-suspects-after-armed-robbery-downtown-st-louis-beauty-supply-store/",
-        "https://www.firstalert4.com/2026/12/17/missouri-teacher-charged-with-possession-child-pornography/",
-        "https://www.firstalert4.com/2026/12/17/2-inmates-charged-alleging-crimes-inside-federal-prison/",
-        "https://www.firstalert4.com/2026/12/16/st-louis-county-man-convicted-killing-neighbors-puppy/",
-        "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
-        "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/"
+        "https://www.firstalert4.com/2026/12/17/missouri-teacher-charged-with-possession-child-pornography/"
       ],
-      "contentChangedAt": "2026-12-22T12:04:37.165089+00:00",
-      "etag": "W/\"f875-l0NVWxZeugaMGP/bgcqIo2BsREU\"",
-      "lastModified": "Tue, 22 Dec 2026 12:04:47 GMT",
-      "latestPublishedAt": "2026-12-21T22:34:55+00:00",
-      "oldestPublishedAt": "2026-12-16T22:42:55+00:00",
+      "contentChangedAt": "2026-12-23T12:04:14.008675+00:00",
+      "etag": "W/\"f90f-BHQZQ9qxP0GwivlvKLEprBmQJEA\"",
+      "lastModified": "Wed, 23 Dec 2026 12:02:31 GMT",
+      "latestPublishedAt": "2026-12-23T00:49:12+00:00",
+      "oldestPublishedAt": "2026-12-17T18:14:42+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
