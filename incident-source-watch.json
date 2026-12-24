@@ -2422,6 +2422,23 @@
       "title": "Family of Dellwood man asks driver to come forward after hit-and-run on Chambers Road",
       "url": "https://www.firstalert4.com/2026/12/23/family-dellwood-man-asks-driver-come-forward-after-hit-and-run-chambers-road/"
     },
+    "https://www.firstalert4.com/2026/12/23/maryville-police-release-video-incident-gas-station/": {
+      "changedAt": "2026-12-24T12:02:56.538458+00:00",
+      "discoveredAt": "2026-12-24T12:02:56.538458+00:00",
+      "publishedAt": "2026-12-23T18:35:15+00:00",
+      "review": {
+        "checkedAt": "2026-12-24T12:05:06.668295+00:00",
+        "disposition": "outside-region",
+        "note": "Reviewed the November incident follow-up. The location is Maryville, Illinois, outside the maintained St. Louis City and County area.",
+        "revision": "c9f0bb3df96ec5b953ac606634376fec58a6970c4fdbcd187ba23aff9c27daee"
+      },
+      "revision": "c9f0bb3df96ec5b953ac606634376fec58a6970c4fdbcd187ba23aff9c27daee",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Maryville police release video of incident at gas station",
+      "url": "https://www.firstalert4.com/2026/12/23/maryville-police-release-video-incident-gas-station/"
+    },
     "https://www.firstalert4.com/2026/12/23/new-haven-man-accused-abusing-his-elderly-parents/": {
       "changedAt": "2026-12-23T12:04:14.008675+00:00",
       "discoveredAt": "2026-12-23T12:04:14.008675+00:00",
@@ -2438,11 +2455,33 @@
       ],
       "title": "New Haven man accused of abusing his elderly parents",
       "url": "https://www.firstalert4.com/2026/12/23/new-haven-man-accused-abusing-his-elderly-parents/"
+    },
+    "https://www.firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say/": {
+      "changedAt": "2026-12-24T12:02:56.538458+00:00",
+      "discoveredAt": "2026-12-24T12:02:56.538458+00:00",
+      "publishedAt": "2026-12-24T11:24:10+00:00",
+      "review": {
+        "checkedAt": "2026-12-24T12:05:06.480527+00:00",
+        "disposition": "mapped",
+        "note": "Reviewed article citing SLMPD. Mapped a single shooting injury at the public Virginia and Gasconade intersection, with the time approximate from the overnight report.",
+        "revision": "47e1d96a59c7a9d8001108333f576533f8b37f04061eb831fe1b1afe3dffa6b0"
+      },
+      "revision": "47e1d96a59c7a9d8001108333f576533f8b37f04061eb831fe1b1afe3dffa6b0",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man shot while waiting for rideshare in south St. Louis, police say",
+      "url": "https://www.firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/24/maplewood-firefighters-give-out-holiday-gifts-community-event/",
+        "https://www.firstalert4.com/2026/12/23/dozens-flights-out-lambert-delayed-during-busy-holiday-travel-day/",
+        "https://www.firstalert4.com/2026/12/24/christmas-eve-phone-call-that-saved-life/",
+        "https://www.firstalert4.com/2026/12/23/woodland-was-basically-dying-crews-work-remove-honeysuckle-taking-over-ballwin-woods/",
+        "https://www.firstalert4.com/2026/12/23/state-begins-requested-audit-bellefontaine-neighbors/",
         "https://www.firstalert4.com/2026/12/23/st-louis-county-sees-more-flu-covid-cases-than-last-year/",
         "https://www.firstalert4.com/2026/12/23/family-dellwood-man-asks-driver-come-forward-after-hit-and-run-chambers-road/",
         "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/",
@@ -2457,22 +2496,19 @@
         "https://www.firstalert4.com/2026/12/19/lender-northern-village-apartments-says-foreclosure-proceedings-have-begun-residents-say-good-riddance-current-owner/",
         "https://www.firstalert4.com/2026/12/18/state-files-discipline-peace-officer-license-former-riverview-captain/",
         "https://www.firstalert4.com/2026/12/18/special-school-district-reaches-agreement-with-doj-over-use-seclusion-restraint/",
-        "https://www.firstalert4.com/2026/12/18/make-a-wish-surprises-local-8-year-old-with-disneyland-trip/",
-        "https://www.firstalert4.com/2026/12/17/3-wounded-moline-acres-shooting/",
-        "https://www.firstalert4.com/2026/12/16/man-accused-assaulting-mercy-doctors-staff/",
-        "https://www.firstalert4.com/2026/12/16/mid-america-adventure-retheme-dc-rides-rename-hurricane-harbor/",
-        "https://www.firstalert4.com/2026/12/16/whats-next-old-st-louis-mills-mall-cabelas-shuts-its-doors/",
-        "https://www.firstalert4.com/2026/12/16/market-olive-grows-u-city-starts-putting-tax-dollars-back-into-community/"
+        "https://www.firstalert4.com/2026/12/18/make-a-wish-surprises-local-8-year-old-with-disneyland-trip/"
       ],
-      "contentChangedAt": "2026-12-23T12:04:14.008675+00:00",
-      "etag": "W/\"1358b-snFImuXvH+o4OYGUdc+z+qZiAwk\"",
-      "lastModified": "Wed, 23 Dec 2026 12:04:23 GMT",
-      "latestPublishedAt": "2026-12-23T04:29:02+00:00",
-      "oldestPublishedAt": "2026-12-16T00:25:54+00:00",
+      "contentChangedAt": "2026-12-24T12:02:56.538458+00:00",
+      "etag": "W/\"14c10-J1HLrlkdje4iW7ZIWrN4X+QfmXw\"",
+      "lastModified": "Thu, 24 Dec 2026 12:03:00 GMT",
+      "latestPublishedAt": "2026-12-24T04:34:28+00:00",
+      "oldestPublishedAt": "2026-12-18T04:40:59+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say/",
+        "https://www.firstalert4.com/2026/12/23/maryville-police-release-video-incident-gas-station/",
         "https://www.firstalert4.com/2026/12/23/new-haven-man-accused-abusing-his-elderly-parents/",
         "https://www.firstalert4.com/2026/12/22/police-investigating-after-officer-involved-shooting-lebanon-ill/",
         "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/",
@@ -2490,15 +2526,13 @@
         "https://www.firstalert4.com/2026/12/18/man-sentenced-st-louis-city-arson-attempt/",
         "https://www.firstalert4.com/2026/12/18/state-files-discipline-peace-officer-license-former-riverview-captain/",
         "https://www.firstalert4.com/2026/12/17/downtown-business-damaged-during-overnight-break-in/",
-        "https://www.firstalert4.com/2026/12/17/wood-river-man-accused-having-child-sexual-abuse-material/",
-        "https://www.firstalert4.com/2026/12/17/police-seek-suspects-after-armed-robbery-downtown-st-louis-beauty-supply-store/",
-        "https://www.firstalert4.com/2026/12/17/missouri-teacher-charged-with-possession-child-pornography/"
+        "https://www.firstalert4.com/2026/12/17/wood-river-man-accused-having-child-sexual-abuse-material/"
       ],
-      "contentChangedAt": "2026-12-23T12:04:14.008675+00:00",
-      "etag": "W/\"f90f-BHQZQ9qxP0GwivlvKLEprBmQJEA\"",
-      "lastModified": "Wed, 23 Dec 2026 12:02:31 GMT",
-      "latestPublishedAt": "2026-12-23T00:49:12+00:00",
-      "oldestPublishedAt": "2026-12-17T18:14:42+00:00",
+      "contentChangedAt": "2026-12-24T12:02:56.538458+00:00",
+      "etag": "W/\"f355-+bX19tTcMBr33N9GoShd+GO/Mnw\"",
+      "lastModified": "Thu, 24 Dec 2026 11:58:08 GMT",
+      "latestPublishedAt": "2026-12-24T11:24:10+00:00",
+      "oldestPublishedAt": "2026-12-17T20:35:09+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

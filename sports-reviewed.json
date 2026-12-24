@@ -954,6 +954,310 @@
         "team": "St. Louis CITY SC",
         "verificationMethod": "Reviewed official club playoff announcement"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:b1df3e935080a3d778",
+        "layer": "sports",
+        "title": "CITY SC vs. FC Motagua",
+        "start": "2027-02-24T19:00:00-06:00",
+        "expiresAt": "2027-02-24T19:00:00-06:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "Concacaf Champions Cup \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/news/st-louis-city-sc-to-face-fc-motagua-from-liga-national-the-top-division-of-honduran-soccer-in-round-one-of-2027-concacaf-champions-cup",
+        "sourceUrl": "https://www.stlcitysc.com/news/st-louis-city-sc-to-face-fc-motagua-from-liga-national-the-top-division-of-honduran-soccer-in-round-one-of-2027-concacaf-champions-cup",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:ae5fc6df2f7dcce1e4",
+        "layer": "sports",
+        "title": "CITY SC vs. Austin FC",
+        "start": "2027-02-27T15:00:00-06:00",
+        "expiresAt": "2027-02-27T15:00:00-06:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "MLS Sprint Season \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "sourceUrl": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC",
+        "timeSourceUrl": "https://seatgeek.com/venues/energizer-park/tickets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:fe6c53aa0d0d5c69e0",
+        "layer": "sports",
+        "title": "CITY SC vs. Houston Dynamo FC",
+        "start": "2027-03-06T19:00:00-06:00",
+        "expiresAt": "2027-03-06T19:00:00-06:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "MLS Sprint Season \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "sourceUrl": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC",
+        "timeSourceUrl": "https://seatgeek.com/venues/energizer-park/tickets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:1abda5f8bb2134aa9a",
+        "layer": "sports",
+        "title": "CITY SC vs. LAFC",
+        "start": "2027-03-20T16:00:00-05:00",
+        "expiresAt": "2027-03-20T16:00:00-05:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "MLS Sprint Season \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "sourceUrl": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC",
+        "timeSourceUrl": "https://seatgeek.com/venues/energizer-park/tickets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:0e4ae97a935f48caf1",
+        "layer": "sports",
+        "title": "CITY SC vs. Vancouver Whitecaps FC",
+        "start": "2027-03-31T19:00:00-05:00",
+        "expiresAt": "2027-03-31T19:00:00-05:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "MLS Sprint Season \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "sourceUrl": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC",
+        "timeSourceUrl": "https://seatgeek.com/venues/energizer-park/tickets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:adb3954871d0c192b4",
+        "layer": "sports",
+        "title": "CITY SC vs. Colorado Rapids",
+        "start": "2027-04-17T19:00:00-05:00",
+        "expiresAt": "2027-04-17T19:00:00-05:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "MLS Sprint Season \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "sourceUrl": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC",
+        "timeSourceUrl": "https://seatgeek.com/venues/energizer-park/tickets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:2e9a7b5e29ff368aa4",
+        "layer": "sports",
+        "title": "CITY SC vs. San Jose Earthquakes",
+        "start": "2027-04-21T19:00:00-05:00",
+        "expiresAt": "2027-04-21T19:00:00-05:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "MLS Sprint Season \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "sourceUrl": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC",
+        "timeSourceUrl": "https://seatgeek.com/venues/energizer-park/tickets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:c2e65bdc578421ba72",
+        "layer": "sports",
+        "title": "CITY SC vs. Seattle Sounders FC",
+        "start": "2027-05-08T19:00:00-05:00",
+        "expiresAt": "2027-05-08T19:00:00-05:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "MLS Sprint Season \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "sourceUrl": "https://www.stlcitysc.com/tickets/theme-nights/2027-sprint-season/",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC",
+        "timeSourceUrl": "https://seatgeek.com/venues/energizer-park/tickets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:d4562f29bf9befa621",
+        "layer": "sports",
+        "title": "CITY SC vs. Club Le\u00f3n",
+        "start": "2027-08-03",
+        "expiresAt": "2027-08-04T00:00:00-05:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "Leagues Cup \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/news/leagues-cup-unveils-2027-schedule-st-louis-city-sc-to-face-liga-mx-sides-club-leon-pumas-and-atletico-de-san-luis-at-energizer-park",
+        "sourceUrl": "https://www.stlcitysc.com/news/leagues-cup-unveils-2027-schedule-st-louis-city-sc-to-face-liga-mx-sides-club-leon-pumas-and-atletico-de-san-luis-at-energizer-park",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:d61b58a23ba3756d12",
+        "layer": "sports",
+        "title": "CITY SC vs. Pumas",
+        "start": "2027-08-06",
+        "expiresAt": "2027-08-07T00:00:00-05:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "Leagues Cup \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/news/leagues-cup-unveils-2027-schedule-st-louis-city-sc-to-face-liga-mx-sides-club-leon-pumas-and-atletico-de-san-luis-at-energizer-park",
+        "sourceUrl": "https://www.stlcitysc.com/news/leagues-cup-unveils-2027-schedule-st-louis-city-sc-to-face-liga-mx-sides-club-leon-pumas-and-atletico-de-san-luis-at-energizer-park",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2104,
+          38.6319
+        ]
+      },
+      "properties": {
+        "id": "sports:a7cf65a59657f4f53d",
+        "layer": "sports",
+        "title": "CITY SC vs. Atl\u00e9tico de San Luis",
+        "start": "2027-08-10",
+        "expiresAt": "2027-08-11T00:00:00-05:00",
+        "venue": "Energizer Park",
+        "address": "2100 Market St, St. Louis, MO 63103",
+        "sport": "Soccer",
+        "description": "Leagues Cup \u00b7 Energizer Park",
+        "url": "https://www.stlcitysc.com/news/leagues-cup-unveils-2027-schedule-st-louis-city-sc-to-face-liga-mx-sides-club-leon-pumas-and-atletico-de-san-luis-at-energizer-park",
+        "sourceUrl": "https://www.stlcitysc.com/news/leagues-cup-unveils-2027-schedule-st-louis-city-sc-to-face-liga-mx-sides-club-leon-pumas-and-atletico-de-san-luis-at-energizer-park",
+        "source": "Official team schedule",
+        "sourceCheckedAt": "2026-12-24T12:06:00.542022+00:00",
+        "refreshGroup": "reviewed:city",
+        "team": "St. Louis CITY SC"
+      }
     }
   ]
 }

@@ -2195,6 +2195,2766 @@
         "runtimeMinutes": 120,
         "screenFormat": "4K DCP"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:710995fb8674d89379",
+        "layer": "movies",
+        "title": "Babe",
+        "movieTitle": "Babe",
+        "start": "2026-12-26T12:30:00-06:00",
+        "expiresAt": "2026-12-26T12:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/babe/",
+        "sourceUrl": "https://hipointetheatre.org/movies/babe/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:27023cca34e320e303",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-26T14:30:00-06:00",
+        "expiresAt": "2026-12-26T14:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:521d5ad7ec9ef55aae",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-26T17:30:00-06:00",
+        "expiresAt": "2026-12-26T17:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:9d8cabcd6bb8437df7",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-26T20:30:00-06:00",
+        "expiresAt": "2026-12-26T20:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:9a55348ca1525419f1",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-27T18:00:00-06:00",
+        "expiresAt": "2026-12-27T18:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:8c048133e888ee9409",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-28T16:00:00-06:00",
+        "expiresAt": "2026-12-28T16:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:c8c1d5c56f86ab944c",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-28T19:00:00-06:00",
+        "expiresAt": "2026-12-28T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:7ddeac51d59c740259",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-29T16:00:00-06:00",
+        "expiresAt": "2026-12-29T16:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:19a8545a8dcaa5c92e",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-29T19:00:00-06:00",
+        "expiresAt": "2026-12-29T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:4752e8697b0ae967f4",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-30T16:00:00-06:00",
+        "expiresAt": "2026-12-30T16:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:40a968c0bb898add34",
+        "layer": "movies",
+        "title": "Minotaur",
+        "movieTitle": "Minotaur",
+        "start": "2026-12-31T13:00:00-06:00",
+        "expiresAt": "2026-12-31T13:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/minotaur/",
+        "sourceUrl": "https://hipointetheatre.org/movies/minotaur/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:7f11e9e7f24c17b25a",
+        "layer": "movies",
+        "title": "The Ice Storm",
+        "movieTitle": "The Ice Storm",
+        "start": "2026-12-27T15:00:00-06:00",
+        "expiresAt": "2026-12-27T15:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-ice-storm-35mm/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-ice-storm-35mm/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 113
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:55b46256cc18f91144",
+        "layer": "movies",
+        "title": "Phantom Thread",
+        "movieTitle": "Phantom Thread",
+        "start": "2026-12-30T19:00:00-06:00",
+        "expiresAt": "2026-12-30T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/phantom-thread/",
+        "sourceUrl": "https://hipointetheatre.org/movies/phantom-thread/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 130
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:9c3e02815fb67f5a15",
+        "layer": "movies",
+        "title": "When Harry Met Sally...",
+        "movieTitle": "When Harry Met Sally...",
+        "start": "2026-12-31T16:00:00-06:00",
+        "expiresAt": "2026-12-31T16:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/when-harry-met-sally/",
+        "sourceUrl": "https://hipointetheatre.org/movies/when-harry-met-sally/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 96
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:aed9c1eebafbb953c8",
+        "layer": "movies",
+        "title": "When Harry Met Sally...",
+        "movieTitle": "When Harry Met Sally...",
+        "start": "2026-12-31T18:30:00-06:00",
+        "expiresAt": "2026-12-31T18:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/when-harry-met-sally/",
+        "sourceUrl": "https://hipointetheatre.org/movies/when-harry-met-sally/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 96
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:2ca08cdfce8196747a",
+        "layer": "movies",
+        "title": "All of a Sudden",
+        "movieTitle": "All of a Sudden",
+        "start": "2027-01-01T13:00:00-06:00",
+        "expiresAt": "2027-01-01T13:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "sourceUrl": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:487d1db0ee869f92c1",
+        "layer": "movies",
+        "title": "All of a Sudden",
+        "movieTitle": "All of a Sudden",
+        "start": "2027-01-02T17:30:00-06:00",
+        "expiresAt": "2027-01-02T17:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "sourceUrl": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:9d7f8d12835a676859",
+        "layer": "movies",
+        "title": "All of a Sudden",
+        "movieTitle": "All of a Sudden",
+        "start": "2027-01-03T14:30:00-06:00",
+        "expiresAt": "2027-01-03T14:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "sourceUrl": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:312bd8e4d94c8ae43b",
+        "layer": "movies",
+        "title": "All of a Sudden",
+        "movieTitle": "All of a Sudden",
+        "start": "2027-01-04T15:00:00-06:00",
+        "expiresAt": "2027-01-04T15:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "sourceUrl": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:b404ed79342bad9a9c",
+        "layer": "movies",
+        "title": "All of a Sudden",
+        "movieTitle": "All of a Sudden",
+        "start": "2027-01-05T18:30:00-06:00",
+        "expiresAt": "2027-01-05T18:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "sourceUrl": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:8cc8752f64b4c68b4e",
+        "layer": "movies",
+        "title": "All of a Sudden",
+        "movieTitle": "All of a Sudden",
+        "start": "2027-01-07T18:30:00-06:00",
+        "expiresAt": "2027-01-07T18:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "sourceUrl": "https://hipointetheatre.org/movies/all-of-a-sudden-2/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:eef9e4a54cbe5a1141",
+        "layer": "movies",
+        "title": "L\u2019Innocente \u2013 50th Anniversary 4K Restoration",
+        "movieTitle": "L\u2019Innocente \u2013 50th Anniversary 4K Restoration",
+        "start": "2027-01-01T17:00:00-06:00",
+        "expiresAt": "2027-01-01T17:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-innocent/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-innocent/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 130
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:0b434795101390a6d3",
+        "layer": "movies",
+        "title": "L\u2019Innocente \u2013 50th Anniversary 4K Restoration",
+        "movieTitle": "L\u2019Innocente \u2013 50th Anniversary 4K Restoration",
+        "start": "2027-01-02T14:30:00-06:00",
+        "expiresAt": "2027-01-02T14:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-innocent/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-innocent/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 130
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:08ec18d3c86c7557e1",
+        "layer": "movies",
+        "title": "L\u2019Innocente \u2013 50th Anniversary 4K Restoration",
+        "movieTitle": "L\u2019Innocente \u2013 50th Anniversary 4K Restoration",
+        "start": "2027-01-03T18:30:00-06:00",
+        "expiresAt": "2027-01-03T18:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-innocent/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-innocent/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 130
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:1b57329ebe7516557a",
+        "layer": "movies",
+        "title": "L\u2019Innocente \u2013 50th Anniversary 4K Restoration",
+        "movieTitle": "L\u2019Innocente \u2013 50th Anniversary 4K Restoration",
+        "start": "2027-01-04T19:00:00-06:00",
+        "expiresAt": "2027-01-04T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-innocent/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-innocent/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 130
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:27b746ff3901cc2151",
+        "layer": "movies",
+        "title": "The Shining",
+        "movieTitle": "The Shining",
+        "start": "2027-01-01T20:00:00-06:00",
+        "expiresAt": "2027-01-01T20:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-shining/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-shining/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 144
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:70c38a4352c9e41045",
+        "layer": "movies",
+        "title": "The Jungle Book",
+        "movieTitle": "The Jungle Book",
+        "start": "2027-01-02T12:30:00-06:00",
+        "expiresAt": "2027-01-02T12:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-jungle-book/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-jungle-book/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 78
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:e8437b67408c28b04a",
+        "layer": "movies",
+        "title": "Master of the Flying Guillotine",
+        "movieTitle": "Master of the Flying Guillotine",
+        "start": "2027-01-02T21:30:00-06:00",
+        "expiresAt": "2027-01-02T21:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/master-of-the-flying-guillotine/",
+        "sourceUrl": "https://hipointetheatre.org/movies/master-of-the-flying-guillotine/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 93
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:72880242ad2bb110e0",
+        "layer": "movies",
+        "title": "The Pink Panther",
+        "movieTitle": "The Pink Panther",
+        "start": "2027-01-03T12:00:00-06:00",
+        "expiresAt": "2027-01-03T12:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-pink-panther/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-pink-panther/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 115
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:17c8606e6075f6c3a6",
+        "layer": "movies",
+        "title": "Zulu",
+        "movieTitle": "Zulu",
+        "start": "2027-01-06T13:00:00-06:00",
+        "expiresAt": "2027-01-06T13:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/zulu/",
+        "sourceUrl": "https://hipointetheatre.org/movies/zulu/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 138
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:4233d0736678cec8b1",
+        "layer": "movies",
+        "title": "Zulu",
+        "movieTitle": "Zulu",
+        "start": "2027-01-06T19:00:00-06:00",
+        "expiresAt": "2027-01-06T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/zulu/",
+        "sourceUrl": "https://hipointetheatre.org/movies/zulu/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 138
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:b3c7d6f4a74fa4cd8d",
+        "layer": "movies",
+        "title": "A Fox Under a Pink Moon",
+        "movieTitle": "A Fox Under a Pink Moon",
+        "start": "2027-01-08T17:00:00-06:00",
+        "expiresAt": "2027-01-08T17:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:35f9c4a478f44a4413",
+        "layer": "movies",
+        "title": "A Fox Under a Pink Moon",
+        "movieTitle": "A Fox Under a Pink Moon",
+        "start": "2027-01-09T12:15:00-06:00",
+        "expiresAt": "2027-01-09T12:15:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:be4488c326b2f3d9b9",
+        "layer": "movies",
+        "title": "A Fox Under a Pink Moon",
+        "movieTitle": "A Fox Under a Pink Moon",
+        "start": "2027-01-09T16:30:00-06:00",
+        "expiresAt": "2027-01-09T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:f624d779ae370950b7",
+        "layer": "movies",
+        "title": "A Fox Under a Pink Moon",
+        "movieTitle": "A Fox Under a Pink Moon",
+        "start": "2027-01-10T15:00:00-06:00",
+        "expiresAt": "2027-01-10T15:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:4dc482d6770d873913",
+        "layer": "movies",
+        "title": "A Fox Under a Pink Moon",
+        "movieTitle": "A Fox Under a Pink Moon",
+        "start": "2027-01-11T17:00:00-06:00",
+        "expiresAt": "2027-01-11T17:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:3bdfdec8a557aa4e66",
+        "layer": "movies",
+        "title": "A Fox Under a Pink Moon",
+        "movieTitle": "A Fox Under a Pink Moon",
+        "start": "2027-01-12T20:15:00-06:00",
+        "expiresAt": "2027-01-12T20:15:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:b750f32f0f9a0e8cfd",
+        "layer": "movies",
+        "title": "A Fox Under a Pink Moon",
+        "movieTitle": "A Fox Under a Pink Moon",
+        "start": "2027-01-14T19:00:00-06:00",
+        "expiresAt": "2027-01-14T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "sourceUrl": "https://hipointetheatre.org/movies/a-fox-under-a-pink-moon/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:d2349c519923a8dc90",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-08T19:00:00-06:00",
+        "expiresAt": "2027-01-08T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:6f17d16cb26924533a",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-09T14:00:00-06:00",
+        "expiresAt": "2027-01-09T14:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:9b14308c5f34aac797",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-09T18:30:00-06:00",
+        "expiresAt": "2027-01-09T18:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:5adab374786bd24b2d",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-10T17:00:00-06:00",
+        "expiresAt": "2027-01-10T17:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:74a279984531152240",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-11T19:00:00-06:00",
+        "expiresAt": "2027-01-11T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:a0e0454dd540fa99e2",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-12T18:00:00-06:00",
+        "expiresAt": "2027-01-12T18:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:69a2ee9b2ed489b40e",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-13T16:30:00-06:00",
+        "expiresAt": "2027-01-13T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:5a1fe52f856cab7df7",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-14T16:30:00-06:00",
+        "expiresAt": "2027-01-14T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:d1160a5ee9bec62ce4",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-15T17:00:00-06:00",
+        "expiresAt": "2027-01-15T17:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:e3e160040522272aa8",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-16T12:30:00-06:00",
+        "expiresAt": "2027-01-16T12:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:bc1de026b5a45719fa",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-17T15:00:00-06:00",
+        "expiresAt": "2027-01-17T15:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:172f24ac6bf9835d2b",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-18T16:30:00-06:00",
+        "expiresAt": "2027-01-18T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:27bbd8d1e3ed0c86c0",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-19T19:00:00-06:00",
+        "expiresAt": "2027-01-19T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:9c483457c10e0e88ab",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-20T16:30:00-06:00",
+        "expiresAt": "2027-01-20T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:524cd4c85fa5bc0d39",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-21T16:30:00-06:00",
+        "expiresAt": "2027-01-21T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:51526db076db7797f8",
+        "layer": "movies",
+        "title": "Tender Loving Care",
+        "movieTitle": "Tender Loving Care",
+        "start": "2027-01-21T19:00:00-06:00",
+        "expiresAt": "2027-01-21T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tender-loving-care/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:5f1f1f87e7d10f1e1c",
+        "layer": "movies",
+        "title": "Alien",
+        "movieTitle": "Alien",
+        "start": "2027-01-09T21:00:00-06:00",
+        "expiresAt": "2027-01-09T21:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/alien/",
+        "sourceUrl": "https://hipointetheatre.org/movies/alien/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 117
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:e23c83b1b466e11185",
+        "layer": "movies",
+        "title": "Alfie",
+        "movieTitle": "Alfie",
+        "start": "2027-01-10T12:30:00-06:00",
+        "expiresAt": "2027-01-10T12:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/alfie/",
+        "sourceUrl": "https://hipointetheatre.org/movies/alfie/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 114
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:d8cb7b6d9e099b8f38",
+        "layer": "movies",
+        "title": "The Last of the Mohicans",
+        "movieTitle": "The Last of the Mohicans",
+        "start": "2027-01-13T13:00:00-06:00",
+        "expiresAt": "2027-01-13T13:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-last-of-the-mohicans-35mm/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-last-of-the-mohicans-35mm/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:888752ddb4ecf1e426",
+        "layer": "movies",
+        "title": "The Last of the Mohicans",
+        "movieTitle": "The Last of the Mohicans",
+        "start": "2027-01-13T19:00:00-06:00",
+        "expiresAt": "2027-01-13T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-last-of-the-mohicans-35mm/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-last-of-the-mohicans-35mm/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:aaf67c2d46fa09dc73",
+        "layer": "movies",
+        "title": "The Friend's House is Here",
+        "movieTitle": "The Friend's House is Here",
+        "start": "2027-01-15T19:30:00-06:00",
+        "expiresAt": "2027-01-15T19:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 97
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:1bb0aff3689b01a1af",
+        "layer": "movies",
+        "title": "The Friend's House is Here",
+        "movieTitle": "The Friend's House is Here",
+        "start": "2027-01-16T15:00:00-06:00",
+        "expiresAt": "2027-01-16T15:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 97
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:d9cc7307bd98986a05",
+        "layer": "movies",
+        "title": "The Friend's House is Here",
+        "movieTitle": "The Friend's House is Here",
+        "start": "2027-01-17T17:30:00-06:00",
+        "expiresAt": "2027-01-17T17:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 97
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:76f00cfbb43aa1f092",
+        "layer": "movies",
+        "title": "The Friend's House is Here",
+        "movieTitle": "The Friend's House is Here",
+        "start": "2027-01-18T19:00:00-06:00",
+        "expiresAt": "2027-01-18T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 97
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:249bf3afa641745b1f",
+        "layer": "movies",
+        "title": "The Friend's House is Here",
+        "movieTitle": "The Friend's House is Here",
+        "start": "2027-01-19T16:30:00-06:00",
+        "expiresAt": "2027-01-19T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-friends-house-is-here/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 97
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:7ade6b528b4aa801ce",
+        "layer": "movies",
+        "title": "Drums Along the Mohawk",
+        "movieTitle": "Drums Along the Mohawk",
+        "start": "2027-01-17T12:30:00-06:00",
+        "expiresAt": "2027-01-17T12:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/drums-along-the-mohawk/",
+        "sourceUrl": "https://hipointetheatre.org/movies/drums-along-the-mohawk/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:36345620f552877ded",
+        "layer": "movies",
+        "title": "The Italian Job",
+        "movieTitle": "The Italian Job",
+        "start": "2027-01-20T13:00:00-06:00",
+        "expiresAt": "2027-01-20T13:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-italian-job/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-italian-job/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:970be1da713b6eaaa0",
+        "layer": "movies",
+        "title": "The Italian Job",
+        "movieTitle": "The Italian Job",
+        "start": "2027-01-20T19:00:00-06:00",
+        "expiresAt": "2027-01-20T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-italian-job/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-italian-job/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:db4ec231ab817d3996",
+        "layer": "movies",
+        "title": "Rose",
+        "movieTitle": "Rose",
+        "start": "2027-01-22T16:00:00-06:00",
+        "expiresAt": "2027-01-22T16:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/rose/",
+        "sourceUrl": "https://hipointetheatre.org/movies/rose/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 94
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:4356b65a267971854a",
+        "layer": "movies",
+        "title": "Rose",
+        "movieTitle": "Rose",
+        "start": "2027-01-22T20:15:00-06:00",
+        "expiresAt": "2027-01-22T20:15:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/rose/",
+        "sourceUrl": "https://hipointetheatre.org/movies/rose/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 94
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:8023c3c01d34ed18ac",
+        "layer": "movies",
+        "title": "Rose",
+        "movieTitle": "Rose",
+        "start": "2027-01-24T17:30:00-06:00",
+        "expiresAt": "2027-01-24T17:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/rose/",
+        "sourceUrl": "https://hipointetheatre.org/movies/rose/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 94
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:44bba5c3a0fd107d6b",
+        "layer": "movies",
+        "title": "Rose",
+        "movieTitle": "Rose",
+        "start": "2027-01-25T16:30:00-06:00",
+        "expiresAt": "2027-01-25T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/rose/",
+        "sourceUrl": "https://hipointetheatre.org/movies/rose/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 94
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:0688b5f7e37ede7a3e",
+        "layer": "movies",
+        "title": "Rose",
+        "movieTitle": "Rose",
+        "start": "2027-01-26T19:00:00-06:00",
+        "expiresAt": "2027-01-26T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/rose/",
+        "sourceUrl": "https://hipointetheatre.org/movies/rose/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 94
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:20236e429d99f881d5",
+        "layer": "movies",
+        "title": "Rose",
+        "movieTitle": "Rose",
+        "start": "2027-01-27T16:30:00-06:00",
+        "expiresAt": "2027-01-27T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/rose/",
+        "sourceUrl": "https://hipointetheatre.org/movies/rose/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 94
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:3413ea3300e728b3a8",
+        "layer": "movies",
+        "title": "Tangles",
+        "movieTitle": "Tangles",
+        "start": "2027-01-22T18:00:00-06:00",
+        "expiresAt": "2027-01-22T18:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tangles/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tangles/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 102
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:631d42d7047d7a80aa",
+        "layer": "movies",
+        "title": "Tangles",
+        "movieTitle": "Tangles",
+        "start": "2027-01-24T15:00:00-06:00",
+        "expiresAt": "2027-01-24T15:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tangles/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tangles/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 102
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:6961e239f91745ad19",
+        "layer": "movies",
+        "title": "Tangles",
+        "movieTitle": "Tangles",
+        "start": "2027-01-26T16:30:00-06:00",
+        "expiresAt": "2027-01-26T16:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/tangles/",
+        "sourceUrl": "https://hipointetheatre.org/movies/tangles/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 102
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:a27d61a84443edeabf",
+        "layer": "movies",
+        "title": "The Lord of the Rings Trilogy Marathon",
+        "movieTitle": "The Lord of the Rings Trilogy Marathon",
+        "start": "2027-01-23T12:30:00-06:00",
+        "expiresAt": "2027-01-23T12:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-lord-of-the-rings-trilogy-marathon/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-lord-of-the-rings-trilogy-marathon/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 715
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:175dcfbee504da6875",
+        "layer": "movies",
+        "title": "Dirty Rotten Scoundrels",
+        "movieTitle": "Dirty Rotten Scoundrels",
+        "start": "2027-01-24T12:30:00-06:00",
+        "expiresAt": "2027-01-24T12:30:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/dirty-rotten-scoundrels/",
+        "sourceUrl": "https://hipointetheatre.org/movies/dirty-rotten-scoundrels/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 110
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:79258168eaa0438ff7",
+        "layer": "movies",
+        "title": "That's Entertainment!",
+        "movieTitle": "That's Entertainment!",
+        "start": "2027-01-25T19:00:00-06:00",
+        "expiresAt": "2027-01-25T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/thats-entertainment/",
+        "sourceUrl": "https://hipointetheatre.org/movies/thats-entertainment/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:590020d2f3f6b3e62d",
+        "layer": "movies",
+        "title": "The Ipcress File",
+        "movieTitle": "The Ipcress File",
+        "start": "2027-01-27T13:00:00-06:00",
+        "expiresAt": "2027-01-27T13:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-ipcress-file-35mm/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-ipcress-file-35mm/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 109
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:86c2904c14774816ab",
+        "layer": "movies",
+        "title": "The Ipcress File",
+        "movieTitle": "The Ipcress File",
+        "start": "2027-01-27T19:00:00-06:00",
+        "expiresAt": "2027-01-27T19:00:00-06:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-ipcress-file-35mm/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-ipcress-file-35mm/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 109
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:b91d442e43e1e9ef5d",
+        "layer": "movies",
+        "title": "'The Lodger' - Live Score with the Great Necks Guitar Trio and cellist Michael Shein",
+        "movieTitle": "'The Lodger' - Live Score with the Great Necks Guitar Trio and cellist Michael Shein",
+        "start": "2027-05-15T15:00:00-05:00",
+        "expiresAt": "2027-05-15T15:00:00-05:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-lodger-live-score/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-lodger-live-score/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.305033,
+          38.6326416
+        ]
+      },
+      "properties": {
+        "id": "screening:d7d0d5235aa05c3733",
+        "layer": "movies",
+        "title": "'The Lodger' - Live Score with the Great Necks Guitar Trio and cellist Michael Shein",
+        "movieTitle": "'The Lodger' - Live Score with the Great Necks Guitar Trio and cellist Michael Shein",
+        "start": "2027-05-15T19:30:00-05:00",
+        "expiresAt": "2027-05-15T19:30:00-05:00",
+        "venue": "Hi-Pointe Theatre",
+        "description": "Hi-Pointe Theatre \u00b7 Scheduled film screening",
+        "url": "https://hipointetheatre.org/movies/the-lodger-live-score/",
+        "sourceUrl": "https://hipointetheatre.org/movies/the-lodger-live-score/",
+        "source": "Hi-Pointe Theatre official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:hipointe",
+        "address": "1005 McCausland Ave, St. Louis, MO",
+        "runtimeMinutes": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:9080eaf23e0fad0ddb",
+        "layer": "movies",
+        "title": "Doctor Who: A Christmas Carol",
+        "movieTitle": "Doctor Who: A Christmas Carol",
+        "start": "2026-12-24T13:00:00-06:00",
+        "expiresAt": "2026-12-24T13:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/",
+        "sourceUrl": "https://arkadincinema.com/events/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:2b67504e638c6fad30",
+        "layer": "movies",
+        "title": "The Thing from Another World",
+        "movieTitle": "The Thing from Another World",
+        "start": "2026-12-27T15:00:00-06:00",
+        "expiresAt": "2026-12-27T15:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/",
+        "sourceUrl": "https://arkadincinema.com/events/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:165702c028390e5cf1",
+        "layer": "movies",
+        "title": "The Thing",
+        "movieTitle": "The Thing",
+        "start": "2026-12-27T17:00:00-06:00",
+        "expiresAt": "2026-12-27T17:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/",
+        "sourceUrl": "https://arkadincinema.com/events/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:ff9119371dedeb0a8a",
+        "layer": "movies",
+        "title": "Alien",
+        "movieTitle": "Alien",
+        "start": "2027-01-01T16:30:00-06:00",
+        "expiresAt": "2027-01-01T16:30:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/",
+        "sourceUrl": "https://arkadincinema.com/events/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:8fd9d2127e33c51cff",
+        "layer": "movies",
+        "title": "Aliens",
+        "movieTitle": "Aliens",
+        "start": "2027-01-01T19:00:00-06:00",
+        "expiresAt": "2027-01-01T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/",
+        "sourceUrl": "https://arkadincinema.com/events/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:5c1a2a62a933c0ac09",
+        "layer": "movies",
+        "title": "Close Encounters of the Third Kind",
+        "movieTitle": "Close Encounters of the Third Kind",
+        "start": "2027-01-02T19:00:00-06:00",
+        "expiresAt": "2027-01-02T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:b1be1b331f53fd1df9",
+        "layer": "movies",
+        "title": "Fire in the Sky",
+        "movieTitle": "Fire in the Sky",
+        "start": "2027-01-03T16:30:00-06:00",
+        "expiresAt": "2027-01-03T16:30:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:3fa8bb1b45ab6eb698",
+        "layer": "movies",
+        "title": "Reaper Road",
+        "movieTitle": "Reaper Road",
+        "start": "2027-01-03T19:00:00-06:00",
+        "expiresAt": "2027-01-03T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:8285e9c669f8af5df9",
+        "layer": "movies",
+        "title": "Safe in Hell",
+        "movieTitle": "Safe in Hell",
+        "start": "2027-01-04T19:00:00-06:00",
+        "expiresAt": "2027-01-04T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:81188fc483085294e7",
+        "layer": "movies",
+        "title": "Duel to the Death",
+        "movieTitle": "Duel to the Death",
+        "start": "2027-01-06T19:00:00-06:00",
+        "expiresAt": "2027-01-06T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:9272cd741c3d97e5cc",
+        "layer": "movies",
+        "title": "Ghost Story",
+        "movieTitle": "Ghost Story",
+        "start": "2027-01-07T19:00:00-06:00",
+        "expiresAt": "2027-01-07T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:a3b9a9eced6473c245",
+        "layer": "movies",
+        "title": "They Live",
+        "movieTitle": "They Live",
+        "start": "2027-01-08T19:00:00-06:00",
+        "expiresAt": "2027-01-08T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:1c41fbef2d45b26aaf",
+        "layer": "movies",
+        "title": "The Garbage Pail Kids Movie",
+        "movieTitle": "The Garbage Pail Kids Movie",
+        "start": "2027-01-08T21:00:00-06:00",
+        "expiresAt": "2027-01-08T21:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:32b6e443591a2d4a36",
+        "layer": "movies",
+        "title": "Rebelle",
+        "movieTitle": "Rebelle",
+        "start": "2027-01-09T14:00:00-06:00",
+        "expiresAt": "2027-01-09T14:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/2/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/2/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:3809c929fdfdf214bf",
+        "layer": "movies",
+        "title": "Bugonia",
+        "movieTitle": "Bugonia",
+        "start": "2027-01-09T20:00:00-06:00",
+        "expiresAt": "2027-01-09T20:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/3/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/3/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:1e30b4445b99096f06",
+        "layer": "movies",
+        "title": "Dog of God",
+        "movieTitle": "Dog of God",
+        "start": "2027-01-10T17:00:00-06:00",
+        "expiresAt": "2027-01-10T17:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/3/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/3/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:83252ffec453f11d68",
+        "layer": "movies",
+        "title": "Mutilations",
+        "movieTitle": "Mutilations",
+        "start": "2027-01-11T19:00:00-06:00",
+        "expiresAt": "2027-01-11T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/3/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/3/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:b544a3f97bd48f6aba",
+        "layer": "movies",
+        "title": "Aelita: Queen of Mars",
+        "movieTitle": "Aelita: Queen of Mars",
+        "start": "2027-01-13T19:00:00-06:00",
+        "expiresAt": "2027-01-13T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/3/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/3/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:60caeeaaaaaccbfe43",
+        "layer": "movies",
+        "title": "Men in Black",
+        "movieTitle": "Men in Black",
+        "start": "2027-01-15T19:00:00-06:00",
+        "expiresAt": "2027-01-15T19:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/3/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/3/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:e336414f1c1143dbb5",
+        "layer": "movies",
+        "title": "The Visitor",
+        "movieTitle": "The Visitor",
+        "start": "2027-01-15T21:00:00-06:00",
+        "expiresAt": "2027-01-15T21:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/3/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/3/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26891256316,
+          38.579829477721
+        ]
+      },
+      "properties": {
+        "id": "screening:6db4f76dfc4a335a26",
+        "layer": "movies",
+        "title": "Asteroid City",
+        "movieTitle": "Asteroid City",
+        "start": "2027-01-16T17:00:00-06:00",
+        "expiresAt": "2027-01-16T17:00:00-06:00",
+        "venue": "Arkadin Cinema & Bar",
+        "description": "Arkadin Cinema & Bar \u00b7 Scheduled film screening",
+        "url": "https://arkadincinema.com/events/list/page/3/",
+        "sourceUrl": "https://arkadincinema.com/events/list/page/3/",
+        "source": "Arkadin Cinema official calendar",
+        "sourceCheckedAt": "2026-12-24T12:06:00.505407+00:00",
+        "refreshGroup": "reviewed:arkadin",
+        "address": "5228 Gravois Ave, St. Louis, MO"
+      }
     }
   ],
   "note": "Manually reviewed official calendar facts. Automated refresh must not advance these verification timestamps without checking their source."

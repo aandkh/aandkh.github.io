@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-23T12:09:05+00:00",
+  "reviewedAt": "2026-12-24T12:04:59+00:00",
   "features": [
     {
       "type": "Feature",
@@ -463,7 +463,9 @@
         "incidentKind": "shooting",
         "jurisdiction": "county",
         "deaths": 1,
-        "description": "County police reported a man with gunshot injuries was pronounced dead at the scene. The release reported no suspect in custody. The investigation remains preliminary. Location marks the approximate reported block, not an exact scene.",
+        "description": "County police reported that a man with gunshot injuries was pronounced dead at the scene. First Alert 4 reported December 22 that prosecutors filed charges against three people in connection with the case. The charges are allegations.",
+        "updateSourceUrl": "https://www.firstalert4.com/2026/12/23/3-charged-connection-with-killing-22-year-old-man/",
+        "updateSourceCheckedAt": "2026-12-24T12:04:59+00:00",
         "address": "7300 block of Wallington Walk, St. Louis County",
         "locationAccuracy": "Approximate reported block",
         "source": "St. Louis County Police · official investigation summary",
@@ -4786,14 +4788,38 @@
         "locationAccuracy": "Approximate named public shopping-center marker, rounded to about 100 m; not an exact parking position.",
         "color": "#c52f73"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.241, 38.582]},
+      "properties": {
+        "id": "incident:city-dutchtown-virginia-gasconade-shooting-20261223",
+        "title": "Shooting report · Dutchtown",
+        "incidentAt": "2026-12-23T23:30:00-06:00",
+        "incidentDate": "2026-12-23",
+        "incidentTimeAccuracy": "Approximate time, late evening before the December 24 morning report",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting"],
+        "description": "First Alert 4 reported that police were investigating a shooting near Virginia Avenue and Gasconade Street. One person was hospitalized in stable condition.",
+        "address": "Virginia Avenue near Gasconade Street, St. Louis, MO",
+        "sourceId": "city-reviewed-news",
+        "source": "First Alert 4 citing SLMPD",
+        "url": "https://www.firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say/",
+        "sourceCheckedAt": "2026-12-24T12:04:59+00:00",
+        "jurisdiction": "city",
+        "locationAccuracy": "Approximate reported public intersection, rounded to about 100 m.",
+        "color": "#c52f73",
+        "injuries": 1
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-12-23T12:09:05+00:00",
+    "county-reviewed-news": "2026-12-24T12:04:59+00:00",
     "county-releases": "2026-12-23T12:09:05+00:00",
     "city-releases": "2026-12-23T12:09:05+00:00",
     "county-chesterfield-bulletins": "2026-12-23T12:09:05+00:00",
-    "city-reviewed-news": "2026-12-23T12:09:05+00:00"
+    "city-reviewed-news": "2026-12-24T12:04:59+00:00"
   },
   "sourceReviewDetails": {
     "county-chesterfield-bulletins": {
