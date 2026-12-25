@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-24T12:04:59+00:00",
+  "reviewedAt": "2026-12-25T12:09:57+00:00",
   "features": [
     {
       "type": "Feature",
@@ -4812,10 +4812,62 @@
         "color": "#c52f73",
         "injuries": 1
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.306, 38.781]},
+      "properties": {
+        "id": "incident:county-florissant-derhake-shooting-20261224",
+        "title": "Shooting report · Florissant",
+        "incidentAt": "2026-12-24T15:30:00-06:00",
+        "incidentDate": "2026-12-24",
+        "incidentTimeAccuracy": "Approximate reported local time",
+        "incidentKind": "shooting",
+        "incidentTypes": ["shooting"],
+        "description": "First Alert 4 reported that Florissant police were investigating a shooting in the 900 block of Derhake Road. Two people were hospitalized. Police described one injury as serious and non-life-threatening.",
+        "address": "900 block of Derhake Road, Florissant, MO",
+        "sourceId": "county-reviewed-news",
+        "source": "First Alert 4 citing Florissant Police",
+        "url": "https://www.firstalert4.com/2026/12/24/2-injured-shooting-florissant-home/",
+        "sourceUrl": "https://www.firstalert4.com/2026/12/24/2-injured-shooting-florissant-home/",
+        "sourceCheckedAt": "2026-12-25T12:09:57+00:00",
+        "jurisdiction": "county",
+        "reportingAgency": "Florissant Police",
+        "locationAccuracy": "Approximate public road block, rounded to about 100 m.",
+        "color": "#c52f73",
+        "injuries": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-90.337, 38.509]},
+      "properties": {
+        "id": "incident:county-mshp:260539499",
+        "title": "Injury crash · I-270 southbound near I-55",
+        "incidentAt": "2026-12-23T14:45:00-06:00",
+        "incidentDate": "2026-12-23",
+        "incidentTimeAccuracy": "Reported local time",
+        "incidentKind": "crash",
+        "incidentTypes": ["crash"],
+        "description": "Missouri State Highway Patrol reported that two vehicles collided on southbound I-270 north of I-55. One person was taken to a hospital with moderate injuries.",
+        "address": "Southbound I-270 north of I-55, St. Louis County, MO",
+        "sourceId": "county-reviewed-news",
+        "source": "Missouri State Highway Patrol · official crash report",
+        "url": "https://mshp.dps.mo.gov/HP68/AccidentDetailsAction?ACC_RPT_NUM=260539499",
+        "sourceUrl": "https://mshp.dps.mo.gov/HP68/AccidentDetailsAction?ACC_RPT_NUM=260539499",
+        "sourceCheckedAt": "2026-12-25T12:09:57+00:00",
+        "jurisdiction": "county",
+        "reportingAgency": "Missouri State Highway Patrol",
+        "reportNumber": "260539499",
+        "locationAccuracy": "Approximate public interchange marker. The report gives no usable crash coordinates.",
+        "color": "#ed5900",
+        "injuries": 1,
+        "severity": "moderate"
+      }
     }
   ],
   "sourceReviews": {
-    "county-reviewed-news": "2026-12-24T12:04:59+00:00",
+    "county-reviewed-news": "2026-12-25T12:09:57+00:00",
     "county-releases": "2026-12-23T12:09:05+00:00",
     "city-releases": "2026-12-23T12:09:05+00:00",
     "county-chesterfield-bulletins": "2026-12-23T12:09:05+00:00",

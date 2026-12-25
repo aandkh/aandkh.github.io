@@ -1,5 +1,6 @@
-import importlib.util,json,unittest
+import contextlib,importlib.util,io,json,tempfile,unittest
 from pathlib import Path
+from unittest.mock import patch
 ROOT=Path(__file__).resolve().parent
 
 def module(name):
@@ -32,12 +33,61 @@ class EventParsers(unittest.TestCase):
  def test_slsc_excludes_canceled_recurrence_date(self):
   event={'title':'OMNIMAX: Film','start':'2026-11-16T19:00:00-06:00','permalink':'https://example.org/film','details':'RATING: G RUNTIME: Approx. 45 minutes.','rset':json.dumps([{'type':'EXDATE','EXDATE':{'date':'2026-11-16T00:00:00'}}])}
   self.assertEqual(movies.parse_slsc('eventSources: '+json.dumps([[event]])),[])
+  event['rset']=json.dumps([{'type':'EXDATE','EXDATE':{'date':'2026-11-16T20:00:00-06:00'}}])
+  self.assertEqual(len(movies.parse_slsc('eventSources: '+json.dumps([[event]]))),1)
   event['rset']='[]';p=movies.parse_slsc('eventSources: '+json.dumps([[event]]))[0]['properties'];self.assertEqual(p['runtimeMinutes'],45);self.assertEqual(p['contentRating'],'G')
- def test_empty_omnimax_bulk_calendar_is_partial_not_authoritative(self):
-  self.assertTrue(movies.partial_source('slsc',[]))
-  self.assertFalse(movies.partial_source('slsc-upcoming',[]))
-  future={'properties':{'start':(movies.NOW+movies.dt.timedelta(days=1)).isoformat()}}
-  self.assertFalse(movies.partial_source('slsc',[future]))
+ def test_sparse_omnimax_bulk_calendar_keeps_last_verified_future_keys(self):
+  # One future row from the published December 26 schedule, exact widget
+  # fixtures, and a separate explicit cancellation. No external requests.
+  url='https://www.slsc.org/event/omnimax-secrets-of-the-sea/'
+  title='Secrets of the Sea'
+  old_checked='2026-12-18T12:03:04+00:00'
+  now=movies.dt.datetime.fromisoformat('2026-12-25T12:00:00+00:00')
+  matching='2026-12-26T10:00:00-06:00'
+  cancelled='2026-12-26T13:15:00-06:00'
+  authentic={'title':'OMNIMAX: Lost Wolves of Yellowstone','start':'2026-12-26T11:00:00-06:00',
+             'permalink':'https://www.slsc.org/event/omnimax-lost-wolves-of-yellowstone-3/',
+             'details':'RUNTIME: Approx. 45 minutes.','rset':'[]'}
+  cancel={'title':'OMNIMAX: '+title,'start':cancelled,'permalink':url,
+          'rset':json.dumps([{'type':'EXDATE','EXDATE':{'date':cancelled}}])}
+  bulk='eventSources: '+json.dumps([[authentic,cancel]])
+  widget=''
+  for name,start in [(title,'2026-12-26T16:00:00+00:00'),(title,cancelled),
+                     ('Deep Sky','2026-12-26T15:45:00-06:00'),('Dune: Part Three','2026-12-26T17:30:00-06:00')]:
+   stamp=int(movies.dt.datetime.fromisoformat(start).timestamp())
+   widget+=f'<a href="{url}?eventstart={stamp}">OMNIMAX: {name}</a>'
+  def previous(start):
+   return movies.feature(title,start,'Saint Louis Science Center OMNIMAX',[-90.27,38.63],url,
+                         'slsc','SLSC calendar',runtimeMinutes=45,contentRating='G',sourceCheckedAt=old_checked)
+  prior=[previous(matching),previous(cancelled),previous('2027-01-30T10:00:00-06:00'),
+         previous('2026-12-25T06:00:00-06:00')]
+  self.assertEqual(len(movies.parse_slsc_upcoming(widget)),4)
+  def get(url):
+   if url==movies.SLSC:return bulk
+   return widget
+  with tempfile.TemporaryDirectory() as directory, contextlib.redirect_stdout(io.StringIO()):
+   root=Path(directory)
+   (root/'movie-screenings.json').write_text(json.dumps({'features':prior}))
+   with patch.multiple(movies,ROOT=root,NOW=now,CHECKED=now.isoformat(),THEATERS=[]),patch.object(movies,'get',get):
+    movies.main()
+   result=json.loads((root/'movie-screenings.json').read_text())
+  health={s['source']:s for s in result['sources']}
+  self.assertEqual(health['slsc']['status'],'partial')
+  self.assertEqual(health['slsc']['retainedCount'],2)
+  self.assertEqual(health['slsc']['count'],1)
+  self.assertEqual(health['slsc']['missingFutureCount'],2)
+  self.assertEqual(health['slsc']['previousThrough'],'2027-01-30')
+  self.assertEqual(health['slsc']['bulkThrough'],'2026-12-26')
+  self.assertNotIn('checkedAt',health['slsc'])
+  rows={x['properties']['start']:x['properties'] for x in result['features']}
+  self.assertEqual(len(rows),5)
+  self.assertNotIn(cancelled,rows)
+  self.assertNotIn(prior[-1]['properties']['start'],rows)
+  self.assertEqual(rows[matching]['id'],prior[0]['properties']['id'])
+  self.assertEqual(rows[matching]['runtimeMinutes'],45)
+  self.assertEqual(rows[matching]['sourceCheckedAt'],old_checked)
+  self.assertEqual(rows[matching]['widgetCheckedAt'],now.isoformat())
+  self.assertEqual(rows[authentic['start']]['sourceCheckedAt'],now.isoformat())
  def test_funnybone_retains_still_linked_card_when_time_temporarily_missing(self):
   html='''
   <div class="schedule"><h3>Parsed Show</h3><div class="performanceRow"><span class="performanceDate">TUESDAY, DECEMBER 15</span><span class="performanceTime">Show: 7:30 PM</span><a class="performanceTicketBtn" href="https://tickets.example/parsed"></a></div></div>

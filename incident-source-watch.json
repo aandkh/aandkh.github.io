@@ -2456,6 +2456,24 @@
       "title": "New Haven man accused of abusing his elderly parents",
       "url": "https://www.firstalert4.com/2026/12/23/new-haven-man-accused-abusing-his-elderly-parents/"
     },
+    "https://www.firstalert4.com/2026/12/24/2-injured-shooting-florissant-home/": {
+      "changedAt": "2026-12-25T12:08:39.898852+00:00",
+      "discoveredAt": "2026-12-25T12:08:39.898852+00:00",
+      "publishedAt": "2026-12-24T23:08:33+00:00",
+      "review": {
+        "checkedAt": "2026-12-25T12:10:17.772478+00:00",
+        "disposition": "mapped",
+        "note": "Added as a December 24 Florissant shooting, two reported injuries, with the approximate public road block.",
+        "revision": "fbb63d878e0517332194ef2527e4c564e63fdeeb76f607c446744ba0e194a5c9"
+      },
+      "revision": "fbb63d878e0517332194ef2527e4c564e63fdeeb76f607c446744ba0e194a5c9",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "2 injured in shooting at Florissant home",
+      "url": "https://www.firstalert4.com/2026/12/24/2-injured-shooting-florissant-home/"
+    },
     "https://www.firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say/": {
       "changedAt": "2026-12-24T12:02:56.538458+00:00",
       "discoveredAt": "2026-12-24T12:02:56.538458+00:00",
@@ -2472,11 +2490,29 @@
       ],
       "title": "Man shot while waiting for rideshare in south St. Louis, police say",
       "url": "https://www.firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say/"
+    },
+    "https://www.firstalert4.com/2026/12/24/troy-couple-charged-after-police-say-child-was-forced-sleep-kitchen-floor-soiled-clothing/": {
+      "changedAt": "2026-12-25T12:08:39.898852+00:00",
+      "discoveredAt": "2026-12-25T12:08:39.898852+00:00",
+      "publishedAt": "2026-12-24T15:35:28+00:00",
+      "review": {
+        "checkedAt": "2026-12-25T12:10:17.858294+00:00",
+        "disposition": "outside-region",
+        "note": "Troy, Missouri is outside the St. Louis City and County coverage boundary.",
+        "revision": "0bfacca3ee41ef6b4e8daf3e62313c6f2525e6b325e123bdbf0a4303f8dc3380"
+      },
+      "revision": "0bfacca3ee41ef6b4e8daf3e62313c6f2525e6b325e123bdbf0a4303f8dc3380",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Troy couple charged after police say child was forced to sleep on kitchen floor in soiled clothing",
+      "url": "https://www.firstalert4.com/2026/12/24/troy-couple-charged-after-police-say-child-was-forced-sleep-kitchen-floor-soiled-clothing/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/24/2-injured-shooting-florissant-home/",
         "https://www.firstalert4.com/2026/12/24/maplewood-firefighters-give-out-holiday-gifts-community-event/",
         "https://www.firstalert4.com/2026/12/23/dozens-flights-out-lambert-delayed-during-busy-holiday-travel-day/",
         "https://www.firstalert4.com/2026/12/24/christmas-eve-phone-call-that-saved-life/",
@@ -2495,18 +2531,19 @@
         "https://www.firstalert4.com/2026/12/19/lost-power-during-thanksgiving-storm-you-could-get-150-groceries/",
         "https://www.firstalert4.com/2026/12/19/lender-northern-village-apartments-says-foreclosure-proceedings-have-begun-residents-say-good-riddance-current-owner/",
         "https://www.firstalert4.com/2026/12/18/state-files-discipline-peace-officer-license-former-riverview-captain/",
-        "https://www.firstalert4.com/2026/12/18/special-school-district-reaches-agreement-with-doj-over-use-seclusion-restraint/",
-        "https://www.firstalert4.com/2026/12/18/make-a-wish-surprises-local-8-year-old-with-disneyland-trip/"
+        "https://www.firstalert4.com/2026/12/18/special-school-district-reaches-agreement-with-doj-over-use-seclusion-restraint/"
       ],
-      "contentChangedAt": "2026-12-24T12:02:56.538458+00:00",
-      "etag": "W/\"14c10-J1HLrlkdje4iW7ZIWrN4X+QfmXw\"",
-      "lastModified": "Thu, 24 Dec 2026 12:03:00 GMT",
-      "latestPublishedAt": "2026-12-24T04:34:28+00:00",
-      "oldestPublishedAt": "2026-12-18T04:40:59+00:00",
+      "contentChangedAt": "2026-12-25T12:08:39.898852+00:00",
+      "etag": "W/\"14b62-wexQFtHlpK9ePV9idX4l+pVJjCA\"",
+      "lastModified": "Fri, 25 Dec 2026 12:08:45 GMT",
+      "latestPublishedAt": "2026-12-24T23:08:33+00:00",
+      "oldestPublishedAt": "2026-12-18T17:46:41+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/24/2-injured-shooting-florissant-home/",
+        "https://www.firstalert4.com/2026/12/24/troy-couple-charged-after-police-say-child-was-forced-sleep-kitchen-floor-soiled-clothing/",
         "https://www.firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say/",
         "https://www.firstalert4.com/2026/12/23/maryville-police-release-video-incident-gas-station/",
         "https://www.firstalert4.com/2026/12/23/new-haven-man-accused-abusing-his-elderly-parents/",
@@ -2519,20 +2556,18 @@
         "https://www.firstalert4.com/2026/12/21/ozarks-unsolved-springfield-police-release-composite-unidentified-2-decade-old-remains-case/",
         "https://www.firstalert4.com/2026/12/21/fight-investigation-east-st-louis-leads-child-sexual-abuse-material-charge/",
         "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/",
-        "https://www.firstalert4.com/2026/12/21/police-troy-missouri-woman-forced-child-run-down-road-without-coat-winter-weather/",
         "https://www.firstalert4.com/2026/12/19/suspect-indicted-connection-with-downtown-st-louis-homicide/",
         "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/",
         "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/",
         "https://www.firstalert4.com/2026/12/18/man-sentenced-st-louis-city-arson-attempt/",
         "https://www.firstalert4.com/2026/12/18/state-files-discipline-peace-officer-license-former-riverview-captain/",
-        "https://www.firstalert4.com/2026/12/17/downtown-business-damaged-during-overnight-break-in/",
-        "https://www.firstalert4.com/2026/12/17/wood-river-man-accused-having-child-sexual-abuse-material/"
+        "https://www.firstalert4.com/2026/12/17/downtown-business-damaged-during-overnight-break-in/"
       ],
-      "contentChangedAt": "2026-12-24T12:02:56.538458+00:00",
-      "etag": "W/\"f355-+bX19tTcMBr33N9GoShd+GO/Mnw\"",
-      "lastModified": "Thu, 24 Dec 2026 11:58:08 GMT",
-      "latestPublishedAt": "2026-12-24T11:24:10+00:00",
-      "oldestPublishedAt": "2026-12-17T20:35:09+00:00",
+      "contentChangedAt": "2026-12-25T12:08:39.898852+00:00",
+      "etag": "W/\"f1b8-7x6+p9O6rL2gWhiBIcGDShv0zAo\"",
+      "lastModified": "Fri, 25 Dec 2026 12:08:48 GMT",
+      "latestPublishedAt": "2026-12-24T23:08:33+00:00",
+      "oldestPublishedAt": "2026-12-17T20:41:57+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
