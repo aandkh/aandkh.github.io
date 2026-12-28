@@ -2,6 +2,7 @@ import {weatherJson,weatherAbort} from './weather-request.js?v=20261117-weather-
 import {knownNwsGrid} from './nws-grid-points.js?v=20261117-performance';
 
 // Direct public NWS fallback when the map API cannot supply its richer forecast.
+export const PRIMARY_FORECAST_TIMEOUT_MS=14000;
 const directions=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'];
 const finite=v=>typeof v==='number'&&Number.isFinite(v);
 export function nwsHourlyFallback(payload,{lat,lng,now=Date.now()}={}){
@@ -41,7 +42,7 @@ function linkedTask(load,{signal,timeout}){
  });
  return{promise,cancel:()=>controller.abort()};
 }
-export async function loadWeatherForecast(lat,lng,{loadPrimary,signal,fetcher=fetch,onUpdate,force=false,now=Date.now(),cache=forecastCache(fetcher),primaryTimeout=8000}={}){
+export async function loadWeatherForecast(lat,lng,{loadPrimary,signal,fetcher=fetch,onUpdate,force=false,now=Date.now(),cache=forecastCache(fetcher),primaryTimeout=PRIMARY_FORECAST_TIMEOUT_MS}={}){
  const key=forecastKey(lat,lng),hit=cache.get(key);
  if(signal?.aborted)throw signal.reason||weatherAbort();
  if(!force&&hit&&now-hit.at>=0&&now-hit.at<300000&&usable(hit.result,now)){onUpdate?.(hit.result);return hit.result;}

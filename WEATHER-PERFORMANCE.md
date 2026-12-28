@@ -62,6 +62,31 @@ full station forecasts. There is no automatic map-startup radar warm call.
 Playback frame timestamps, tile readiness, selected time, and paused shared
 links are unchanged. Late station results cannot redraw an obsolete station set.
 
+The December 28 playback repair prewarms only the small HRRR run metadata
+when the map is idle (not on Save-Data connections); radar images and station
+forecasts still wait for Play. It uses the existing archived, exact-model-run
+imagery and original native tile resolution, next-six-hour forecast window and
+past-hour separation. On cold launch, the first two frames can load together.
+Once a frame is shown, rolling prefetch keeps only two look-ahead frames; at
+most four layers can exist during a handoff. Every tile request group is bounded
+to seven seconds. Missing forecast frames are skipped during playback without
+changing the label on the last visible frame, and repeated failures pause with
+an in-panel retry. A missing source or frame is never presented as a dry
+forecast. Shared views remain paused, and manual scrubbing still selects the
+requested timestamp; it does not automatically substitute a missing frame.
+
+On December 28 a direct NWS hour request stalled past 12 seconds while the backend returned HTTP 200 in 9.26 seconds, beyond the old eight-second cutoff. The backend now has a bounded fourteen-second budget; fast direct responses still display immediately.
+
+Earlier live source check (November 25): the IEM run metadata returned HTTP 200 with its
+actual run timestamp. Nine exact-run native-resolution tiles for a desktop
+St. Louis viewport returned HTTP 200 in 3.8–4.8 seconds under this test network;
+another exact-run tile took longer than 15 seconds. These are sample request
+times, not end-user/browser timings.
+
+```sh
+node scripts/forecast-playback-test.mjs
+```
+
 Observation expiry checks no longer request layouts when readings/visibility are
 unchanged. Unrelated Leaflet layer additions/removals no longer schedule weather
 work; the shared badge registry still reports actual badge/control arrivals.

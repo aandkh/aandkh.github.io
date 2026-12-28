@@ -44,7 +44,7 @@ test('Departed-view downloads release slots immediately; obsolete responses cann
  let currentZoom=3;const f=fixture({concurrency:2,batch:true,priority:c=>c.z===currentZoom?c.x:Infinity});try{
   f.add('old-a',1);f.add('old-b',2);f.tick(0);const late=f.images[0].onload;
   currentZoom=4;f.add('new',1,4);f.queue.updateView();f.tick(0);assert.equal(f.images.length,3);assert(f.images.slice(0,2).every(i=>i.aborted));assert.equal(f.states.at(-1).total,1);assert.equal(f.states.at(-1).pending,1);assert.equal(f.states.at(-1).failed,0);
-  late();assert.equal(f.painted.length,0);f.images[2].onload();assert.equal(f.painted[0].key,'new');assert.equal(f.states.at(-1).available,1);assert.equal(f.states.at(-1).status,'ready');assert.equal(f.states.at(-1).coverage,'unknown');assert.equal(f.states.at(-1).observedAt,null);assert(f.completed.filter(x=>x.key.startsWith('old')).every(x=>x.error===null),'view cancellation is not a reported source failure');
+  late();assert.equal(f.painted.length,0);f.images[2].onload();assert.equal(f.painted[0].key,'new');assert.equal(f.states.at(-1).available,1);assert.equal(f.states.at(-1).status,'ready');assert.equal(f.states.at(-1).coverage,'unknown');assert.equal(f.states.at(-1).observedAt,null);assert.equal(f.completed.filter(x=>x.key.startsWith('old')).length,0,'cancelled blank canvases must not signal Leaflet tile readiness');currentZoom=3;f.queue.updateView();f.tick(0);f.images[3].onload();assert.equal(f.completed.find(x=>x.key==='old-a')?.error,null,'returning to the cancelled tile settles only after paint');
  }finally{f.queue.destroy();}assert.equal(f.timers.size,0);
 });
 
@@ -84,4 +84,13 @@ test('Grid layer lifecycle follows the new zoom and removes viewport listeners a
   zoom=3;layer.createTile({z:3,x:2,y:3},()=>{});listeners.get('zoomend')();await new Promise(resolve=>setTimeout(resolve,1));assert.equal(images.length,2);assert.equal(images[0].aborted,true);assert.match(images[1].src,/\/3\/2\/3\.png/);assert.equal(states.at(-1).total,1);assert.equal(states.at(-1).pending,1);
   layer.fire('remove');assert.equal(images[1].aborted,true);assert.equal(listeners.size,0);assert.equal(states.at(-1).status,'idle');
  }finally{layer?.fire('remove');for(const key of Object.keys(saved))if(saved[key]===undefined)delete globalThis[key];else globalThis[key]=saved[key];}
+});
+
+
+test('A failed blank replacement keeps parent eligibility and settles on a later successful retry',()=>{
+ const f=fixture();try{
+  f.add('replacement');f.images[0].onerror();f.tick(500);f.images[1].onerror();
+  assert.equal(f.states.at(-1).status,'error');assert.equal(f.completed.length,0);
+  f.queue.refresh({force:true});f.images[2].onload();assert.equal(f.painted.length,1);assert.deepEqual(f.completed,[{key:'replacement',error:null}]);
+ }finally{f.queue.destroy();}
 });

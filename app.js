@@ -15,7 +15,7 @@ import {createObservedRadar} from './observed-radar.js?v=20261117-weather-suite'
 import {createWeatherAlerts} from './weather-alerts.js?v=20261126-winter-warning';
 import {fetchSnowReports} from './winter-snow-reports.js?v=20261126-snow-totals';
 import {createWarningBanner,alertFeature,appendAlertDetails} from './weather-alert-ui.js?v=20261126-snow-totals';
-import {createTrafficFlowLayer} from './traffic-flow.js?v=20261117-construction-layer';
+import {createTrafficFlowLayer} from './traffic-flow.js?v=20261228-forecast-traffic-recovery';
 import {referenceLayer,referenceLayerFile} from './reference-layers.js?v=20261119-repair';
 import {selectionAnchor,selectionFeatureId} from './selection-focus.js?v=20261117-close-selection';
 import {createSpotExplorer} from './spot-explorer.js?v=20261117-seasonal-stories';
@@ -30,7 +30,7 @@ import {createViewportGeometryLayer} from './viewport-geometry.js?v=20261117-per
 import {loadFloodplains,createFloodplainLayer,floodLabel,appendFloodKey} from './floodplains.js?v=20261117-performance';
 import {EVENT_LAYERS,eventDiscoverable,eventHasStarted,isEventDate,createEventExpiryClock} from './event-lifecycle.js?v=20261116-full-speed';
 import {installMapCredits} from './map-attribution.js?v=20261118-station-feed';
-import {loadWeatherForecast} from './forecast-fallback.js?v=20261117-weather-suite';
+import {loadWeatherForecast,PRIMARY_FORECAST_TIMEOUT_MS} from './forecast-fallback.js?v=20261228-forecast-recovery';
 import {PARK_SORTS,enrichParkAnalytics,availableParkSorts,sortParkAnalytics,parkSummary,filterParkAnalytics,appendParkAnalytics} from './park-analytics.js?v=20261116-security';
 import {quietParksSnapshot,enrichQuieterSurroundings,sortQuieterSurroundings,quieterSummary,appendQuieterDetails} from './quieter-surroundings.js?v=20261116-security';
 import {JOYRIDES_SORTS,joyrideRoutes,availableJoyrideSorts,sortJoyrides,joyrideSummary,appendJoyrideDetails} from './joyrides.js?v=20261116-security';
@@ -58,7 +58,7 @@ import {attachSuggestions} from './search-suggestions.js?v=20261117-performance'
 import {createSearchClient} from './search-worker-client.js?v=20261117-performance';
 import {loadSearchFeature,safeSearchSourceFile} from './search-catalog.js?v=20261117-performance';
 import {SEARCH_ACTIONS,findSearchActionTarget} from './search-actions.js?v=20261117-performance';
-import {createFutureRadar} from './future-radar.js?v=20261117-weather-suite';
+import {createFutureRadar} from './future-radar.js?v=20261228-forecast-recovery';
 import {searchLayers} from './explore.js?v=20261116-wildlife-heat';
 import {placeHash,readPlaceHash,placeState,findSharedFeature,encodeViewState,decodeViewState,isViewHash} from './short-links.js?v=20261117-construction-layer';
 import {appendPlaceNavigation} from './place-navigation.js?v=20261115-road-insights';
@@ -247,7 +247,7 @@ async function inspectSpot(point){
   const inspector=createSpotInspector({...point,signal:controller.signal,loadedLayers:data,layerModes,loadAirSources:loadAirMonitors,fetchJson:readSpotSource,fetchLayer:async(id,options={})=>{
    const {mode='',lat=point.lat,lng=point.lng,bbox,signal=controller.signal}=options;const query=new URLSearchParams({bbox:Array.isArray(bbox)?bbox.join(','):bbox||[Math.max(REGION.west,lng-.035),Math.max(REGION.south,lat-.028),Math.min(REGION.east,lng+.035),Math.min(REGION.north,lat+.028)].join(','),mode,lat:String(lat),lng:String(lng)});
    if(id==='air')return loadRegionalAir(mode,{signal});
-   if(id==='weather')return loadWeatherForecast(lat,lng,{signal,loadPrimary:async({signal:forecastSignal})=>{const response=await apiFetch('/api/layers/weather?'+query,{signal:AbortSignal.any([forecastSignal,AbortSignal.timeout(8000)])});if(!response.ok)throw Error('Forecast unavailable');return response.json();}});
+   if(id==='weather')return loadWeatherForecast(lat,lng,{signal,loadPrimary:async({signal:forecastSignal})=>{const response=await apiFetch('/api/layers/weather?'+query,{signal:forecastSignal});if(!response.ok)throw Error('Forecast unavailable');return response.json();}});
    const response=await apiFetch('/api/layers/'+id+'?'+query,{signal:AbortSignal.any([signal,AbortSignal.timeout(12000)])});if(!response.ok)throw Error('Source unavailable');return response.json();
   },onSection:section=>{if(revision===spotRevision&&!controller.signal.aborted)spotUI.updateSection(section.id,section,token);}});
   spotInspector=inspector;await inspector.start();if(revision===spotRevision&&!controller.signal.aborted)spotUI.finish(token);
@@ -661,7 +661,7 @@ async function loadLayer(id,{force=false}={}){
   }else if(id==='radar'){
    result=await loadRadarMetadata(mode,{signal:controller.signal,force,loadPrimary:({signal})=>remote('radar',8000,signal),onUpdate:commit});
   }else if(id==='weather'){
-   result=await loadWeatherForecast(center.lat,center.lng,{signal:controller.signal,force,loadPrimary:({signal})=>remote('weather',8000,signal),onUpdate:value=>{if(commit(value)&&weatherPanelOpen)renderWeather();}});
+   result=await loadWeatherForecast(center.lat,center.lng,{signal:controller.signal,force,loadPrimary:({signal})=>remote('weather',PRIMARY_FORECAST_TIMEOUT_MS,signal),onUpdate:value=>{if(commit(value)&&weatherPanelOpen)renderWeather();}});
   }else if(id==='rivers')result=await loadRiverGauges(()=>remote('rivers',7500),{signal:controller.signal});
   else result=await remote();
   if(id==='rivers'){result=await enrichRivers(result);result=await riverAverages(result);}
@@ -1302,7 +1302,7 @@ async function chooseGlobalSuggestion(item){
  }catch{if(revision!==searchSelectionRevision||!openingHeader?.isConnected||$('#detail').hidden)return;if(feature){feature={...feature,properties:{...feature.properties,description:'Details could not load. Try this result again.'}};showFeature(id,feature);}else toast('This result could not load. Please try again.');}
 }
 placeSuggestions=attachSuggestions($('#place-search'),{limit:14,debounceMs:70,onQuery:query=>{if(currentResultsLayer!=='traffic')prepareGlobalSearch(query);},suggest:query=>currentResultsLayer==='traffic'?[]:query?globalMatches(query):[],choose:chooseGlobalSuggestion});
-if(!navigator.connection?.saveData)(window.requestIdleCallback||((fn)=>setTimeout(fn,2000)))(()=>globalSearch.load());
+if(!navigator.connection?.saveData)(window.requestIdleCallback||((fn)=>setTimeout(fn,2000)))(()=>{globalSearch.load();futureRadar.warm();});
 
 
 function crimeControls(){const host=el('div','insight-card');const views=layerChoices('crime-view',[{value:'recent',label:'Crimes & Crashes'},{value:'violent',label:'Annual crime rates'}],layerModes.crime==='recent'?'recent':'violent','Crime view',value=>{layerModes.crime=value;removeDrawing('crime');loadLayer('crime');});host.append(views);if(layerModes.crime==='recent'){host.append(incidentExplorer(data.get('crime'),()=>loadLayer('crime')));return host;}host.append(el('strong','','Combine crime categories'),el('p','small','2025 reported city rates. Lowest reported rate is not a guarantee of safety. Missing counts are excluded.'));for(const [id,name]of Object.entries(CRIME_TYPES)){const label=el('label','crime-check'),input=el('input');input.type='checkbox';input.checked=crimeTypes.includes(id);input.onchange=()=>{crimeTypes=input.checked?[...crimeTypes,id]:crimeTypes.filter(x=>x!==id);const d=data.get('crime');if(d){const combined=combineCrime(d,crimeTypes);data.set('crime',combined);removeDrawing('crime');drawFeatures('crime',combined);}renderLayers();renderResults();};label.append(input,document.createTextNode(name));host.append(label);}const sort=el('select');sort.setAttribute('aria-label','Sort crime results');for(const [value,name]of [['low','Lowest reported rate'],['high','Highest reported rate'],['count','Most reported offenses']]){const option=el('option','',name);option.value=value;sort.append(option);}sort.value=crimeSort;sort.onchange=()=>{crimeSort=sort.value;renderResults();};host.append(sort);return host;}

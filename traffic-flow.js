@@ -60,7 +60,9 @@ export function createTrafficTileQueue({url,onStatus=()=>{},createImage=()=>new 
    if(finished)return;finished=true;cleanImage();cancel(retryTimer);tile.stop=null;tile.running=false;active--;
    if(tiles.has(tile.key)){
     tile.failed=!obsolete&&!!error;if(!obsolete){tile.frame=requestedFrame;tile.retryAfter=error?now()+30000:0;}expire(tile);
-    if(!tile.settled){tile.settled=true;tile.done(obsolete?null:error);}
+    // Leaflet treats its callback as readiness even when passed an error.
+    // Keep the old zoom's painted parent until a replacement really paints.
+    if(!obsolete&&!error&&!tile.settled){tile.settled=true;tile.done(null);}
     if(!obsolete&&requestedFrame!==frame)enqueue(tile);
    }
    // Leaflet prunes old-zoom tiles in one synchronous pass. Let that finish

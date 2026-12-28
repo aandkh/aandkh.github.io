@@ -55,6 +55,21 @@ const richer={weather:{forecastUpdatedAt:stamp,hourly:[{time:new Date(now).toISO
  let primarySignal;const fetcher=async url=>Response.json(url.includes('/points/')?{properties:{forecastHourly:grid}}:hourly);
  const result=await loadWeatherForecast(38.7,-90.4,{fetcher,now,cache:new Map(),loadPrimary:({signal})=>{primarySignal=signal;return new Promise(()=>{});}});assert(result.weather.hourly.length);assert(primarySignal.aborted);
 }
+// An unavailable direct NWS route still allows the backend to return after
+// the old 8 s cutoff. Use a virtual abort clock instead of sleeping 9 s.
+{
+ const originalTimeout=AbortSignal.timeout,deadlines=[],updates=[],backend=deferred(),direct=deferred();
+ try{
+  AbortSignal.timeout=ms=>{const controller=new AbortController();deadlines.push({ms,controller});return controller.signal;};
+  const pending=loadWeatherForecast(38.63,-90.4,{now,cache:new Map(),fetcher:()=>direct.promise,loadPrimary:()=>backend.promise,onUpdate:value=>updates.push(value)});
+  await tick();
+  for(const {ms,controller} of deadlines)if(ms<=9500)controller.abort(Error('fixture timeout'));
+  direct.reject(Error('NWS route unavailable'));
+  backend.resolve(richer);
+  assert.equal(await pending,richer);assert.deepEqual(updates,[richer]);
+  assert(deadlines.some(({ms})=>ms===14000),'backend has a bounded 14-second budget');
+ }finally{AbortSignal.timeout=originalTimeout;}
+}
 // Closing a panel suppresses all late updates; a known recent forecast is
 // retained only with an explicit saved-forecast label and its original dates.
 {

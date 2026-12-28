@@ -35,5 +35,5 @@ test('Production playback retains layers across pan and avoids intermediate zoom
  assert(!source.includes('viewKey!==viewportKey()'),'exact bounds must not discard every cached tile');
  assert(source.includes('updateWhenZooming:false'),'only final zoom requests new tiles');
  assert(source.includes('viewportFrame=requestAnimationFrame'),'await Leaflet viewport load events before checking readiness');
- assert(source.includes('trim([i,i+1])'),'only current and next frames stay decoded');
+ assert(source.includes('const ahead=2')&&source.includes('trim([i,...(playing?buffer(i):[])])'),'only current and two look-ahead frames stay decoded after a commit');
 });
