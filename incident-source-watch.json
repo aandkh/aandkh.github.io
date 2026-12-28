@@ -2507,11 +2507,31 @@
       ],
       "title": "Troy couple charged after police say child was forced to sleep on kitchen floor in soiled clothing",
       "url": "https://www.firstalert4.com/2026/12/24/troy-couple-charged-after-police-say-child-was-forced-sleep-kitchen-floor-soiled-clothing/"
+    },
+    "https://www.firstalert4.com/2026/12/27/university-city-police-respond-possible-shooting/": {
+      "changedAt": "2026-12-28T12:05:22.028262+00:00",
+      "discoveredAt": "2026-12-28T12:05:22.028262+00:00",
+      "publishedAt": "2026-12-27T23:19:18+00:00",
+      "review": {
+        "checkedAt": "2026-12-28T12:07:01.084722+00:00",
+        "disposition": "mapped",
+        "note": "Verified December 27 date, approximate public intersection, University City jurisdiction and one reported death; archived the sourced case.",
+        "revision": "71513c1d424c2270abf8ae2ee48d12275fc19e4326f7f4d6afd41e9f9a60b29a"
+      },
+      "revision": "71513c1d424c2270abf8ae2ee48d12275fc19e4326f7f4d6afd41e9f9a60b29a",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Man killed in University City shooting, police investigating",
+      "url": "https://www.firstalert4.com/2026/12/27/university-city-police-respond-possible-shooting/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/28/flight-delays-traffic-affect-travelers-st-louis-one-2026s-busiest-travel-days/",
+        "https://www.firstalert4.com/2026/12/27/university-city-police-respond-possible-shooting/",
+        "https://www.firstalert4.com/2026/12/27/hidden-valley-ski-resort-opens-season-wildwood/",
         "https://www.firstalert4.com/2026/12/24/2-injured-shooting-florissant-home/",
         "https://www.firstalert4.com/2026/12/24/maplewood-firefighters-give-out-holiday-gifts-community-event/",
         "https://www.firstalert4.com/2026/12/23/dozens-flights-out-lambert-delayed-during-busy-holiday-travel-day/",
@@ -2528,16 +2548,13 @@
         "https://www.firstalert4.com/2026/12/20/volunteers-lay-thousands-wreaths-jefferson-barracks-ahead-christmas/",
         "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/",
         "https://www.firstalert4.com/2026/12/20/man-killed-head-on-crash-flordell-hills/",
-        "https://www.firstalert4.com/2026/12/19/lost-power-during-thanksgiving-storm-you-could-get-150-groceries/",
-        "https://www.firstalert4.com/2026/12/19/lender-northern-village-apartments-says-foreclosure-proceedings-have-begun-residents-say-good-riddance-current-owner/",
-        "https://www.firstalert4.com/2026/12/18/state-files-discipline-peace-officer-license-former-riverview-captain/",
-        "https://www.firstalert4.com/2026/12/18/special-school-district-reaches-agreement-with-doj-over-use-seclusion-restraint/"
+        "https://www.firstalert4.com/2026/12/19/lost-power-during-thanksgiving-storm-you-could-get-150-groceries/"
       ],
-      "contentChangedAt": "2026-12-25T12:08:39.898852+00:00",
-      "etag": "W/\"14b62-wexQFtHlpK9ePV9idX4l+pVJjCA\"",
-      "lastModified": "Fri, 25 Dec 2026 12:08:45 GMT",
-      "latestPublishedAt": "2026-12-24T23:08:33+00:00",
-      "oldestPublishedAt": "2026-12-18T17:46:41+00:00",
+      "contentChangedAt": "2026-12-28T12:05:22.028262+00:00",
+      "etag": "W/\"140a9-3SModMusNzGE8n0KWch5VJiuSWQ\"",
+      "lastModified": "Mon, 28 Dec 2026 12:05:25 GMT",
+      "latestPublishedAt": "2026-12-28T04:56:20+00:00",
+      "oldestPublishedAt": "2026-12-19T04:26:43+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {

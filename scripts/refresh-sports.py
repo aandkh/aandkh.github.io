@@ -63,6 +63,14 @@ def parse_nhl(text,url):
   result.append(feature('nhl:blues','Blues vs. '+opponent,game['startTimeUTC'],'enterprise','https://www.nhl.com/blues/schedule','Hockey',team='St. Louis Blues',sourceUrl=url,sourceId=str(game['id'])))
  return result
 
+def preserve_official_ids(rows,previous):
+ ids={(p['refreshGroup'],p['sourceId']):p['id'] for f in previous
+      if (p:=f['properties']).get('refreshGroup') and p.get('sourceId')}
+ for f in rows:
+  p=f['properties']
+  key=(p.get('refreshGroup'),p.get('sourceId'))
+  if key in ids:p['id']=ids[key]
+
 def main():
  end=(NOW.date()+dt.timedelta(days=365)).isoformat();mlb=f'https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=138&startDate={NOW.date()}&endDate={end}'
  nhl=f'https://api-web.nhle.com/v1/club-schedule-season/STL/{SEASON}{SEASON+1}'
@@ -82,7 +90,9 @@ def main():
    if status['status']=='ok':rows+=events;success.add(group)
  for f in read('sports-reviewed.json')['features']:
   if f['properties'].get('refreshGroup') not in success:rows.append(f)
- for f in read('sports-events.json')['features']:
+ previous=read('sports-events.json')['features']
+ preserve_official_ids(rows,previous)
+ for f in previous:
   if f['properties'].get('refreshGroup') not in success:rows.append(f)
  unique={}
  for f in rows:
