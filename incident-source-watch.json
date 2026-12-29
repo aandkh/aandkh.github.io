@@ -2509,26 +2509,116 @@
       "url": "https://www.firstalert4.com/2026/12/24/troy-couple-charged-after-police-say-child-was-forced-sleep-kitchen-floor-soiled-clothing/"
     },
     "https://www.firstalert4.com/2026/12/27/university-city-police-respond-possible-shooting/": {
-      "changedAt": "2026-12-28T12:05:22.028262+00:00",
+      "changedAt": "2026-12-29T12:06:06.141558+00:00",
       "discoveredAt": "2026-12-28T12:05:22.028262+00:00",
       "publishedAt": "2026-12-27T23:19:18+00:00",
       "review": {
-        "checkedAt": "2026-12-28T12:07:01.084722+00:00",
+        "checkedAt": "2026-12-29T12:07:22.459282+00:00",
         "disposition": "mapped",
-        "note": "Verified December 27 date, approximate public intersection, University City jurisdiction and one reported death; archived the sourced case.",
-        "revision": "71513c1d424c2270abf8ae2ee48d12275fc19e4326f7f4d6afd41e9f9a60b29a"
+        "note": "Updated the existing December 27 case with attributed charges. Kept the original stable ID, occurrence date and outcome.",
+        "revision": "509922bd7cf4a52e33e2308af33eacb2b547d593486c4f452cc802d32d21f22e"
       },
-      "revision": "71513c1d424c2270abf8ae2ee48d12275fc19e4326f7f4d6afd41e9f9a60b29a",
+      "revision": "509922bd7cf4a52e33e2308af33eacb2b547d593486c4f452cc802d32d21f22e",
       "sources": [
         "firstalert-county"
       ],
-      "title": "Man killed in University City shooting, police investigating",
+      "title": "Brothers arrested, charged in connection with man shot, killed in University City",
       "url": "https://www.firstalert4.com/2026/12/27/university-city-police-respond-possible-shooting/"
+    },
+    "https://www.firstalert4.com/2026/12/28/pacific-chief-police-voluntarily-resigns-following-investigation/": {
+      "changedAt": "2026-12-29T12:06:06.141558+00:00",
+      "discoveredAt": "2026-12-29T12:06:06.141558+00:00",
+      "publishedAt": "2026-12-28T23:25:08+00:00",
+      "review": {
+        "checkedAt": "2026-12-29T12:07:22.203733+00:00",
+        "disposition": "not-incident",
+        "note": "The resignation is an administrative matter. The article does not establish a mappable incident.",
+        "revision": "9ce1bb0e183dae1949effe3f7be846799a3bc99fb7481042d58f02a7da482466"
+      },
+      "revision": "9ce1bb0e183dae1949effe3f7be846799a3bc99fb7481042d58f02a7da482466",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Pacific chief of police voluntarily resigns following investigation",
+      "url": "https://www.firstalert4.com/2026/12/28/pacific-chief-police-voluntarily-resigns-following-investigation/"
+    },
+    "https://www.firstalert4.com/2026/12/28/police-1-dead-1-injured-possible-road-rage-shooting-north-st-louis-county/": {
+      "changedAt": "2026-12-29T12:06:06.141558+00:00",
+      "discoveredAt": "2026-12-29T12:06:06.141558+00:00",
+      "publishedAt": "2026-12-28T15:41:23+00:00",
+      "review": {
+        "checkedAt": "2026-12-29T12:07:21.869265+00:00",
+        "disposition": "already-mapped",
+        "note": "Same December 26 Berkeley Police shooting. Used the follow-up for the approximate time and corridor.",
+        "revision": "73f2be4cf87bfb2ab5d34dd2bc779b2ddaa2762aa4efed5a691fec7f157c58d6"
+      },
+      "revision": "73f2be4cf87bfb2ab5d34dd2bc779b2ddaa2762aa4efed5a691fec7f157c58d6",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "Police: 1 dead, 1 injured in possible road rage shooting in north St. Louis County",
+      "url": "https://www.firstalert4.com/2026/12/28/police-1-dead-1-injured-possible-road-rage-shooting-north-st-louis-county/"
+    },
+    "https://www.firstalert4.com/2026/12/28/police-suspects-use-chain-pull-door-off-worlds-fair-donuts-dismantle-atm/": {
+      "changedAt": "2026-12-29T12:06:06.141558+00:00",
+      "discoveredAt": "2026-12-29T12:06:06.141558+00:00",
+      "publishedAt": "2026-12-28T15:02:25+00:00",
+      "review": {
+        "checkedAt": "2026-12-29T12:07:22.329776+00:00",
+        "disposition": "mapped",
+        "note": "Verified December 28 occurrence and approximate public intersection for the reported business burglary.",
+        "revision": "5573802a873dd552082387921e932cdb93cec48bb6d101dfe484f7adddfda012"
+      },
+      "revision": "5573802a873dd552082387921e932cdb93cec48bb6d101dfe484f7adddfda012",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Police: Suspects use chain to pull door off World’s Fair Donuts, dismantle ATM",
+      "url": "https://www.firstalert4.com/2026/12/28/police-suspects-use-chain-pull-door-off-worlds-fair-donuts-dismantle-atm/"
+    },
+    "https://www.firstalert4.com/2026/12/29/berkeley-police-asking-help-search-suspect-deadly-i-70-shooting/": {
+      "changedAt": "2026-12-29T12:06:06.141558+00:00",
+      "discoveredAt": "2026-12-29T12:06:06.141558+00:00",
+      "publishedAt": "2026-12-29T01:17:23+00:00",
+      "review": {
+        "checkedAt": "2026-12-29T12:07:21.728040+00:00",
+        "disposition": "mapped",
+        "note": "Verified the December 26 occurrence, the approximate I-70 corridor, one death and one injury.",
+        "revision": "baa7b2df5d109da243a5d993ae22d13ea7430ad5bda8db18063786cf82d2ae38"
+      },
+      "revision": "baa7b2df5d109da243a5d993ae22d13ea7430ad5bda8db18063786cf82d2ae38",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Berkeley Police asking for help in search for suspect in deadly I-70 shooting",
+      "url": "https://www.firstalert4.com/2026/12/29/berkeley-police-asking-help-search-suspect-deadly-i-70-shooting/"
+    },
+    "https://www.firstalert4.com/2026/12/29/man-believed-have-crashed-into-deputys-cruiser-led-chase/": {
+      "changedAt": "2026-12-29T12:06:06.141558+00:00",
+      "discoveredAt": "2026-12-29T12:06:06.141558+00:00",
+      "publishedAt": "2026-12-29T00:41:12+00:00",
+      "review": {
+        "checkedAt": "2026-12-29T12:07:21.985196+00:00",
+        "disposition": "outside-region",
+        "note": "The reported pursuit and crash were in Franklin County outside the map region. No serious injury was reported.",
+        "revision": "3b2f83e62a56d34feca236da13077d1606772ea43d6908cf50150af4b525d0de"
+      },
+      "revision": "3b2f83e62a56d34feca236da13077d1606772ea43d6908cf50150af4b525d0de",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man believed to have crashed into deputy’s cruiser, led chase",
+      "url": "https://www.firstalert4.com/2026/12/29/man-believed-have-crashed-into-deputys-cruiser-led-chase/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/29/worried-about-people-cuban-community-stl-react-after-us-launches-strikes-cuba/",
+        "https://www.firstalert4.com/2026/12/28/pacific-chief-police-voluntarily-resigns-following-investigation/",
+        "https://www.firstalert4.com/2026/12/28/hidden-valley-opens-2026-2027-season/",
+        "https://www.firstalert4.com/2026/12/28/police-1-dead-1-injured-possible-road-rage-shooting-north-st-louis-county/",
         "https://www.firstalert4.com/2026/12/28/flight-delays-traffic-affect-travelers-st-louis-one-2026s-busiest-travel-days/",
         "https://www.firstalert4.com/2026/12/27/university-city-police-respond-possible-shooting/",
         "https://www.firstalert4.com/2026/12/27/hidden-valley-ski-resort-opens-season-wildwood/",
@@ -2544,21 +2634,21 @@
         "https://www.firstalert4.com/2026/12/22/former-county-dph-leader-sues-alleging-retaliation-discrimination-based-race-sex/",
         "https://www.firstalert4.com/2026/12/22/long-lines-slow-in-person-property-tax-payments-st-louis-county-deadline-approaches/",
         "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/",
-        "https://www.firstalert4.com/2026/12/20/man-killed-early-saturday-morning-shooting-north-county/",
-        "https://www.firstalert4.com/2026/12/20/volunteers-lay-thousands-wreaths-jefferson-barracks-ahead-christmas/",
-        "https://www.firstalert4.com/2026/12/20/police-investigating-fatal-crash-spanish-lake/",
-        "https://www.firstalert4.com/2026/12/20/man-killed-head-on-crash-flordell-hills/",
-        "https://www.firstalert4.com/2026/12/19/lost-power-during-thanksgiving-storm-you-could-get-150-groceries/"
+        "https://www.firstalert4.com/2026/12/20/man-killed-early-saturday-morning-shooting-north-county/"
       ],
-      "contentChangedAt": "2026-12-28T12:05:22.028262+00:00",
-      "etag": "W/\"140a9-3SModMusNzGE8n0KWch5VJiuSWQ\"",
-      "lastModified": "Mon, 28 Dec 2026 12:05:25 GMT",
-      "latestPublishedAt": "2026-12-28T04:56:20+00:00",
-      "oldestPublishedAt": "2026-12-19T04:26:43+00:00",
+      "contentChangedAt": "2026-12-29T12:06:06.141558+00:00",
+      "etag": "W/\"141db-B2wejla9PpXjTVCp88D+600Erzg\"",
+      "lastModified": "Tue, 29 Dec 2026 12:06:10 GMT",
+      "latestPublishedAt": "2026-12-29T00:29:52+00:00",
+      "oldestPublishedAt": "2026-12-20T22:18:53+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/29/berkeley-police-asking-help-search-suspect-deadly-i-70-shooting/",
+        "https://www.firstalert4.com/2026/12/29/man-believed-have-crashed-into-deputys-cruiser-led-chase/",
+        "https://www.firstalert4.com/2026/12/28/police-1-dead-1-injured-possible-road-rage-shooting-north-st-louis-county/",
+        "https://www.firstalert4.com/2026/12/28/police-suspects-use-chain-pull-door-off-worlds-fair-donuts-dismantle-atm/",
         "https://www.firstalert4.com/2026/12/24/2-injured-shooting-florissant-home/",
         "https://www.firstalert4.com/2026/12/24/troy-couple-charged-after-police-say-child-was-forced-sleep-kitchen-floor-soiled-clothing/",
         "https://www.firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say/",
@@ -2574,17 +2664,13 @@
         "https://www.firstalert4.com/2026/12/21/fight-investigation-east-st-louis-leads-child-sexual-abuse-material-charge/",
         "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/",
         "https://www.firstalert4.com/2026/12/19/suspect-indicted-connection-with-downtown-st-louis-homicide/",
-        "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/",
-        "https://www.firstalert4.com/2026/12/18/military-judge-deliberating-airmans-fate-deadly-drunk-driving-crash/",
-        "https://www.firstalert4.com/2026/12/18/man-sentenced-st-louis-city-arson-attempt/",
-        "https://www.firstalert4.com/2026/12/18/state-files-discipline-peace-officer-license-former-riverview-captain/",
-        "https://www.firstalert4.com/2026/12/17/downtown-business-damaged-during-overnight-break-in/"
+        "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/"
       ],
-      "contentChangedAt": "2026-12-25T12:08:39.898852+00:00",
-      "etag": "W/\"f1b8-7x6+p9O6rL2gWhiBIcGDShv0zAo\"",
-      "lastModified": "Fri, 25 Dec 2026 12:08:48 GMT",
-      "latestPublishedAt": "2026-12-24T23:08:33+00:00",
-      "oldestPublishedAt": "2026-12-17T20:41:57+00:00",
+      "contentChangedAt": "2026-12-29T12:06:06.141558+00:00",
+      "etag": "W/\"d3d5-vkaBwmGnE85PSiBzFVR7/L8gQnA\"",
+      "lastModified": "Tue, 29 Dec 2026 12:06:14 GMT",
+      "latestPublishedAt": "2026-12-29T01:17:23+00:00",
+      "oldestPublishedAt": "2026-12-19T11:32:45+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
