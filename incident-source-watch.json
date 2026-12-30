@@ -2526,16 +2526,16 @@
       "url": "https://www.firstalert4.com/2026/12/27/university-city-police-respond-possible-shooting/"
     },
     "https://www.firstalert4.com/2026/12/28/pacific-chief-police-voluntarily-resigns-following-investigation/": {
-      "changedAt": "2026-12-29T12:06:06.141558+00:00",
+      "changedAt": "2026-12-30T12:07:12.901705+00:00",
       "discoveredAt": "2026-12-29T12:06:06.141558+00:00",
       "publishedAt": "2026-12-28T23:25:08+00:00",
       "review": {
-        "checkedAt": "2026-12-29T12:07:22.203733+00:00",
+        "checkedAt": "2026-12-30T12:08:30.962472+00:00",
         "disposition": "not-incident",
-        "note": "The resignation is an administrative matter. The article does not establish a mappable incident.",
-        "revision": "9ce1bb0e183dae1949effe3f7be846799a3bc99fb7481042d58f02a7da482466"
+        "note": "Changed administrative resignation update. No new mappable incident was established.",
+        "revision": "8a86a69741f2e1fc8eff8d65b277175e24332da3c90e361c3d221c0f59cd60a3"
       },
-      "revision": "9ce1bb0e183dae1949effe3f7be846799a3bc99fb7481042d58f02a7da482466",
+      "revision": "8a86a69741f2e1fc8eff8d65b277175e24332da3c90e361c3d221c0f59cd60a3",
       "sources": [
         "firstalert-county"
       ],
@@ -2610,11 +2610,80 @@
       ],
       "title": "Man believed to have crashed into deputy’s cruiser, led chase",
       "url": "https://www.firstalert4.com/2026/12/29/man-believed-have-crashed-into-deputys-cruiser-led-chase/"
+    },
+    "https://www.firstalert4.com/2026/12/29/police-atm-tampered-with-bank-fountain-park-neighborhood/": {
+      "changedAt": "2026-12-30T12:07:12.901705+00:00",
+      "discoveredAt": "2026-12-30T12:07:12.901705+00:00",
+      "publishedAt": "2026-12-29T15:40:23+00:00",
+      "review": {
+        "checkedAt": "2026-12-30T12:08:30.850913+00:00",
+        "disposition": "mapped",
+        "note": "Verified December 29 response, reported damage and public intersection. Unconfirmed outcomes omitted.",
+        "revision": "22bfce11e30e0cf1f1b455a58a9cd2dc2f8d6032fbdd0fd299e70f0eeb4c748c"
+      },
+      "revision": "22bfce11e30e0cf1f1b455a58a9cd2dc2f8d6032fbdd0fd299e70f0eeb4c748c",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Police: ATM ‘tampered’ with at bank in Fountain Park neighborhood",
+      "url": "https://www.firstalert4.com/2026/12/29/police-atm-tampered-with-bank-fountain-park-neighborhood/"
+    },
+    "https://www.firstalert4.com/2026/12/29/police-minivan-squad-car-crash-stalls-traffic-after-police-chase/": {
+      "changedAt": "2026-12-30T12:07:12.901705+00:00",
+      "discoveredAt": "2026-12-30T12:07:12.901705+00:00",
+      "publishedAt": "2026-12-29T17:46:43+00:00",
+      "review": {
+        "checkedAt": "2026-12-30T12:08:30.727153+00:00",
+        "disposition": "outside-region",
+        "note": "Illinois State Police reported a collision at the Poplar Street Bridge in St. Clair County. Injury extent and a City or County crash position were unconfirmed.",
+        "revision": "b7010816f7288c29a81a181570b490b5e7fc91f8f63f967fea612d15f43b9051"
+      },
+      "revision": "b7010816f7288c29a81a181570b490b5e7fc91f8f63f967fea612d15f43b9051",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Police: Minivan, squad car crash stalls traffic after police chase",
+      "url": "https://www.firstalert4.com/2026/12/29/police-minivan-squad-car-crash-stalls-traffic-after-police-chase/"
+    },
+    "https://www.firstalert4.com/2026/12/29/suspended-mizzou-basketball-player-charged-after-being-arrested-driving-117-i-70/": {
+      "changedAt": "2026-12-30T12:07:12.901705+00:00",
+      "discoveredAt": "2026-12-30T12:07:12.901705+00:00",
+      "publishedAt": "2026-12-29T22:13:06+00:00",
+      "review": {
+        "checkedAt": "2026-12-30T12:08:30.612688+00:00",
+        "disposition": "outside-region",
+        "note": "Warren County traffic charges outside the incident coverage area.",
+        "revision": "a85b12dc232d61c8c2970ef1dceaea2ef52abbc528dcd5e371e25bcea3f83e0c"
+      },
+      "revision": "a85b12dc232d61c8c2970ef1dceaea2ef52abbc528dcd5e371e25bcea3f83e0c",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Suspended Mizzou basketball player charged after being arrested for driving 117 on I-70",
+      "url": "https://www.firstalert4.com/2026/12/29/suspended-mizzou-basketball-player-charged-after-being-arrested-driving-117-i-70/"
+    },
+    "https://www.firstalert4.com/2026/12/29/two-missing-children-found-safe-during-southern-illinois-fugitive-operation/": {
+      "changedAt": "2026-12-30T12:07:12.901705+00:00",
+      "discoveredAt": "2026-12-30T12:07:12.901705+00:00",
+      "publishedAt": "2026-12-29T23:05:10+00:00",
+      "review": {
+        "checkedAt": "2026-12-30T12:08:30.479711+00:00",
+        "disposition": "excluded-sensitive",
+        "note": "Child recoveries and aggregate enforcement statistics. The article did not establish a publishable individual incident.",
+        "revision": "c4a0cc4d23a10faa55d18d3333cb176ad55087a1df7bc44c503b9d01a61de522"
+      },
+      "revision": "c4a0cc4d23a10faa55d18d3333cb176ad55087a1df7bc44c503b9d01a61de522",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Two missing children found safe during southern Illinois fugitive operation",
+      "url": "https://www.firstalert4.com/2026/12/29/two-missing-children-found-safe-during-southern-illinois-fugitive-operation/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/30/page-prepares-leave-office-st-louis-county-faces-tough-financial-decisions/",
         "https://www.firstalert4.com/2026/12/29/worried-about-people-cuban-community-stl-react-after-us-launches-strikes-cuba/",
         "https://www.firstalert4.com/2026/12/28/pacific-chief-police-voluntarily-resigns-following-investigation/",
         "https://www.firstalert4.com/2026/12/28/hidden-valley-opens-2026-2027-season/",
@@ -2633,18 +2702,21 @@
         "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/",
         "https://www.firstalert4.com/2026/12/22/former-county-dph-leader-sues-alleging-retaliation-discrimination-based-race-sex/",
         "https://www.firstalert4.com/2026/12/22/long-lines-slow-in-person-property-tax-payments-st-louis-county-deadline-approaches/",
-        "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/",
-        "https://www.firstalert4.com/2026/12/20/man-killed-early-saturday-morning-shooting-north-county/"
+        "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/"
       ],
-      "contentChangedAt": "2026-12-29T12:06:06.141558+00:00",
-      "etag": "W/\"141db-B2wejla9PpXjTVCp88D+600Erzg\"",
-      "lastModified": "Tue, 29 Dec 2026 12:06:10 GMT",
-      "latestPublishedAt": "2026-12-29T00:29:52+00:00",
-      "oldestPublishedAt": "2026-12-20T22:18:53+00:00",
+      "contentChangedAt": "2026-12-30T12:07:12.901705+00:00",
+      "etag": "W/\"14c9a-QSbeSTuQ3IGLQbMwcMTz/nCWyxA\"",
+      "lastModified": "Wed, 30 Dec 2026 12:07:16 GMT",
+      "latestPublishedAt": "2026-12-30T02:39:32+00:00",
+      "oldestPublishedAt": "2026-12-21T22:34:55+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/29/two-missing-children-found-safe-during-southern-illinois-fugitive-operation/",
+        "https://www.firstalert4.com/2026/12/29/suspended-mizzou-basketball-player-charged-after-being-arrested-driving-117-i-70/",
+        "https://www.firstalert4.com/2026/12/29/police-minivan-squad-car-crash-stalls-traffic-after-police-chase/",
+        "https://www.firstalert4.com/2026/12/29/police-atm-tampered-with-bank-fountain-park-neighborhood/",
         "https://www.firstalert4.com/2026/12/29/berkeley-police-asking-help-search-suspect-deadly-i-70-shooting/",
         "https://www.firstalert4.com/2026/12/29/man-believed-have-crashed-into-deputys-cruiser-led-chase/",
         "https://www.firstalert4.com/2026/12/28/police-1-dead-1-injured-possible-road-rage-shooting-north-st-louis-county/",
@@ -2660,17 +2732,13 @@
         "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/",
         "https://www.firstalert4.com/2026/12/21/felon-spend-decades-prison-shooting-officer-during-chase/",
         "https://www.firstalert4.com/2026/12/21/sentence-handed-down-2025-shooting-death-st-louis/",
-        "https://www.firstalert4.com/2026/12/21/ozarks-unsolved-springfield-police-release-composite-unidentified-2-decade-old-remains-case/",
-        "https://www.firstalert4.com/2026/12/21/fight-investigation-east-st-louis-leads-child-sexual-abuse-material-charge/",
-        "https://www.firstalert4.com/2026/12/21/man-60s-critical-condition-after-crash-ballistic-damage-found-car-door/",
-        "https://www.firstalert4.com/2026/12/19/suspect-indicted-connection-with-downtown-st-louis-homicide/",
-        "https://www.firstalert4.com/2026/12/19/man-charged-berkeley-homicide/"
+        "https://www.firstalert4.com/2026/12/21/ozarks-unsolved-springfield-police-release-composite-unidentified-2-decade-old-remains-case/"
       ],
-      "contentChangedAt": "2026-12-29T12:06:06.141558+00:00",
-      "etag": "W/\"d3d5-vkaBwmGnE85PSiBzFVR7/L8gQnA\"",
-      "lastModified": "Tue, 29 Dec 2026 12:06:14 GMT",
-      "latestPublishedAt": "2026-12-29T01:17:23+00:00",
-      "oldestPublishedAt": "2026-12-19T11:32:45+00:00",
+      "contentChangedAt": "2026-12-30T12:07:12.901705+00:00",
+      "etag": "W/\"d77b-7BUiUjVWELk7YyCVinTyW25cBZI\"",
+      "lastModified": "Wed, 30 Dec 2026 12:07:23 GMT",
+      "latestPublishedAt": "2026-12-29T23:05:10+00:00",
+      "oldestPublishedAt": "2026-12-21T19:24:12+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },
