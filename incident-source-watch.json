@@ -2678,11 +2678,99 @@
       ],
       "title": "Two missing children found safe during southern Illinois fugitive operation",
       "url": "https://www.firstalert4.com/2026/12/29/two-missing-children-found-safe-during-southern-illinois-fugitive-operation/"
+    },
+    "https://www.firstalert4.com/2026/12/30/bridgeton-officer-hit-while-responding-crash-receives-support/": {
+      "changedAt": "2026-12-31T12:13:41.641426+00:00",
+      "discoveredAt": "2026-12-31T12:13:41.641426+00:00",
+      "publishedAt": "2026-12-30T23:41:54+00:00",
+      "review": {
+        "checkedAt": "2026-12-31T12:14:56.533780+00:00",
+        "disposition": "already-mapped",
+        "note": "Follow-up to the archived Dec. 14 Missouri 370 injury crash.",
+        "revision": "213e8d0adba3661ba9903ec3d457151e86abe8e6821abe5cd7fc9439553ad259"
+      },
+      "revision": "213e8d0adba3661ba9903ec3d457151e86abe8e6821abe5cd7fc9439553ad259",
+      "sources": [
+        "firstalert-county"
+      ],
+      "title": "Bridgeton officer hit while responding to crash receives support",
+      "url": "https://www.firstalert4.com/2026/12/30/bridgeton-officer-hit-while-responding-crash-receives-support/"
+    },
+    "https://www.firstalert4.com/2026/12/30/detectives-investigate-after-juvenile-boy-shot-airlifted-st-louis-hospital/": {
+      "changedAt": "2026-12-31T12:13:41.641426+00:00",
+      "discoveredAt": "2026-12-31T12:13:41.641426+00:00",
+      "publishedAt": "2026-12-30T15:23:05+00:00",
+      "review": {
+        "checkedAt": "2026-12-31T12:14:57.173090+00:00",
+        "disposition": "outside-region",
+        "note": "The occurrence was in Alton, Illinois. Hospital destination does not establish a City or County event.",
+        "revision": "685bfddc6de8cc667f63222a5906adae82e9e5bd9ea22d2816b6fce90ce3e79e"
+      },
+      "revision": "685bfddc6de8cc667f63222a5906adae82e9e5bd9ea22d2816b6fce90ce3e79e",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Boy airlifted to hospital after shooting in Alton",
+      "url": "https://www.firstalert4.com/2026/12/30/detectives-investigate-after-juvenile-boy-shot-airlifted-st-louis-hospital/"
+    },
+    "https://www.firstalert4.com/2026/12/30/teen-shot-injured-fairgrounds-neighborhood/": {
+      "changedAt": "2026-12-31T12:13:41.641426+00:00",
+      "discoveredAt": "2026-12-31T12:13:41.641426+00:00",
+      "publishedAt": "2026-12-30T21:59:00+00:00",
+      "review": {
+        "checkedAt": "2026-12-31T12:14:56.795673+00:00",
+        "disposition": "excluded-sensitive",
+        "note": "Juvenile case and specific scene remains uncertain. City public source exclusions preserved.",
+        "revision": "ed69e881b42081955bca1ead2c82ed3a33eccae0bb13cb3cb04d296370158b22"
+      },
+      "revision": "ed69e881b42081955bca1ead2c82ed3a33eccae0bb13cb3cb04d296370158b22",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Teen shot, injured in north St. Louis City",
+      "url": "https://www.firstalert4.com/2026/12/30/teen-shot-injured-fairgrounds-neighborhood/"
+    },
+    "https://www.firstalert4.com/2026/12/30/youre-going-die-man-accused-stabbing-ex-girlfriend-multiple-times-christmas-day/": {
+      "changedAt": "2026-12-31T12:13:41.641426+00:00",
+      "discoveredAt": "2026-12-31T12:13:41.641426+00:00",
+      "publishedAt": "2026-12-30T17:06:26+00:00",
+      "review": {
+        "checkedAt": "2026-12-31T12:14:57.034783+00:00",
+        "disposition": "excluded-sensitive",
+        "note": "Reported domestic assault with no suitable public scene; no victim residence or unrelated marker published.",
+        "revision": "e2e5b5b74b1328e75168298595746d065fca3559595f1bf902078f6fca4149f7"
+      },
+      "revision": "e2e5b5b74b1328e75168298595746d065fca3559595f1bf902078f6fca4149f7",
+      "sources": [
+        "firstalert-county",
+        "firstalert-crime"
+      ],
+      "title": "‘You’re going to die’: Man accused of stabbing ex-girlfriend multiple times on Christmas Day",
+      "url": "https://www.firstalert4.com/2026/12/30/youre-going-die-man-accused-stabbing-ex-girlfriend-multiple-times-christmas-day/"
+    },
+    "https://www.firstalert4.com/2026/12/31/man-shot-killed-greater-ville-neighborhood/": {
+      "changedAt": "2026-12-31T12:13:41.641426+00:00",
+      "discoveredAt": "2026-12-31T12:13:41.641426+00:00",
+      "publishedAt": "2026-12-31T04:21:53+00:00",
+      "review": {
+        "checkedAt": "2026-12-31T12:14:56.321706+00:00",
+        "disposition": "mapped",
+        "note": "Verified Dec. 30 occurrence, attributed fatality, and approximate reported public block.",
+        "revision": "4a181957803f33e2d6f44775ccd362f724f665f435709827f32f4cc2f9ada6ec"
+      },
+      "revision": "4a181957803f33e2d6f44775ccd362f724f665f435709827f32f4cc2f9ada6ec",
+      "sources": [
+        "firstalert-crime"
+      ],
+      "title": "Man shot, killed in Greater Ville neighborhood",
+      "url": "https://www.firstalert4.com/2026/12/31/man-shot-killed-greater-ville-neighborhood/"
     }
   },
   "sources": {
     "firstalert-county": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/30/bridgeton-officer-hit-while-responding-crash-receives-support/",
+        "https://www.firstalert4.com/2026/12/30/youre-going-die-man-accused-stabbing-ex-girlfriend-multiple-times-christmas-day/",
         "https://www.firstalert4.com/2026/12/30/page-prepares-leave-office-st-louis-county-faces-tough-financial-decisions/",
         "https://www.firstalert4.com/2026/12/29/worried-about-people-cuban-community-stl-react-after-us-launches-strikes-cuba/",
         "https://www.firstalert4.com/2026/12/28/pacific-chief-police-voluntarily-resigns-following-investigation/",
@@ -2700,19 +2788,22 @@
         "https://www.firstalert4.com/2026/12/23/st-louis-county-sees-more-flu-covid-cases-than-last-year/",
         "https://www.firstalert4.com/2026/12/23/family-dellwood-man-asks-driver-come-forward-after-hit-and-run-chambers-road/",
         "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/",
-        "https://www.firstalert4.com/2026/12/22/former-county-dph-leader-sues-alleging-retaliation-discrimination-based-race-sex/",
-        "https://www.firstalert4.com/2026/12/22/long-lines-slow-in-person-property-tax-payments-st-louis-county-deadline-approaches/",
-        "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/"
+        "https://www.firstalert4.com/2026/12/22/former-county-dph-leader-sues-alleging-retaliation-discrimination-based-race-sex/"
       ],
-      "contentChangedAt": "2026-12-30T12:07:12.901705+00:00",
-      "etag": "W/\"14c9a-QSbeSTuQ3IGLQbMwcMTz/nCWyxA\"",
-      "lastModified": "Wed, 30 Dec 2026 12:07:16 GMT",
-      "latestPublishedAt": "2026-12-30T02:39:32+00:00",
-      "oldestPublishedAt": "2026-12-21T22:34:55+00:00",
+      "contentChangedAt": "2026-12-31T12:13:41.641426+00:00",
+      "etag": "W/\"12c61-QrvixnteWGLvaPZ+TCvROJjd498\"",
+      "lastModified": "Thu, 31 Dec 2026 12:13:45 GMT",
+      "latestPublishedAt": "2026-12-30T23:41:54+00:00",
+      "oldestPublishedAt": "2026-12-22T01:58:10+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/st-louis-county/?outputType=xml"
     },
     "firstalert-crime": {
       "articleUrls": [
+        "https://www.firstalert4.com/2026/12/31/car-break-ins-hit-st-louis-southwest-garden-neighborhood/",
+        "https://www.firstalert4.com/2026/12/31/man-shot-killed-greater-ville-neighborhood/",
+        "https://www.firstalert4.com/2026/12/30/teen-shot-injured-fairgrounds-neighborhood/",
+        "https://www.firstalert4.com/2026/12/30/youre-going-die-man-accused-stabbing-ex-girlfriend-multiple-times-christmas-day/",
+        "https://www.firstalert4.com/2026/12/30/detectives-investigate-after-juvenile-boy-shot-airlifted-st-louis-hospital/",
         "https://www.firstalert4.com/2026/12/29/two-missing-children-found-safe-during-southern-illinois-fugitive-operation/",
         "https://www.firstalert4.com/2026/12/29/suspended-mizzou-basketball-player-charged-after-being-arrested-driving-117-i-70/",
         "https://www.firstalert4.com/2026/12/29/police-minivan-squad-car-crash-stalls-traffic-after-police-chase/",
@@ -2727,18 +2818,13 @@
         "https://www.firstalert4.com/2026/12/23/maryville-police-release-video-incident-gas-station/",
         "https://www.firstalert4.com/2026/12/23/new-haven-man-accused-abusing-his-elderly-parents/",
         "https://www.firstalert4.com/2026/12/22/police-investigating-after-officer-involved-shooting-lebanon-ill/",
-        "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/",
-        "https://www.firstalert4.com/2026/12/22/woman-critically-injured-north-st-louis-shooting/",
-        "https://www.firstalert4.com/2026/12/21/police-release-video-fatal-police-shooting-wellston-salvage-yard/",
-        "https://www.firstalert4.com/2026/12/21/felon-spend-decades-prison-shooting-officer-during-chase/",
-        "https://www.firstalert4.com/2026/12/21/sentence-handed-down-2025-shooting-death-st-louis/",
-        "https://www.firstalert4.com/2026/12/21/ozarks-unsolved-springfield-police-release-composite-unidentified-2-decade-old-remains-case/"
+        "https://www.firstalert4.com/2026/12/22/man-faces-charges-shooting-woman-during-argument/"
       ],
-      "contentChangedAt": "2026-12-30T12:07:12.901705+00:00",
-      "etag": "W/\"d77b-7BUiUjVWELk7YyCVinTyW25cBZI\"",
-      "lastModified": "Wed, 30 Dec 2026 12:07:23 GMT",
-      "latestPublishedAt": "2026-12-29T23:05:10+00:00",
-      "oldestPublishedAt": "2026-12-21T19:24:12+00:00",
+      "contentChangedAt": "2026-12-31T12:13:41.641426+00:00",
+      "etag": "W/\"bfd6-+xaAZcECbzVygxCWx9ItTBUiuxg\"",
+      "lastModified": "Thu, 31 Dec 2026 12:10:32 GMT",
+      "latestPublishedAt": "2026-12-31T04:24:03+00:00",
+      "oldestPublishedAt": "2026-12-22T21:20:09+00:00",
       "url": "https://www.firstalert4.com/arc/outboundfeeds/rss/category/news/crime/?outputType=xml"
     }
   },

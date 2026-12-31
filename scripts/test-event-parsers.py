@@ -96,4 +96,14 @@ class EventParsers(unittest.TestCase):
   rows,retained=venues.extract('funny',html)
   self.assertEqual(len(rows),1)
   self.assertEqual(retained,{'https://tickets.example/retained'})
+ def test_funnybone_sold_out_keeps_performance_and_shared_id(self):
+  html='''<div class="schedule"><h3>Comedy Show</h3><a class="btnMoreInfo" href="/show">More info</a>
+  <div class="performanceRow"><span class="performanceDate">TUESDAY, DECEMBER 15</span>
+  <span class="performanceTime">Show: 7:30 PM</span>{button}</div></div>'''
+  available,_=venues.extract('funny',html.format(button='<a class="performanceTicketBtn" href="https://tickets.example/show">Tickets</a>'))
+  sold,retained=venues.extract('funny',html.format(button='<span class="performanceTicketBtn btnSoldOut">SOLD OUT</span>'))
+  row=venues.merge_source('funny',available,sold,retained)[0]['properties']
+  self.assertTrue(row['soldOut'])
+  self.assertEqual(row['url'],'https://stlouisfunnybone.com/show')
+  self.assertEqual(row['id'],available[0]['properties']['id'])
 if __name__=='__main__':unittest.main()
